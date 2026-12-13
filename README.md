@@ -87,3 +87,8 @@ The requested [Everyday Skills collection](everyday-skills/README.md) adds ten s
 Use fictional or de-identified examples and share only information you are permitted to give your chosen assistant. Provider charges and data terms apply. This private upload does not grant a public redistribution licence or change ownership. No credentials, account login files, browser state, customer/employee records or raw session logs are part of this export.
 
 Documentation export: 13 December 2026. The guides retain their original product version and historical test status.
+
+
+## Gemini adaptations added 14 December 2026
+
+[Browse the ten Gemini-oriented adaptations](gemini-adapters/README.md). They preserve the uploaded source separately and include complete starters, single-skill archives and static checks. New adapter v0.2.0 behavior and native compatibility remain unverified; the original products and their test history remain separate.

@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-14",
+  "files": [
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/clean-up-this-list/QUICK START PROMPT.txt",
+      "bytes": 2634,
+      "sha256": "ee55bfe762c8189e78a128ee71f7701eff668709852ea2b12022fc0ddb5962bf"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/clean-up-this-list/skill/tyw-clean-up-this-list/SKILL.md",
+      "bytes": 2634,
+      "sha256": "ee55bfe762c8189e78a128ee71f7701eff668709852ea2b12022fc0ddb5962bf"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/explain-this-simply/QUICK START PROMPT.txt",
+      "bytes": 2774,
+      "sha256": "904dc9eaf2b5ef2f8661d3091037236aca366e34bb14507f91812a85d2db3643"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/explain-this-simply/skill/tyw-explain-this-simply/SKILL.md",
+      "bytes": 2774,
+      "sha256": "904dc9eaf2b5ef2f8661d3091037236aca366e34bb14507f91812a85d2db3643"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/notes-to-checklist/QUICK START PROMPT.txt",
+      "bytes": 2606,
+      "sha256": "9fa02b2ce79b8ef7943877011a3b3c46235ddbc5fec9e5c7aa67539d39812886"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/notes-to-checklist/skill/tyw-notes-to-checklist/SKILL.md",
+      "bytes": 2606,
+      "sha256": "9fa02b2ce79b8ef7943877011a3b3c46235ddbc5fec9e5c7aa67539d39812886"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/polish-my-email/QUICK START PROMPT.txt",
+      "bytes": 2472,
+      "sha256": "a4a0e7380197bcf57318700ddbf3a660b4e1cab9ef43ab6b0bf04d0607e92d2a"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/polish-my-email/skill/tyw-polish-my-email/SKILL.md",
+      "bytes": 2472,
+      "sha256": "a4a0e7380197bcf57318700ddbf3a660b4e1cab9ef43ab6b0bf04d0607e92d2a"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/summarize-this/QUICK START PROMPT.txt",
+      "bytes": 2554,
+      "sha256": "365853e3f0146b2272b62460e9ab0d11f264eea7d4434deeb76b88bd72c650da"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/summarize-this/skill/tyw-summarize-this/SKILL.md",
+      "bytes": 2554,
+      "sha256": "365853e3f0146b2272b62460e9ab0d11f264eea7d4434deeb76b88bd72c650da"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/translate-my-message/QUICK START PROMPT.txt",
+      "bytes": 2590,
+      "sha256": "d834161dd4e7c395fc127d6c151d8c2e0fb1dff2e633de6cb6e1920f915c324b"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/translate-my-message/skill/tyw-translate-my-message/SKILL.md",
+      "bytes": 2590,
+      "sha256": "d834161dd4e7c395fc127d6c151d8c2e0fb1dff2e633de6cb6e1920f915c324b"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/turn-this-into-a-post/QUICK START PROMPT.txt",
+      "bytes": 2743,
+      "sha256": "a68152dba1878adbf018a224f1d13e6ec6c37514d0121071410691269cf2a0fe"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/turn-this-into-a-post/skill/tyw-turn-this-into-a-post/SKILL.md",
+      "bytes": 2743,
+      "sha256": "a68152dba1878adbf018a224f1d13e6ec6c37514d0121071410691269cf2a0fe"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/what-should-i-do-today/QUICK START PROMPT.txt",
+      "bytes": 2720,
+      "sha256": "3bd056936ed53ff23229aba7918b67174ba8df403e4f1c5c77323cd1267285b3"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/what-should-i-do-today/skill/tyw-what-should-i-do-today/SKILL.md",
+      "bytes": 2720,
+      "sha256": "3bd056936ed53ff23229aba7918b67174ba8df403e4f1c5c77323cd1267285b3"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/write-my-follow-up/QUICK START PROMPT.txt",
+      "bytes": 2541,
+      "sha256": "66e665e0d6959d3472a9d2f203c015aaec05ba796b631ff3bcc08a13cf3efc8c"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/write-my-follow-up/skill/tyw-write-my-follow-up/SKILL.md",
+      "bytes": 2541,
+      "sha256": "66e665e0d6959d3472a9d2f203c015aaec05ba796b631ff3bcc08a13cf3efc8c"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/write-my-work-update/QUICK START PROMPT.txt",
+      "bytes": 2535,
+      "sha256": "cae817fa37f27cb24443287f999d1f1d22b616b1f6e84ca25064ede6f5eb4a66"
+    },
+    {
+      "kind": "unchanged user submission",
+      "path": "gemini-adapters/submitted/everyday-skills/write-my-work-update/skill/tyw-write-my-work-update/SKILL.md",
+      "bytes": 2535,
+      "sha256": "cae817fa37f27cb24443287f999d1f1d22b616b1f6e84ca25064ede6f5eb4a66"
+    },
+    {
+      "kind": "unchanged submitted README; compatibility claims unverified",
+      "path": "gemini-adapters/submitted/README.original.md",
+      "bytes": 793,
+      "sha256": "7525441f61729ed7dc8002fe494fb972e9b3ddaa7aad5f00655e03c223cb93e1"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/polish-my-email/skill/tyw-polish-my-email/SKILL.md",
+      "bytes": 2900,
+      "sha256": "5d2f0792d4c1263516e756d9b62a3276ce077394edd586a544d20d0105cc93be"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/polish-my-email/QUICK START PROMPT.txt",
+      "bytes": 2900,
+      "sha256": "5d2f0792d4c1263516e756d9b62a3276ce077394edd586a544d20d0105cc93be"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-polish-my-email-v0.2.0.zip",
+      "bytes": 1533,
+      "sha256": "2f97c7a8640ca96fd80a91c4dc0e9445508bac517e4c889db492eec4a78fe0f2"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/what-should-i-do-today/skill/tyw-what-should-i-do-today/SKILL.md",
+      "bytes": 3148,
+      "sha256": "78186786be6545cc011cc6f4754e2dd369b186057c3314c8c3749d357732f247"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/what-should-i-do-today/QUICK START PROMPT.txt",
+      "bytes": 3148,
+      "sha256": "78186786be6545cc011cc6f4754e2dd369b186057c3314c8c3749d357732f247"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-what-should-i-do-today-v0.2.0.zip",
+      "bytes": 1648,
+      "sha256": "aaf3d68946edd2ad42d6b7cbf88a6337a5fdd31b03b704c0639b4394c442d60d"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/explain-this-simply/skill/tyw-explain-this-simply/SKILL.md",
+      "bytes": 3925,
+      "sha256": "42508d209c8b7609425b8cfbf63b1711c29a125a7ec9bea0c645f295507601a2"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/explain-this-simply/QUICK START PROMPT.txt",
+      "bytes": 3925,
+      "sha256": "42508d209c8b7609425b8cfbf63b1711c29a125a7ec9bea0c645f295507601a2"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-explain-this-simply-v0.2.0.zip",
+      "bytes": 1963,
+      "sha256": "147bca8382c67f5c0f30dac897fb4eb99c36616c55367c12151a58910be1c510"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/notes-to-checklist/skill/tyw-notes-to-checklist/SKILL.md",
+      "bytes": 3034,
+      "sha256": "bd072934f121efc3789291ef2f77010706ab8804622e272dcf131faf4d4f3101"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/notes-to-checklist/QUICK START PROMPT.txt",
+      "bytes": 3034,
+      "sha256": "bd072934f121efc3789291ef2f77010706ab8804622e272dcf131faf4d4f3101"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-notes-to-checklist-v0.2.0.zip",
+      "bytes": 1588,
+      "sha256": "8edc8e75eba88fcd72e96e061a3f9940419109928bcb086f4538b521b07ff86b"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/write-my-follow-up/skill/tyw-write-my-follow-up/SKILL.md",
+      "bytes": 2969,
+      "sha256": "a50a3801d1e301c72c1da555031a7dd43b56995b81d1cf573e5c0c1144a0b96d"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/write-my-follow-up/QUICK START PROMPT.txt",
+      "bytes": 2969,
+      "sha256": "a50a3801d1e301c72c1da555031a7dd43b56995b81d1cf573e5c0c1144a0b96d"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-write-my-follow-up-v0.2.0.zip",
+      "bytes": 1573,
+      "sha256": "9115e74c7a4c34e049d8f02b2bcf48757b31b481fb34f1e6d284058bade5ae17"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/summarize-this/skill/tyw-summarize-this/SKILL.md",
+      "bytes": 2982,
+      "sha256": "769ff32648dc4a4579c56405260d373067fa3378a5bcf306ba828d242ef2b444"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/summarize-this/QUICK START PROMPT.txt",
+      "bytes": 2982,
+      "sha256": "769ff32648dc4a4579c56405260d373067fa3378a5bcf306ba828d242ef2b444"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-summarize-this-v0.2.0.zip",
+      "bytes": 1556,
+      "sha256": "0c60557827e712983cbf6c6e5f49f217d58a9bccccef1e6b66ffdbe33f0e1350"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/translate-my-message/skill/tyw-translate-my-message/SKILL.md",
+      "bytes": 3018,
+      "sha256": "ddec6d92f9438ffc4cbd6e060acea2d79a1884f654c164fb2fab3f816a663e70"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/translate-my-message/QUICK START PROMPT.txt",
+      "bytes": 3018,
+      "sha256": "ddec6d92f9438ffc4cbd6e060acea2d79a1884f654c164fb2fab3f816a663e70"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-translate-my-message-v0.2.0.zip",
+      "bytes": 1571,
+      "sha256": "78471cf1757e71b225827d28918f77efeb4422a43265ab60b140c2655587a6c1"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/write-my-work-update/skill/tyw-write-my-work-update/SKILL.md",
+      "bytes": 2963,
+      "sha256": "4509f414dcc1d042e1f632149a6026f79e22606eb5af16936b39d19e05bff749"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/write-my-work-update/QUICK START PROMPT.txt",
+      "bytes": 2963,
+      "sha256": "4509f414dcc1d042e1f632149a6026f79e22606eb5af16936b39d19e05bff749"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-write-my-work-update-v0.2.0.zip",
+      "bytes": 1559,
+      "sha256": "5ef1291a9c370537a3795639fb798f163f2d6c917310c339852081f869ac1548"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/clean-up-this-list/skill/tyw-clean-up-this-list/SKILL.md",
+      "bytes": 3062,
+      "sha256": "9a31095f78a8e86d12010953347266c93612d282d02b2da4e7478230cf5238b2"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/clean-up-this-list/QUICK START PROMPT.txt",
+      "bytes": 3062,
+      "sha256": "9a31095f78a8e86d12010953347266c93612d282d02b2da4e7478230cf5238b2"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-clean-up-this-list-v0.2.0.zip",
+      "bytes": 1597,
+      "sha256": "786d29b07a11080f6deb03b5414b6c99a79ace1e169db4686b61752e570bfb62"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/turn-this-into-a-post/skill/tyw-turn-this-into-a-post/SKILL.md",
+      "bytes": 3171,
+      "sha256": "099bb4589958313fbf44eff5fa9f494a7021a3e5ffeb1f96804a8bf77c639afe"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/everyday-skills/turn-this-into-a-post/QUICK START PROMPT.txt",
+      "bytes": 3171,
+      "sha256": "099bb4589958313fbf44eff5fa9f494a7021a3e5ffeb1f96804a8bf77c639afe"
+    },
+    {
+      "kind": "published adapter",
+      "path": "gemini-adapters/packages/tyw-turn-this-into-a-post-v0.2.0.zip",
+      "bytes": 1650,
+      "sha256": "fd89c01054b70015403243ccd51c7bb1233022430f0cad1685562012e1609ac2"
+    }
+  ]
+}

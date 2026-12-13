@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-14",
+  "count": 10,
+  "scope": "Structure, source/starter equality, archive integrity and instruction-presence checks only",
+  "native_trials": 0,
+  "behavioral_trials": 0,
+  "checks": [
+    {
+      "slug": "polish-my-email",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "what-should-i-do-today",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "explain-this-simply",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "notes-to-checklist",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "write-my-follow-up",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "summarize-this",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "translate-my-message",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "write-my-work-update",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "clean-up-this-list",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    },
+    {
+      "slug": "turn-this-into-a-post",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "text_presence_checks": {
+        "complete_starter_matches_source": true,
+        "preview_permission_retained": true,
+        "refusal_retained": true,
+        "separate_final_approval_retained": true,
+        "no_external_actions_retained": true,
+        "uncertainty_retained": true,
+        "native_limit_disclosed": true
+      },
+      "archive_integrity": true,
+      "scope": "Static validation only; not an AI conversation or native Gemini test"
+    }
+  ]
+}

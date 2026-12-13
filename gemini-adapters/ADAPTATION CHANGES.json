@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-14",
+  "commonSubmissionChanges": [
+    "More specific descriptions",
+    "Opening outcome question may be skipped when outcome and source are already supplied; processing still requires separate preview permission",
+    "Submitted platform compatibility claims are not accepted as test evidence",
+    "Turn This Into a Post expands channels to include X, Slack, Teams and newsletters; added channels are untested"
+  ],
+  "entries": [
+    {
+      "slug": "polish-my-email",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "what-should-i-do-today",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "explain-this-simply",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.2",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status.",
+        "Restored current v0.1.2 modal-strength, made-up-example and complete-final safeguards removed or weakened by submission."
+      ]
+    },
+    {
+      "slug": "notes-to-checklist",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "write-my-follow-up",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "summarize-this",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "translate-my-message",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "write-my-work-update",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "clean-up-this-list",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    },
+    {
+      "slug": "turn-this-into-a-post",
+      "submittedFrontmatterVersion": "Not supplied",
+      "originalVersion": "0.1.0",
+      "publishedAdapterVersion": "0.2.0",
+      "changes": [
+        "Added adapter version metadata and explicit unverified-provider status."
+      ]
+    }
+  ]
+}

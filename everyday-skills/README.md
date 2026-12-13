@@ -33,3 +33,8 @@ Ten new text-only development candidates. Each includes a full standalone skill,
 | [Turn This Into a Post](turn-this-into-a-post/README.md) | An idea, intended audience, platform, tone and approved facts or CTA. | One platform-appropriate post draft with unsupported claims flagged. |
 
 See [relationship to existing guides](RELATION%20TO%20EXISTING%20GUIDES.md) for overlapping capabilities.
+
+
+## Gemini adaptations added 14 December 2026
+
+[Browse the ten Gemini-oriented adaptations](../gemini-adapters/README.md). They preserve the uploaded source separately and include complete starters, single-skill archives and static checks. New adapter v0.2.0 behavior and native compatibility remain unverified; the original products and their test history remain separate.

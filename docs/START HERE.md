@@ -48,3 +48,8 @@ flowchart LR
 - Limit or charge: follow your account’s plan and provider terms. No universal free-use promise is made.
 
 Keep real credentials and unnecessary employee/customer information out of practice inputs. Nothing in this guide authorizes sending, publishing, importing records or changing accounts.
+
+
+## Gemini adaptations added 14 December 2026
+
+[Browse the ten Gemini-oriented adaptations](../gemini-adapters/README.md). They preserve the uploaded source separately and include complete starters, single-skill archives and static checks. New adapter v0.2.0 behavior and native compatibility remain unverified; the original products and their test history remain separate.
