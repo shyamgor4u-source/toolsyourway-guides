@@ -4,6 +4,8 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 ## Use and connect the skills
 
+[Download the user installation PDF](output/pdf/ToolsYourWay_User_Installation_Guide.pdf) - eight pages covering Claude, ChatGPT and Gemini, fictional practice, approval checks and troubleshooting. [Editable companion](docs/USER%20INSTALLATION%20GUIDE.md).
+
 [Start here](docs/START%20HERE.md) · [Provider setup](docs/PLATFORM%20SETUP.md) · [Manual skill-to-skill handoff](docs/CONNECTING%20SKILLS.md) · [Current checks and known blockers](docs/READINESS.md)
 
 The original 48 now include their complete named skill-source folders and fictional practice material, plus the original 14 available input templates. The ten Everyday Skills include starters and observed example walkthroughs. These are guided skills; no automatic cross-chat or live app integration is implied.

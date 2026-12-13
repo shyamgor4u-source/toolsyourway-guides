@@ -1,0 +1,10 @@
+{
+  "file": "output/pdf/ToolsYourWay_User_Installation_Guide.pdf",
+  "pages": 8,
+  "text_checks": "passed",
+  "link_annotations": 20,
+  "sha256": "2db24475956201edcbac504bee62152d705a840bca5a528e53d2ff3d9cfe01cc",
+  "visual_inspection": "Passed: all eight pages reviewed on rendered contact sheet; pages 4 and 6 additionally reviewed at full size. No clipping, overlap or unreadable glyphs observed.",
+  "native_testing": "Not performed by guide creation",
+  "source_checked_date": "2026-12-13"
+}

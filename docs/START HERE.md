@@ -1,5 +1,7 @@
 # Start here — one skill at a time
 
+Prefer a printable guide? [Open the installation PDF](../output/pdf/ToolsYourWay_User_Installation_Guide.pdf) for Claude, ChatGPT and Gemini. It includes practice examples and clearly separates documented setup from observed product testing.
+
 **Start with skills whose purpose fits in one sentence and whose results you can check immediately.**
 
 These files are development candidates. Read [READINESS.md](READINESS.md) before choosing a product. A structure check or one fictional case does not mean every assistant account has passed.
