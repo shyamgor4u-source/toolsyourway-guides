@@ -1,0 +1,16 @@
+{
+  "id": "TYW-025",
+  "version": "0.1.1",
+  "checked": "2026-12-13",
+  "stage": "Verification",
+  "sale_ready": false,
+  "route": "Controlled supplied-text instruction-only trial",
+  "summary": "Two actual controlled fictional workflows (13 and 11 messages). All 13 workflow checkpoint observations passed. Role observations: 13 passed, one partial; buyer-action provenance: 11 passed. These overlapping groups are not an aggregate software-test total.",
+  "remaining_issue": "The private final checklist credits A1 for the inventory-reporting topic, which came from buyer framing. The outward fact was supplied, but the source label is imprecise. Retained as a partial, not silently corrected in the actual transcript.",
+  "native_retest": "Native retest unavailable: desktop helper failed before UI with \"The directory name is invalid. (os error 267)\". No new native provider pass or screenshot obtained.",
+  "native_acceptance": "Unverified for this revision; historical failure evidence retained",
+  "human_beginner": "Not tested",
+  "live_integrations": "None configured or tested",
+  "source_starter_sha256": "d7173c5443389d7b375660dc41345cd6e69e83ba1441668c6953a02b9245aa47",
+  "historical_version": "0.1.0"
+}

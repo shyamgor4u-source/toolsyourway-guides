@@ -1,0 +1,76 @@
+{
+  "workflow_id": "TYW-001",
+  "today": "2026-12-13",
+  "rules": "Overdue first, then due today, then upcoming, then undated. Within a group: higher importance, earlier due date, then task ID. Done and blocked tasks are not selected. Duplicate IDs are excluded.",
+  "selected": [
+    {
+      "id": "A",
+      "title": "prepare sample quote",
+      "due": "2026-12-12",
+      "importance": 3,
+      "status": "open",
+      "reason": "Overdue",
+      "rank": 1,
+      "explanation": "Overdue; importance 3/5; due 2026-12-12"
+    },
+    {
+      "id": "B",
+      "title": "review draft agenda",
+      "due": "2026-12-13",
+      "importance": 5,
+      "status": "open",
+      "reason": "Due today",
+      "rank": 2,
+      "explanation": "Due today; importance 5/5; due 2026-12-13"
+    },
+    {
+      "id": "G",
+      "title": "draft checklist",
+      "due": "2026-12-13",
+      "importance": 4,
+      "status": "open",
+      "reason": "Due today",
+      "rank": 3,
+      "explanation": "Due today; importance 4/5; due 2026-12-13"
+    }
+  ],
+  "remaining": [
+    {
+      "id": "C",
+      "title": "prepare workshop outline",
+      "due": "2026-12-14",
+      "importance": 4,
+      "status": "open",
+      "reason": "Upcoming deadline"
+    },
+    {
+      "id": "D",
+      "title": "tidy reference notes",
+      "due": "",
+      "importance": 2,
+      "status": "open",
+      "reason": "No deadline"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "E",
+      "title": "wait for artwork",
+      "due": "2026-12-12",
+      "importance": 5,
+      "status": "blocked"
+    }
+  ],
+  "invalid": [],
+  "counts": {
+    "input": 7,
+    "selected": 3,
+    "remaining": 2,
+    "blocked": 1,
+    "done": 1,
+    "invalid": 0
+  },
+  "needs_review": true,
+  "live_actions_performed": false,
+  "note": "Explicit-rule prioritization; no AI API called. Results are suggestions, not calendar bookings."
+}

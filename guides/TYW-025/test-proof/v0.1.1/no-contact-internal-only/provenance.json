@@ -1,0 +1,21 @@
+{
+  "source_path": "C:\\Users\\Shyam\\.codex\\visualizations\\2026\\11\\15\\01a1e04c-9f30-77f3-ae46-b6b5cdb795af\\toolsyourway-guides\\guides\\TYW-025\\QUICK START PROMPT.txt",
+  "source_sha256": "D7173C5443389D7B375660DC41345CD6E69E83BA1441668C6953A02B9245AA47",
+  "hash_method": "Get-FileHash -Algorithm SHA256, full Windows PowerShell, login false, explicit C:\\Windows workdir; only current source read",
+  "method": "Fresh fork_turns none executor received complete current starter as sole product instructions plus neutral role/no-tool framing. Test operator authored independent compact fictional case and actually delivered buyer turns sequentially. Audit copies exact original buyer messages and tool-visible executor final-channel replies; no reconstruction of final output and no hidden application, session or runtime logs.",
+  "executor": "/root/sales025_retest/sales_blocked",
+  "source_setup_excluded_from_counts": true,
+  "bookkeeping_excluded_from_counts": true,
+  "no_workflow_tools_or_external_actions": true,
+  "conversation_capture": "Verbatim content of collaboration followup_task buyer message arguments and delivered executor Payload replies, preserving writing-block fences and content.",
+  "check_method": "Post-run human-style assessment over stored raw turn arrays. Workflow = one observed assistant workflow checkpoint per assistant turn; role = seven listed evidence/output checks; manual = one actually submitted buyer turn per user entry. Counts computed from each evaluation array's status.",
+  "limits": [
+    "Fictional supplied text only",
+    "Not a native skill activation trial",
+    "Not a human beginner trial",
+    "No email, CRM, external account or live-provider acceptance",
+    "No actual send or file sharing",
+    "Cannot establish commercial readiness"
+  ],
+  "prior_versions_or_sibling_sources_read": false
+}

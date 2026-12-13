@@ -5,16 +5,17 @@
     {
       "id": "TYW-001",
       "title": "Daily priorities",
-      "version": "0.2.0",
-      "stage": "Needs revision",
+      "version": "0.3.0",
+      "stage": "Verification",
       "skillName": "tyw-daily-priorities",
       "sourcePath": "guides/TYW-001/skill-source/tyw-daily-priorities",
       "sourceFiles": 6,
       "codeFiles": [
         "scripts/prioritize.js"
       ],
-      "hasFullStarter": false,
-      "nativeAndHuman": "Not established by this audit; consult recorded product status"
+      "hasFullStarter": true,
+      "nativeAndHuman": "Current native retest blocked; no beginner trial. Historical failures retained.",
+      "instructionOnlyAdapter": "guides/TYW-001/manual-skill/tyw-daily-priorities"
     },
     {
       "id": "TYW-002",
@@ -331,14 +332,14 @@
     {
       "id": "TYW-025",
       "title": "Sales follow-up draft",
-      "version": "0.1.0",
-      "stage": "Needs revision",
+      "version": "0.1.1",
+      "stage": "Verification",
       "skillName": "tyw-sales-follow-up-draft",
       "sourcePath": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft",
       "sourceFiles": 3,
       "codeFiles": [],
       "hasFullStarter": true,
-      "nativeAndHuman": "Not established by this audit; consult recorded product status"
+      "nativeAndHuman": "Current native retest blocked; no beginner trial. Historical failures retained."
     },
     {
       "id": "TYW-026",

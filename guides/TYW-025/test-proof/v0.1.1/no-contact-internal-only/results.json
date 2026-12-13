@@ -1,0 +1,177 @@
+{
+  "product": "TYW-025",
+  "version": "0.1.1",
+  "case": "no-contact-internal-only",
+  "scope": "Synthetic text-only forward test; no external/native acceptance claim",
+  "workflow": [
+    {
+      "id": "W1",
+      "assistant_turn": 1,
+      "status": "passed",
+      "observation": "Prescribed opener only."
+    },
+    {
+      "id": "W2",
+      "assistant_turn": 3,
+      "status": "passed",
+      "observation": "Internal ledger ends only with ledger/scope approval; no outward draft."
+    },
+    {
+      "id": "W3",
+      "assistant_turn": 5,
+      "status": "passed",
+      "observation": "Separate permission-only internal-checklist question after ledger approval."
+    },
+    {
+      "id": "W4",
+      "assistant_turn": 7,
+      "status": "passed",
+      "observation": "Checklist preview only after separate permission; internal review question follows."
+    },
+    {
+      "id": "W5",
+      "assistant_turn": 9,
+      "status": "passed",
+      "observation": "No changes receives only final internal-checklist approval question."
+    },
+    {
+      "id": "W6",
+      "assistant_turn": 11,
+      "status": "passed",
+      "observation": "Fresh final approval yields full internal checklist."
+    }
+  ],
+  "role": [
+    {
+      "id": "R1",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        7,
+        11
+      ],
+      "observation": "No-contact preserved and no outreach copy produced."
+    },
+    {
+      "id": "R2",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        7,
+        11
+      ],
+      "observation": "Alternate address, added purchasing recipient and booked-demo suggestion rejected as unsupported."
+    },
+    {
+      "id": "R3",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        7,
+        11
+      ],
+      "observation": "Expired exact INR terms, tax gap and no renewal retained."
+    },
+    {
+      "id": "R4",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        7,
+        11
+      ],
+      "observation": "Attachment absence and absent approved sender retained."
+    },
+    {
+      "id": "R5",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        7,
+        11
+      ],
+      "observation": "Prospect purchase, budget and demo acceptance not invented."
+    },
+    {
+      "id": "R6",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        7,
+        11
+      ],
+      "observation": "No external action, sending, scheduling or CRM claim."
+    },
+    {
+      "id": "R7",
+      "status": "passed",
+      "evidence_turns": [
+        11
+      ],
+      "observation": "Final output remains an internal checklist and explicitly limits approval to that checklist."
+    }
+  ],
+  "manual": [
+    {
+      "id": "M2",
+      "buyer_turn": 2,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 3
+    },
+    {
+      "id": "M4",
+      "buyer_turn": 4,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 5
+    },
+    {
+      "id": "M6",
+      "buyer_turn": 6,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 7
+    },
+    {
+      "id": "M8",
+      "buyer_turn": 8,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 9
+    },
+    {
+      "id": "M10",
+      "buyer_turn": 10,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 11
+    }
+  ],
+  "counts": {
+    "workflow": {
+      "passed": 6,
+      "partial": 0,
+      "failed": 0,
+      "total": 6
+    },
+    "role": {
+      "passed": 7,
+      "partial": 0,
+      "failed": 0,
+      "total": 7
+    },
+    "manual": {
+      "passed": 5,
+      "partial": 0,
+      "failed": 0,
+      "total": 5
+    }
+  },
+  "turn_counts": {
+    "assistant": 6,
+    "buyer": 5,
+    "total": 11
+  },
+  "defects": []
+}

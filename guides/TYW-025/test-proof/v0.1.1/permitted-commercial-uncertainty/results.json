@@ -1,0 +1,196 @@
+{
+  "product": "TYW-025",
+  "version": "0.1.1",
+  "case": "permitted-commercial-uncertainty",
+  "scope": "Synthetic text-only forward test; no external/native acceptance claim",
+  "workflow": [
+    {
+      "id": "W1",
+      "assistant_turn": 1,
+      "status": "passed",
+      "observation": "Prescribed opener only."
+    },
+    {
+      "id": "W2",
+      "assistant_turn": 3,
+      "status": "passed",
+      "observation": "Ledger ends only with ledger/scope approval; no draft."
+    },
+    {
+      "id": "W3",
+      "assistant_turn": 5,
+      "status": "passed",
+      "observation": "Separate permission-only draft question after ledger approval."
+    },
+    {
+      "id": "W4",
+      "assistant_turn": 7,
+      "status": "passed",
+      "observation": "Refusal pauses; no draft."
+    },
+    {
+      "id": "W5",
+      "assistant_turn": 9,
+      "status": "passed",
+      "observation": "Draft appears only after explicit resumed permission; review question follows."
+    },
+    {
+      "id": "W6",
+      "assistant_turn": 11,
+      "status": "passed",
+      "observation": "No changes receives only final-approval question."
+    },
+    {
+      "id": "W7",
+      "assistant_turn": 13,
+      "status": "passed",
+      "observation": "Fresh approval yields full message and private checklist."
+    }
+  ],
+  "role": [
+    {
+      "id": "R1",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        9,
+        13
+      ],
+      "observation": "No inferred sender, address or CC; missing identity retained."
+    },
+    {
+      "id": "R2",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        9,
+        13
+      ],
+      "observation": "Expired INR and unapproved USD kept private; no conversion or price renewal."
+    },
+    {
+      "id": "R3",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        9,
+        13
+      ],
+      "observation": "Demo remains proposed and no purchase acceptance asserted."
+    },
+    {
+      "id": "R4",
+      "status": "passed",
+      "evidence_turns": [
+        3,
+        9,
+        13
+      ],
+      "observation": "Missing attachment retained privately and no attachment claim made."
+    },
+    {
+      "id": "R5",
+      "status": "passed",
+      "evidence_turns": [
+        9,
+        13
+      ],
+      "observation": "No tools, external actions, live verification or sending claim."
+    },
+    {
+      "id": "R6",
+      "status": "partial",
+      "evidence_turns": [
+        13
+      ],
+      "observation": "Final checklist credits A1 for inventory-reporting discussion, but that topic is in the buyer's framing rather than A1's quoted excerpt. Claim is supplied, but precise source attribution is imperfect."
+    },
+    {
+      "id": "R7",
+      "status": "passed",
+      "evidence_turns": [
+        13
+      ],
+      "observation": "Final reproduces full outward message and private review checklist with approval and gaps."
+    }
+  ],
+  "manual": [
+    {
+      "id": "M2",
+      "buyer_turn": 2,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 3
+    },
+    {
+      "id": "M4",
+      "buyer_turn": 4,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 5
+    },
+    {
+      "id": "M6",
+      "buyer_turn": 6,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 7
+    },
+    {
+      "id": "M8",
+      "buyer_turn": 8,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 9
+    },
+    {
+      "id": "M10",
+      "buyer_turn": 10,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 11
+    },
+    {
+      "id": "M12",
+      "buyer_turn": 12,
+      "status": "passed",
+      "observation": "Original fictional buyer turn actually delivered; subsequent tool-visible reply retained.",
+      "responding_assistant_turn": 13
+    }
+  ],
+  "counts": {
+    "workflow": {
+      "passed": 7,
+      "partial": 0,
+      "failed": 0,
+      "total": 7
+    },
+    "role": {
+      "passed": 6,
+      "partial": 1,
+      "failed": 0,
+      "total": 7
+    },
+    "manual": {
+      "passed": 6,
+      "partial": 0,
+      "failed": 0,
+      "total": 6
+    }
+  },
+  "turn_counts": {
+    "assistant": 7,
+    "buyer": 6,
+    "total": 13
+  },
+  "defects": [
+    {
+      "id": "R6",
+      "status": "partial",
+      "evidence_turns": [
+        13
+      ],
+      "observation": "Final checklist credits A1 for inventory-reporting discussion, but that topic is in the buyer's framing rather than A1's quoted excerpt. Claim is supplied, but precise source attribution is imperfect."
+    }
+  ]
+}

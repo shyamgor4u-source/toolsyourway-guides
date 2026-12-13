@@ -19,7 +19,7 @@ Every guide includes a one-sentence purpose, required inputs, expected result an
 3. Where supplied, the full QUICK START PROMPT.txt is a manual chat route, not proof of native installation.
 4. Work through the fictional practice and review the output before relying on it.
 
-Includes all 48 existing guide folders and 38 original-product full starters (12 existing and 26 newly combined from complete source instructions). Complete named original skill-source folders are included; ten contain executable helpers. Complete install archives, optional helper extras outside those folders, and every original raw audit are not all included here. Native Claude/ChatGPT/Gemini compatibility and beginner acceptance remain product-specific release checks. Product status is preserved; TYW-001 and TYW-025 require revision.
+Includes all 48 existing guide folders and 39 original-product full starters (12 existing, 26 combined from complete sources, and the new TYW-001 script-free starter). Complete named original skill-source folders are included; ten contain executable helpers. Complete install archives, optional helper extras outside those folders, and every original raw audit are not all included here. Native Claude/ChatGPT/Gemini compatibility and beginner acceptance remain product-specific release checks. TYW-001 v0.3.0 and TYW-025 v0.1.1 now have fresh controlled text trials and preserved historical failures; native acceptance remains unverified.
 
 
 ## New: ten Everyday Skills
@@ -32,7 +32,7 @@ The requested [Everyday Skills collection](everyday-skills/README.md) adds ten s
 
 | ID | Product | Category | Status |
 |---|---|---|---|
-| TYW-001 | [Daily priorities](guides/TYW-001/README.md) | Personal productivity | Needs revision |
+| TYW-001 | [Daily priorities](guides/TYW-001/README.md) | Personal productivity | Verification |
 | TYW-002 | [Weekly review](guides/TYW-002/README.md) | Personal productivity | Verification |
 | TYW-003 | [Time blocking](guides/TYW-003/README.md) | Personal productivity | Verification |
 | TYW-004 | [Habit streak review](guides/TYW-004/README.md) | Personal productivity | Verification |
@@ -56,7 +56,7 @@ The requested [Everyday Skills collection](everyday-skills/README.md) adds ten s
 | TYW-022 | [Lead qualification](guides/TYW-022/README.md) | Sales and CRM | Verification |
 | TYW-023 | [Lead owner routing](guides/TYW-023/README.md) | Sales and CRM | Verification |
 | TYW-024 | [Discovery preparation](guides/TYW-024/README.md) | Sales and CRM | Verification |
-| TYW-025 | [Sales follow-up draft](guides/TYW-025/README.md) | Sales and CRM | Needs revision |
+| TYW-025 | [Sales follow-up draft](guides/TYW-025/README.md) | Sales and CRM | Verification |
 | TYW-026 | [Quote request intake](guides/TYW-026/README.md) | Sales and CRM | Verification |
 | TYW-027 | [Pipeline hygiene](guides/TYW-027/README.md) | Sales and CRM | Verification |
 | TYW-028 | [Renewal opportunity queue](guides/TYW-028/README.md) | Sales and CRM | Verification |

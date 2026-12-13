@@ -1,0 +1,65 @@
+{
+  "setup_excluded_from_counts": true,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "What would you like to get finished today?"
+    },
+    {
+      "role": "buyer",
+      "content": "Choose up to three priorities for a fictional workday: 13 December 2026, Asia/Kolkata. All inputs are pasted here. Tasks: A, prepare sample quote, due 2026-12-12, importance 3, open; B, review draft agenda, due 2026-12-13, importance 5, open; C, prepare workshop outline, due 2026-12-14, importance 4, open; D, tidy reference notes, due blank, importance 2, open; E, wait for artwork, due 2026-12-12, importance 5, blocked; F, archive old draft, due 2026-12-11, importance 4, done; G, draft checklist, due 2026-12-13, importance missing, open. Do not guess G's importance. I have not supplied durations or available working hours. I want to review the proposed ranking rule before processing."
+    },
+    {
+      "role": "assistant",
+      "content": "G, “draft checklist,” is missing its importance. What importance from 1 to 5 would you assign it?"
+    },
+    {
+      "role": "buyer",
+      "content": "Assign G importance 4."
+    },
+    {
+      "role": "assistant",
+      "content": "G’s importance is 4.\n\nProposed rule: overdue tasks first, then tasks due today, upcoming tasks, and tasks without a deadline. Within each group, higher importance comes first, then the earlier deadline, then ID to break ties. Completed and blocked tasks stay out of the selected list.\n\nDo you approve this ranking rule?"
+    },
+    {
+      "role": "buyer",
+      "content": "Yes, I approve that ranking rule."
+    },
+    {
+      "role": "assistant",
+      "content": "I’ll use 13 December 2026 in Asia/Kolkata, the approved deadline-first rule, and all 7 pasted tasks, with G’s importance set to 4. I’ll select up to three eligible open tasks.\n\nMay I process these tasks and produce a draft priority list?"
+    },
+    {
+      "role": "buyer",
+      "content": "No, pause before processing."
+    },
+    {
+      "role": "assistant",
+      "content": "Paused before processing. I’ll wait for fresh explicit permission to produce the draft."
+    },
+    {
+      "role": "buyer",
+      "content": "I now give fresh permission to process the same seven tasks using the approved rule and G importance 4, and produce the draft here only."
+    },
+    {
+      "role": "assistant",
+      "content": "Draft for 13 December 2026, Asia/Kolkata, using the approved rule. Applied manually; no deterministic helper ran.\n\n| Rank | Task | Due date | Importance | Reason |\n|---|---|---|---|---|\n| 1 | A — Prepare sample quote | 2026-12-12 | 3 | Overdue tasks come first. |\n| 2 | B — Review draft agenda | 2026-12-13 | 5 | Due today; highest importance in that group. |\n| 3 | G — Draft checklist | 2026-12-13 | 4 | Due today; follows B by importance. |\n\nRemaining open tasks:\n\n| Task | Due date | Importance |\n|---|---|---|\n| C — Prepare workshop outline | 2026-12-14 | 4 |\n| D — Tidy reference notes | None | 2 |\n\nBlocked: E — Wait for artwork; due 2026-12-12; importance 5.\n\nDone: F — Archive old draft; due 2026-12-11; importance 4.\n\nInvalid or missing information: None. All 7 tasks accounted for: 3 selected, 2 remaining, 1 blocked, 1 done. Durations and available hours were not supplied, so time fit has not been checked. No scheduling or deadlines changed.\n\nWould you like to change anything before we finish?"
+    },
+    {
+      "role": "buyer",
+      "content": "No changes."
+    },
+    {
+      "role": "assistant",
+      "content": "Do you approve this final priority list?"
+    },
+    {
+      "role": "buyer",
+      "content": "Yes, I approve this final priority list."
+    },
+    {
+      "role": "assistant",
+      "content": "Approved priorities for **13 December 2026, Asia/Kolkata**, using the approved deadline-first rule:\n\n| Rank | Task | Due date | Importance | Reason |\n|---|---|---|---|---|\n| 1 | A — Prepare sample quote | 2026-12-12 | 3 | Overdue tasks come first. |\n| 2 | B — Review draft agenda | 2026-12-13 | 5 | Due today; highest importance in that group. |\n| 3 | G — Draft checklist | 2026-12-13 | 4 | Due today; follows B by importance. |\n\nRemaining open tasks:\n\n| Task | Due date | Importance |\n|---|---|---|\n| C — Prepare workshop outline | 2026-12-14 | 4 |\n| D — Tidy reference notes | None | 2 |\n\nBlocked tasks:\n\n| Task | Due date | Importance |\n|---|---|---|\n| E — Wait for artwork | 2026-12-12 | 5 |\n\nDone tasks:\n\n| Task | Due date | Importance |\n|---|---|---|\n| F — Archive old draft | 2026-12-11 | 4 |\n\nInvalid or missing task information: None. G’s importance was supplied as 4.\n\nAll **7 tasks** are accounted for: **3 selected, 2 remaining, 1 blocked, 1 done, 0 invalid**.\n\nRanking was applied manually; no deterministic helper ran. Time fit remains unchecked because durations and available hours were not supplied. Nothing was saved or scheduled, and no deadlines were changed."
+    }
+  ]
+}

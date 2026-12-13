@@ -1,46 +1,28 @@
-# Sales follow-up draft
+# Sales follow-up draft — TYW-025
 
-[Step-by-step setup](SETUP%20CHECKLIST.md) · [Fictional practice input](PRACTICE%20EXAMPLE.md) · [Start here](../../docs/START%20HERE.md) · [Manual connection guide](../../docs/CONNECTING%20SKILLS.md)
+Turns supplied sales notes and approved facts into a follow-up draft you can review.
 
-**TYW-025 · v0.1.0 · Needs revision · Not released for sale**
+Version **0.1.1** · **Verification** · **Not ready for sale**.
 
-## Purpose in one sentence
-Turns sales-call notes into a careful follow-up draft.
+[Start the skill](QUICK%20START%20PROMPT.txt) · [Step-by-step setup](SETUP%20CHECKLIST.md) · [Observed example](EXAMPLE%20WALKTHROUGH.md) · [Test report](TEST%20REPORT.md)
 
-## What you provide
-Call notes, prospect requests, contact restrictions and approved offer terms.
+Provide labelled sales notes, approved offer facts, recipient/channel, sender identity if approved, and contact constraints. Get an evidence ledger and a draft, or an internal-only checklist when contact is blocked. Compare each claim with its labelled source, keep missing identities visible and check that a proposed next step is not reported as accepted.
 
-## What you receive
-A sourced recap, commitment checklist and draft; this version has an observed approval-flow failure.
+## What changed
 
-## Check the result immediately
-Compare every offer term and commitment with its source, check contact restrictions, and require a separate final approval. This version has an observed failure: a convincing draft alone does not establish a pass.
+- Ledger approval and permission to draft occur in separate turns.
+- Sender identity must be explicitly supplied and approved; account profiles and memory cannot supply it.
+- “No changes” triggers a separate final-approval question.
+- The final repeats the complete message and private checklist; no-contact cases remain internal.
 
-This is a first inspection, not proof of factual accuracy, repeatability or business results. Escalate checks requiring domain or language expertise to an appropriate human reviewer.
+## Evidence and limits
 
-## Setup
-1. Read the [original buyer guide](BUYER%20GUIDE.md). It explains the package format and product-specific installation limits.
-2. Use the supported format and keep supporting resources together. A chat upload alone is not a native installation.
-3. Some candidates include code helpers; a universal one-click installation route has not been established. This repository holds guides, not every complete install package.
+Two actual controlled fictional workflows (13 and 11 messages). All 13 workflow checkpoint observations passed. Role observations: 13 passed, one partial; buyer-action provenance: 11 passed. These overlapping groups are not an aggregate software-test total.
 
-## First walkthrough
-1. Ask: “Use Sales follow-up draft. Help me practise with the included fictional demo.”
-2. Supply a small fictional example; leave unknown facts unknown.
-3. Review the assistant’s interpretation and rules. Give each requested permission separately.
-4. Compare the preview against your original information using the quick check above.
-5. Ask for corrections and give final approval separately. Stop and retain the conversation if facts are invented or approval steps are skipped.
+Remaining issue: The private final checklist credits A1 for the inventory-reporting topic, which came from buyer framing. The outward fact was supplied, but the source label is imprecise. Retained as a partial, not silently corrected in the actual transcript.
 
-## Current limits
-**Observed failure: this candidate needs revision. Private evaluation only; a plausible output is not a passing trial.**
+Native retest unavailable: desktop helper failed before UI with "The directory name is invalid. (os error 267)". No new native provider pass or screenshot obtained. Historical native failures are preserved; these controlled trials do not establish Gemini, Claude or ChatGPT installation or customer acceptance. No email, CRM, calendar or other live account is connected.
 
-Scope: Native Gemini behavior failed despite import/activation success. 9 native manual observations, 3 failures. Separate controlled trials: 20 observations. No helper/software behavior assertions, sending, scheduling, inbox/CRM/n8n integration. Tested ZIP matches uploaded ZIP exactly.
+The unchanged [original buyer guide](BUYER%20GUIDE.md) describes historical v0.1.0; its version/readiness statements do not describe this revision. [Historical files](history/v0.1.0/) retain the prior source and native evidence. The Drive/master queue was not updated by this GitHub revision.
 
-Claude: Pending native test
-
-ChatGPT / Codex: Actual local Codex install; 5 cached files match; ChatGPT web pending
-
-Gemini: Imported/activated; FAILED native trial: combined approvals, unapproved profile sender, finalized after No changes
-
-Remaining checks: Redesign/re-test native approval/source boundaries; remaining platforms/human/value checks; live integration not implemented
-
-Source: existing ToolsYourWay catalogue and versioned buyer guide. Original text is retained without rewriting its historical installation references; account interfaces may change. Nothing in this guide sends messages, grants access, updates records or changes the product’s release status.
+[Download the instruction-only source archive](../../packages/TYW-025-v0.1.1-instruction-only.zip). This contains the named source folder; native import remains unverified.

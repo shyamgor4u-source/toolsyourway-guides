@@ -17,7 +17,7 @@ These files are development candidates. Read [READINESS.md](READINESS.md) before
 
 ## For one of the original 48 products
 
-Open its **SETUP CHECKLIST.md** and **PRACTICE EXAMPLE.md**. The repository now includes its complete named skill-source folder, supporting references and the 14 original input templates that exist in the source packages. Thirty-eight original products have complete combined text starters: twelve existing plus twenty-six newly assembled from all source Markdown references. The first ten original products include helper code; follow their requirements and do not claim execution if a helper cannot run. Optional helpers mentioned in historical buyer guides outside these copied skill folders are not included unless present in the listed source manifest.
+Open its **SETUP CHECKLIST.md** and **PRACTICE EXAMPLE.md**. The repository now includes its complete named skill-source folder, supporting references and the 14 original input templates that exist in the source packages. Thirty-nine original products have full text starters: twelve existing, twenty-six combined from source Markdown, and the new script-free TYW-001 starter. The first ten original products include helper code; follow their requirements and do not claim execution if a helper cannot run. Optional helpers mentioned in historical buyer guides outside these copied skill folders are not included unless present in the listed source manifest.
 
 ## What “connect” means here
 

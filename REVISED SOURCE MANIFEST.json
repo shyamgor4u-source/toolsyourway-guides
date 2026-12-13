@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-13",
+  "scope": "Current targeted GitHub revisions; original source hashes are preserved separately at history paths",
+  "files": [
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo-input.json",
+      "bytes": 1063,
+      "sha256": "4566e585a93a3bde79cd3d3cfe8fdb2ae6ca3364fbd8c3cec4f381c82bdc00aa"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo-output.json",
+      "bytes": 1908,
+      "sha256": "70d7aef15211c1ea5f2031b9a8f0e21c7a02264b45d4784dca889313138e9163"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo.md",
+      "bytes": 843,
+      "sha256": "5d4017bc404d1e2ed54bcc7bd48bbe356aef67028fe2b0b11ef1e64d67dbacf4"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/ranking-rules.md",
+      "bytes": 1253,
+      "sha256": "c47a7cb853de430f9883b49cf5679119ca23aca1e54f78e079e1d6721bdb806e"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/scripts/prioritize.js",
+      "bytes": 3953,
+      "sha256": "47388bd9b5cb02a1eea4bc8c3e7da40c65fb03f54c3eccb1699704ef7c480dde"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/SKILL.md",
+      "bytes": 5443,
+      "sha256": "52d5e70ce5235b65b0e479bbafbc8a0310d3a71602fcd025e1108649fa6322b2"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/manual-skill/tyw-daily-priorities/references/demo-input.json",
+      "bytes": 1063,
+      "sha256": "4566e585a93a3bde79cd3d3cfe8fdb2ae6ca3364fbd8c3cec4f381c82bdc00aa"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/manual-skill/tyw-daily-priorities/references/demo-output.json",
+      "bytes": 1908,
+      "sha256": "70d7aef15211c1ea5f2031b9a8f0e21c7a02264b45d4784dca889313138e9163"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/manual-skill/tyw-daily-priorities/references/demo.md",
+      "bytes": 843,
+      "sha256": "5d4017bc404d1e2ed54bcc7bd48bbe356aef67028fe2b0b11ef1e64d67dbacf4"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/manual-skill/tyw-daily-priorities/references/ranking-rules.md",
+      "bytes": 1253,
+      "sha256": "c47a7cb853de430f9883b49cf5679119ca23aca1e54f78e079e1d6721bdb806e"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/manual-skill/tyw-daily-priorities/SKILL.md",
+      "bytes": 5457,
+      "sha256": "7a00be97c9f9e90966127629a38764c7641b46a27b09b08895f710f38ecedf89"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "guides/TYW-001/QUICK START PROMPT.txt",
+      "bytes": 7865,
+      "sha256": "40b7ec05e3084f5e020a437fd59a3521177740e634899f96742e8e4b65833909"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.1",
+      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/references/demo.md",
+      "bytes": 1963,
+      "sha256": "928fb56a5ec99927088a94e6a0f06ba47878d898346118d7c17ff994cf16f81d"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.1",
+      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/references/sales-evidence.md",
+      "bytes": 4120,
+      "sha256": "a40792c599581db669d09c011684edb06203eeeae63147de4ee36665efd32ad9"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.1",
+      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/SKILL.md",
+      "bytes": 6448,
+      "sha256": "3b0367feeaba9000a8ba2e5ff0b45baf8b525f66c41c37e4aee04e60915238f2"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.1",
+      "path": "guides/TYW-025/QUICK START PROMPT.txt",
+      "bytes": 12844,
+      "sha256": "d7173c5443389d7b375660dc41345cd6e69e83ba1441668c6953a02b9245aa47"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.3.0",
+      "path": "packages/TYW-001-v0.3.0-instruction-only.zip",
+      "bytes": 5400,
+      "sha256": "b4afc41b16317a241404ea40d2ebe35a941d77fff9b2ff084af7e6d8d271466f"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.1",
+      "path": "packages/TYW-025-v0.1.1-instruction-only.zip",
+      "bytes": 6129,
+      "sha256": "19420a64463707acd5ca120aa92fbfac6342d87871e9d911094f2ff55bfc3197"
+    }
+  ]
+}

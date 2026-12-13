@@ -18,3 +18,8 @@ The missing-example issue was corrected and a fresh fictional refusal/resumption
 
 ## Expanded collection review
 All 58 source folders passed structural validation; 28 JavaScript/CommonJS files passed syntax checks; ten original offline helper demos passed the published fixture comparisons. These results do not establish fresh AI/native/human acceptance for the original 48. Original TYW-001 and TYW-025 native failures remain blockers. Current account setup notes are sourced from official provider documentation dated 13 December 2026. Browser helper access failed before UI (os267), so no new native screenshots were captured. Setup and fictional practice guides now link each original source, including 14 copied input templates.
+
+
+## Targeted TYW-001 / TYW-025 revision — 13 December 2026
+
+Current source, starter and exact trial evidence are linked from each product TEST REPORT.md. Original byte fingerprints remain preserved at historical paths for these two products; a separate revised-source manifest tracks current versions. Three changed source folders passed the unmodified structural validator. TYW-001 has one controlled text trial and two separate helper CLI cases. TYW-025 has two controlled text trials with one private source-attribution partial. Native retesting failed before UI (os error 267). None of these results establishes native customer acceptance or readiness for sale. The Drive/master queue was not changed.

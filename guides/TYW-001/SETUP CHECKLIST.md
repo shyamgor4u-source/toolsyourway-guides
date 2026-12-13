@@ -1,29 +1,20 @@
-# Daily priorities — setup checklist
+# Set up Daily priorities
 
-TYW-001 · v0.2.0 · **Needs revision — not released for sale**
+Version 0.3.0. Start with a fictional example in a fresh chat.
 
-Includes executable helpers; see the original guide’s runtime requirements.
+1. Open [QUICK START PROMPT.txt](QUICK%20START%20PROMPT.txt). In GitHub choose Raw, then copy the entire file.
+2. Open your chosen assistant and paste those complete instructions into a new chat. This starts a guided text session; it does not establish native installation.
+3. Wait for the first question. Supply the fictional buyer input from [the observed walkthrough](EXAMPLE%20WALKTHROUGH.md), rather than copying its assistant answers.
+4. Answer questions about missing information. Approve the proposed ranking rules only when correct.
+5. Wait for the separate permission question. Approve processing only when ready; a refusal must pause it.
+6. Check the preview against your input. Ask for corrections or say “No changes”.
+7. Wait for a separate final-approval question. Give a fresh yes only after checking. Save the full final result.
+8. Stop if approvals are combined, missing facts are guessed or a refusal is ignored. Keep the failed conversation. To reset, open a fresh chat; remove any native import using that provider’s own controls if one was installed.
 
-## Step by step
-1. Read [README.md](README.md) for purpose, inputs, output and the quick check.
-2. Use [PRACTICE EXAMPLE.md](PRACTICE%20EXAMPLE.md) first, with fictional data.
-3. Read the full source and original guide below. This helper-based package needs a compatible code environment for execution; merely pasting one instruction file is not a complete installation.
-4. The complete named source folder is [here](skill-source/tyw-daily-priorities/SKILL.md). Keep that folder’s files together. For a compatible native loader, package the named folder, not the entire repository. Follow the [current provider guide](../../docs/PLATFORM%20SETUP.md); no native pass is implied.
-5. Ask to use the included fictional demo. Answer missing-input questions and approve the preview separately. If a required helper cannot run, stop that execution route or clearly label a small manual explanation. Never claim code ran when it did not.
-6. Inspect the preview against the source and quick check. Ask for changes; then give final approval separately.
-7. To pass an approved result to another skill, use the [manual handoff guide](../../docs/CONNECTING%20SKILLS.md). No mail/calendar/CRM account is connected by these files.
+## Optional native route
 
-## Original buyer guide and current limits
-The [original buyer guide](BUYER%20GUIDE.md) is retained unchanged; some menu references and optional helper-package descriptions are historical. Optional helper extras outside the copied source folder are not included as a validated install package.
+The script-free folder is [manual-skill/tyw-daily-priorities](manual-skill/tyw-daily-priorities/). The code-capable source is [skill-source/tyw-daily-priorities](skill-source/tyw-daily-priorities/); its helper requires Node.js and a host that can execute local scripts. Do not claim it ran when using pasted instructions. Use only an import format your account currently supports; [provider setup](../../docs/PLATFORM%20SETUP.md) explains the routes and limits. Extract an archive if needed; a supplied ZIP is not proof that any provider accepts it. Keep the named folder and references together.
 
-**Known native trial failure: this version remains Needs revision.** A local helper or manual example does not resolve that failure.
+No app account connection is needed for this supplied-text route. Any later sending or live account update is a separate, unconfigured workflow. Native retest unavailable: desktop helper failed before UI with "The directory name is invalid. (os error 267)". No new native provider pass or screenshot obtained.
 
-Claude: Pending
-
-ChatGPT / Codex: Codex installed/enabled; controlled guided dialogue passed; ChatGPT buyer install pending
-
-Gemini: Gemini v0.2.2 installed/activated and failed final approval again on 2026-11-17
-
-Scope: Local Codex install/helper + controlled AI dialogue; other platform/human tests pending
-
-Remaining checks: Automatic discovery, live Claude/Gemini/ChatGPT buyer installation and human usability trial
+[Download the instruction-only source archive](../../packages/TYW-001-v0.3.0-instruction-only.zip). This contains the named source folder; native import remains unverified.

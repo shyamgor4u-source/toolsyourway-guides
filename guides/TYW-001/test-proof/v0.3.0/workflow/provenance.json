@@ -1,0 +1,10 @@
+{
+  "executor": "/root/daily001_v030_trial",
+  "fork_turns": "none",
+  "source": "guides/TYW-001/QUICK START PROMPT.txt",
+  "source_sha256": "40B7EC05E3084F5E020A437FD59A3521177740E634899F96742E8E4B65833909",
+  "setup_bytes": 7865,
+  "tools_after_setup": "None, per separate executor attestation",
+  "capture": "Parent-authored buyer turns and exact tool-visible replies; complete actual final retained, no hidden logs read.",
+  "setup_attestation_excluded_from_workflow_counts": true
+}

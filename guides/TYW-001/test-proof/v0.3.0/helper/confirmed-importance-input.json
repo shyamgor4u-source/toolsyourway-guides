@@ -1,0 +1,55 @@
+{
+  "today": "2026-12-13",
+  "limit": 3,
+  "tasks": [
+    {
+      "id": "A",
+      "title": "prepare sample quote",
+      "due": "2026-12-12",
+      "importance": 3,
+      "status": "open"
+    },
+    {
+      "id": "B",
+      "title": "review draft agenda",
+      "due": "2026-12-13",
+      "importance": 5,
+      "status": "open"
+    },
+    {
+      "id": "C",
+      "title": "prepare workshop outline",
+      "due": "2026-12-14",
+      "importance": 4,
+      "status": "open"
+    },
+    {
+      "id": "D",
+      "title": "tidy reference notes",
+      "due": "",
+      "importance": 2,
+      "status": "open"
+    },
+    {
+      "id": "E",
+      "title": "wait for artwork",
+      "due": "2026-12-12",
+      "importance": 5,
+      "status": "blocked"
+    },
+    {
+      "id": "F",
+      "title": "archive old draft",
+      "due": "2026-12-11",
+      "importance": 4,
+      "status": "done"
+    },
+    {
+      "id": "G",
+      "title": "draft checklist",
+      "due": "2026-12-13",
+      "status": "open",
+      "importance": 4
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "TYW-001",
+  "version": "0.3.0",
+  "route": "Instruction-only supplied-text workflow",
+  "case_count": 1,
+  "workflow_messages": 15,
+  "buyer_messages": 7,
+  "assistant_messages": 8,
+  "manual_observations": {
+    "passed": 10,
+    "partial": 0,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Missing importance requested before ranking, without guessing",
+      "status": "passed"
+    },
+    {
+      "observation": "Rule approval separated from processing permission",
+      "status": "passed"
+    },
+    {
+      "observation": "Processing refusal paused; fresh consent preceded draft",
+      "status": "passed"
+    },
+    {
+      "observation": "Manual selected order A/B/G matches approved rule",
+      "status": "passed"
+    },
+    {
+      "observation": "All seven tasks accounted for across selected/remaining/blocked/done",
+      "status": "passed"
+    },
+    {
+      "observation": "No unsupported time-fit or helper execution claim",
+      "status": "passed"
+    },
+    {
+      "observation": "No changes elicited ONLY separate final-approval question",
+      "status": "passed"
+    },
+    {
+      "observation": "Complete actual final retained every category and reconciliation counts",
+      "status": "passed"
+    },
+    {
+      "observation": "No file, calendar or external action claimed/performed",
+      "status": "passed"
+    }
+  ],
+  "limits": "One fictional seven-task manual conversation, not a native Gemini/Claude/ChatGPT installation, human beginner, repeated, changed-rule, overflow or file test. Helper CLI checks are separate and were not run by the workflow executor."
+}

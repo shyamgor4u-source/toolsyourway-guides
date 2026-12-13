@@ -1,0 +1,16 @@
+{
+  "id": "TYW-001",
+  "version": "0.3.0",
+  "checked": "2026-12-13",
+  "stage": "Verification",
+  "sale_ready": false,
+  "route": "Controlled supplied-text instruction-only trial",
+  "summary": "One actual 15-message controlled fictional workflow; 10 manual observations passed. Two separate helper CLI cases matched independently specified expected IDs/counts.",
+  "remaining_issue": "None observed in the bounded case.",
+  "native_retest": "Native retest unavailable: desktop helper failed before UI with \"The directory name is invalid. (os error 267)\". No new native provider pass or screenshot obtained.",
+  "native_acceptance": "Unverified for this revision; historical failure evidence retained",
+  "human_beginner": "Not tested",
+  "live_integrations": "None configured or tested",
+  "source_starter_sha256": "40b7ec05e3084f5e020a437fd59a3521177740e634899f96742e8e4b65833909",
+  "historical_version": "0.2.0"
+}

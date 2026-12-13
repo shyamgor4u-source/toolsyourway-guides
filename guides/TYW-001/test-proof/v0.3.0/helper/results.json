@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "version": "0.3.0",
+  "helperSha256": "47388bd9b5cb02a1eea4bc8c3e7da40c65fb03f54c3eccb1699704ef7c480dde",
+  "cases": [
+    {
+      "case": "missing-importance",
+      "exitCode": 0,
+      "passed": true,
+      "method": "Actual bundled Node CLI; independently specified IDs and reconciliation counts checked",
+      "liveActions": false
+    },
+    {
+      "case": "confirmed-importance",
+      "exitCode": 0,
+      "passed": true,
+      "method": "Actual bundled Node CLI; independently specified IDs and reconciliation counts checked",
+      "liveActions": false
+    }
+  ],
+  "limits": "Two synthetic CLI cases; helper unchanged from prior source. Not proof that a manual or native assistant executed it."
+}

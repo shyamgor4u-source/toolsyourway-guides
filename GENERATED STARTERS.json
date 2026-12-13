@@ -173,7 +173,7 @@
     },
     {
       "id": "TYW-025",
-      "path": "guides/TYW-025/QUICK START PROMPT.txt",
+      "path": "guides/TYW-025/history/v0.1.0/QUICK START PROMPT.txt",
       "includedSources": [
         "SKILL.md",
         "references/demo.md",

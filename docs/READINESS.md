@@ -8,15 +8,15 @@ Checked 13 December 2026. **The collection cannot yet be described as fully work
 - All 28 copied JavaScript/CommonJS files passed syntax checks. This does not prove runtime behavior.
 - Ten original local helpers ran on their supplied fictional demos. TYW-001 matched the full published expected output; TYW-002–010 matched the selected expected fields published with their fixtures. These are bounded local checks, not native assistant workflows.
 - Each of the ten current Everyday Skills completed one fictional supplied-text workflow through actual final approval. Their checked manual observations passed. Explain This Simply v0.1.2 retains the labelled example and uncertainty; its earlier issues remain preserved.
-- 183 copied original skill-source files match their source fingerprints. The 48 original guides, 14 original input templates and 12 original full starters plus 26 complete combined manual starters are retained, alongside product-specific setup and practice guides.
+- 183 copied original skill-source files match their source fingerprints. The 48 original guides, 14 original input templates and 12 original full starters plus 26 complete combined manual starters (the old TYW-025 starter is archived), with a new TYW-001 script-free starter and revised current TYW-025 starter are retained, alongside product-specific setup and practice guides.
 
 [Machine-readable current checks](../checks/ALL%20SKILL%20CHECKS.json) · [Everyday trial reports](../everyday-skills/TEST%20SUMMARY.md)
 
 ## Still open
 
-Fresh native provider installation/behavior, human beginner usability, repeated reliability, changed-source/file branches and live account integrations have not been established for the whole collection. The original 48 did not receive new end-to-end AI conversations in this audit; their prior test status remains a historical record. Their structure/local helper checks must not be substituted for new native acceptance. The browser helper failed before opening, so no new process screenshots or native passes were obtained.
+Fresh native provider installation/behavior, human beginner usability, repeated reliability, changed-source/file branches and live account integrations have not been established for the whole collection. The latest targeted revision adds fresh controlled text conversations for TYW-001 and TYW-025 only; the other 46 original products did not receive new end-to-end AI conversations in this audit. Their structure/local helper checks must not be substituted for new native acceptance. The browser helper failed before opening, so no new process screenshots or native passes were obtained.
 
-**TYW-001 Daily Priorities and TYW-025 Sales Follow-up Draft retain known native approval-flow failures and stay Needs revision.** A passing local helper demo does not resolve those failures. TYW-036’s historical final-export limitation remains documented in its original guide.
+**TYW-001 v0.3.0 and TYW-025 v0.1.1 are in Verification after targeted controlled trials; native acceptance remains unresolved.** Daily Priorities passed one text case and two separate helper CLI cases. Sales Follow-up passed approval checkpoints in two text cases, with one private source-attribution observation partial. Historical native failures remain preserved. The fresh native retest failed before UI (os error 267), so these results do not establish a Gemini/Claude/ChatGPT regression pass. [Daily report](../guides/TYW-001/TEST%20REPORT.md) · [Sales report](../guides/TYW-025/TEST%20REPORT.md). TYW-036’s historical final-export limitation remains documented in its original guide.
 
 ## Original 48 source/setup inventory
 

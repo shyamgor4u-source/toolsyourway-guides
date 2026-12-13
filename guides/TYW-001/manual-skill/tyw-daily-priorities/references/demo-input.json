@@ -1,0 +1,54 @@
+{
+  "today": "2026-11-16",
+  "limit": 3,
+  "tasks": [
+    {
+      "id": "T1",
+      "title": "Send overdue client draft",
+      "due": "2026-11-15",
+      "importance": 4,
+      "status": "open"
+    },
+    {
+      "id": "T2",
+      "title": "Prepare interview questions",
+      "due": "2026-11-16",
+      "importance": 5,
+      "status": "open"
+    },
+    {
+      "id": "T3",
+      "title": "Review a video edit",
+      "due": "2026-11-16",
+      "importance": 3,
+      "status": "open"
+    },
+    {
+      "id": "T4",
+      "title": "Plan next week content",
+      "due": "2026-11-20",
+      "importance": 5,
+      "status": "open"
+    },
+    {
+      "id": "T5",
+      "title": "Completed invoice review",
+      "due": "2026-11-14",
+      "importance": 5,
+      "status": "done"
+    },
+    {
+      "id": "T6",
+      "title": "Await client feedback",
+      "due": "2026-11-16",
+      "importance": 4,
+      "status": "blocked"
+    },
+    {
+      "id": "T7",
+      "title": "Missing importance example",
+      "due": "2026-11-16",
+      "status": "open"
+    }
+  ]
+}

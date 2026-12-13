@@ -4,42 +4,42 @@
     {
       "id": "TYW-001",
       "version": "0.2.0",
-      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/SKILL.md",
+      "path": "guides/TYW-001/history/v0.2.0/skill-source/tyw-daily-priorities/SKILL.md",
       "bytes": 4426,
       "sha256": "efb6752b14d6c0e8e799e4ee57ca58655e6b0503c8099abe28bfdde2a66e3e60"
     },
     {
       "id": "TYW-001",
       "version": "0.2.0",
-      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo-input.json",
+      "path": "guides/TYW-001/history/v0.2.0/skill-source/tyw-daily-priorities/references/demo-input.json",
       "bytes": 1063,
       "sha256": "4566e585a93a3bde79cd3d3cfe8fdb2ae6ca3364fbd8c3cec4f381c82bdc00aa"
     },
     {
       "id": "TYW-001",
       "version": "0.2.0",
-      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo-output.json",
+      "path": "guides/TYW-001/history/v0.2.0/skill-source/tyw-daily-priorities/references/demo-output.json",
       "bytes": 1908,
       "sha256": "70d7aef15211c1ea5f2031b9a8f0e21c7a02264b45d4784dca889313138e9163"
     },
     {
       "id": "TYW-001",
       "version": "0.2.0",
-      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo.md",
+      "path": "guides/TYW-001/history/v0.2.0/skill-source/tyw-daily-priorities/references/demo.md",
       "bytes": 843,
       "sha256": "5d4017bc404d1e2ed54bcc7bd48bbe356aef67028fe2b0b11ef1e64d67dbacf4"
     },
     {
       "id": "TYW-001",
       "version": "0.2.0",
-      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/ranking-rules.md",
+      "path": "guides/TYW-001/history/v0.2.0/skill-source/tyw-daily-priorities/references/ranking-rules.md",
       "bytes": 1253,
       "sha256": "c47a7cb853de430f9883b49cf5679119ca23aca1e54f78e079e1d6721bdb806e"
     },
     {
       "id": "TYW-001",
       "version": "0.2.0",
-      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/scripts/prioritize.js",
+      "path": "guides/TYW-001/history/v0.2.0/skill-source/tyw-daily-priorities/scripts/prioritize.js",
       "bytes": 3953,
       "sha256": "47388bd9b5cb02a1eea4bc8c3e7da40c65fb03f54c3eccb1699704ef7c480dde"
     },
@@ -781,21 +781,21 @@
     {
       "id": "TYW-025",
       "version": "0.1.0",
-      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/SKILL.md",
+      "path": "guides/TYW-025/history/v0.1.0/skill-source/tyw-sales-follow-up-draft/SKILL.md",
       "bytes": 5215,
       "sha256": "104b7ed869a4dc96ec5c13704410f54d41312a1d006cd5cb85855dbe364c7fac"
     },
     {
       "id": "TYW-025",
       "version": "0.1.0",
-      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/references/demo.md",
+      "path": "guides/TYW-025/history/v0.1.0/skill-source/tyw-sales-follow-up-draft/references/demo.md",
       "bytes": 1963,
       "sha256": "928fb56a5ec99927088a94e6a0f06ba47878d898346118d7c17ff994cf16f81d"
     },
     {
       "id": "TYW-025",
       "version": "0.1.0",
-      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/references/sales-evidence.md",
+      "path": "guides/TYW-025/history/v0.1.0/skill-source/tyw-sales-follow-up-draft/references/sales-evidence.md",
       "bytes": 4120,
       "sha256": "a40792c599581db669d09c011684edb06203eeeae63147de4ee36665efd32ad9"
     },

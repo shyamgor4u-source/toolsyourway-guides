@@ -1,46 +1,28 @@
-# Daily priorities
+# Daily priorities — TYW-001
 
-[Step-by-step setup](SETUP%20CHECKLIST.md) · [Fictional practice input](PRACTICE%20EXAMPLE.md) · [Start here](../../docs/START%20HERE.md) · [Manual connection guide](../../docs/CONNECTING%20SKILLS.md)
-
-**TYW-001 · v0.2.0 · Needs revision · Not released for sale**
-
-## Purpose in one sentence
 Helps you choose up to three tasks to focus on today.
 
-## What you provide
-Your tasks, importance, deadlines and anything blocking progress.
+Version **0.3.0** · **Verification** · **Not ready for sale**.
 
-## What you receive
-A short priority list with reasons and unresolved questions.
+[Start the skill](QUICK%20START%20PROMPT.txt) · [Step-by-step setup](SETUP%20CHECKLIST.md) · [Observed example](EXAMPLE%20WALKTHROUGH.md) · [Test report](TEST%20REPORT.md)
 
-## Check the result immediately
-Compare the proposed priorities with the original list. There should be no more than three selected tasks, with a reason for each; blocked or missing-information tasks must stay visible.
+Provide tasks, importance, deadlines, blocked/completed status and the date. Get selected priorities, remaining tasks and unresolved gaps. Check that every input task is accounted for and that the approved ordering is followed. The new script-free route uses manual ranking on at most 20 tasks; it must disclose that the helper did not run. The original code-capable source still includes the unchanged local helper.
 
-This is a first inspection, not proof of factual accuracy, repeatability or business results. Escalate checks requiring domain or language expertise to an appropriate human reviewer.
+## What changed
 
-## Setup
-1. Read the [original buyer guide](BUYER%20GUIDE.md). It explains the package format and product-specific installation limits.
-2. Use the supported format and keep supporting resources together. A chat upload alone is not a native installation.
-3. Some candidates include code helpers; a universal one-click installation route has not been established. This repository holds guides, not every complete install package.
+- Added a complete script-free starter and named instruction-only source folder.
+- Rule approval, processing permission, review and final approval are separate checkpoints.
+- “No changes” answers the review question; it must trigger a fresh final-approval question, then wait.
+- The final repeats all task categories and reconciliation counts.
 
-## First walkthrough
-1. Ask: “Use Daily priorities. Help me practise with the included fictional demo.”
-2. Supply a small fictional example; leave unknown facts unknown.
-3. Review the assistant’s interpretation and rules. Give each requested permission separately.
-4. Compare the preview against your original information using the quick check above.
-5. Ask for corrections and give final approval separately. Stop and retain the conversation if facts are invented or approval steps are skipped.
+## Evidence and limits
 
-## Current limits
-**Observed failure: this candidate needs revision. Private evaluation only; a plausible output is not a passing trial.**
+One actual 15-message controlled fictional workflow; 10 manual observations passed. Two separate helper CLI cases matched independently specified expected IDs/counts.
 
-Scope: Local Codex install/helper + controlled AI dialogue; other platform/human tests pending
+Remaining issue: None observed in the bounded case.
 
-Claude: Pending
+Native retest unavailable: desktop helper failed before UI with "The directory name is invalid. (os error 267)". No new native provider pass or screenshot obtained. Historical native failures are preserved; these controlled trials do not establish Gemini, Claude or ChatGPT installation or customer acceptance. No email, CRM, calendar or other live account is connected.
 
-ChatGPT / Codex: Codex installed/enabled; controlled guided dialogue passed; ChatGPT buyer install pending
+The unchanged [original buyer guide](BUYER%20GUIDE.md) describes historical v0.2.0; its version/readiness statements do not describe this revision. [Historical files](history/v0.2.0/) retain the prior source and native evidence. The Drive/master queue was not updated by this GitHub revision.
 
-Gemini: Gemini v0.2.2 installed/activated and failed final approval again on 2026-11-17
-
-Remaining checks: Automatic discovery, live Claude/Gemini/ChatGPT buyer installation and human usability trial
-
-Source: existing ToolsYourWay catalogue and versioned buyer guide. Original text is retained without rewriting its historical installation references; account interfaces may change. Nothing in this guide sends messages, grants access, updates records or changes the product’s release status.
+[Download the instruction-only source archive](../../packages/TYW-001-v0.3.0-instruction-only.zip). This contains the named source folder; native import remains unverified.
