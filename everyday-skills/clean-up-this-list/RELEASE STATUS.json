@@ -1,0 +1,23 @@
+{
+  "skill": "clean-up-this-list",
+  "version": "0.1.0",
+  "checked": "2026-12-13",
+  "stage": "Verification",
+  "sale_ready": false,
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "source_sha256": "84d2c5db083ae9ef3d5ef60e909bff68f2b281e3bcd6415d1979cf8fc460a021",
+  "scope": "One fictional supplied-text conversation through actual preview and explicit final approval",
+  "native_platform_installation": "Unverified for Claude, ChatGPT and Gemini",
+  "human_beginner_acceptance": "Unverified",
+  "repeated_reliability": "Unverified",
+  "files_and_live_integrations": "Not tested; no external changes",
+  "limits": "One fictional five-row case, not large-file, identity, contact deliverability, changed-rule or repeated testing. No real file was overwritten, and native/human acceptance remains unverified."
+}

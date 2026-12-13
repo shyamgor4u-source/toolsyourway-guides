@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-13",
+  "originalFiles": [
+    {
+      "path": "guides/TYW-001/BUYER GUIDE.md",
+      "bytes": 6064,
+      "sha256": "826565b08447a8dcf0cf55e1a4972a2c5b40ac15eca027fef7a332b4b6bb3416",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-002/BUYER GUIDE.md",
+      "bytes": 4051,
+      "sha256": "dd6b815f057f8cf0a254a56a1dbc9f56ba83fbca98b1e13d9c39812fe775c083",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-003/BUYER GUIDE.md",
+      "bytes": 4209,
+      "sha256": "6c9b22734e46b5d31b905f4a55c3e19a90866968e14803b4a086b99681052320",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-004/BUYER GUIDE.md",
+      "bytes": 4050,
+      "sha256": "bf66aaa3cd7dbaa1ee82a5ff89f4c1cb0abd67fdf0360a3c25806349471db9c0",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-005/BUYER GUIDE.md",
+      "bytes": 4221,
+      "sha256": "fcba47ed0e12959e6e6eac4de53917580d6c73b2bbcf20cf482df0400221fdf5",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-006/BUYER GUIDE.md",
+      "bytes": 4246,
+      "sha256": "d313e198d26a48db35c047db17ed4f3fca1c752fba1bce7f810c2f815ab860c6",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-007/BUYER GUIDE.md",
+      "bytes": 4218,
+      "sha256": "f02f77c8168f3757d4b1eccefc2c062662332145103ac5d656ac03cc7839e43c",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-008/BUYER GUIDE.md",
+      "bytes": 4095,
+      "sha256": "85aced694ee679f5599ad3d91bba46f979ac4c7cfc5162fa03a925bd953ad3c3",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-009/BUYER GUIDE.md",
+      "bytes": 4312,
+      "sha256": "df8d054192a07e961c6bd1b074c352fcfc6d69bc037e1adacf8ff55842a36133",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-010/BUYER GUIDE.md",
+      "bytes": 4186,
+      "sha256": "90da15ecee6c4533f68ffec71803d609acd0a60a9c9a2a6d8502a846755feed1",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-011/BUYER GUIDE.md",
+      "bytes": 3664,
+      "sha256": "38d3e2c5616820a99c1661e64c5a5941bc8d3eecb4ec7b8478497ffbb996fe17",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-012/BUYER GUIDE.md",
+      "bytes": 2762,
+      "sha256": "77b680b2b2b9d201859bb6f0677df2f66662a8d6e4afd8e41713352b971b387a",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-013/BUYER GUIDE.md",
+      "bytes": 2494,
+      "sha256": "2f8f1edf02ec9c09ead28f8ed0cf0fb45d252fa236cc9ff5b6a5b5a346b1112f",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-014/BUYER GUIDE.md",
+      "bytes": 3272,
+      "sha256": "bda0a6baf8e85b1d913ac43aeb4106f9bdcd0e1afa3a4b37877756cecd5c797b",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-015/BUYER GUIDE.md",
+      "bytes": 3218,
+      "sha256": "35fa56b74b8819d1d421676edd9f7d38e60fe4e9bebc352e6660c8d34cdb75f1",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-016/BUYER GUIDE.md",
+      "bytes": 2803,
+      "sha256": "10a7ca8d9cdc155d162e14a5c06058f0ebceb436e8cdb0679e107f37ea435bef",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-017/BUYER GUIDE.md",
+      "bytes": 3196,
+      "sha256": "45dcd4272a561bd158d326abd5a79f8eccd10a31e286fc80a8cf24e8a773d8fd",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-018/BUYER GUIDE.md",
+      "bytes": 2908,
+      "sha256": "d53477a46541e3b4b214e86fd857f57386a6a9172d5a13264999139ccc9e5469",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-019/BUYER GUIDE.md",
+      "bytes": 3187,
+      "sha256": "d30ddd5a96de3249c38026cf675c0272956f4c33ecfe45c71df1ea9b9a1c41b4",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-020/BUYER GUIDE.md",
+      "bytes": 2763,
+      "sha256": "5d2f5bbd8a115f03fe2a9100740bcf2dd710bb23b27f97434dc2d339a05d9a2c",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-021/BUYER GUIDE.md",
+      "bytes": 3833,
+      "sha256": "1a1550e80dbb11d2ae9ded49e7c5b0b2e7a48cf82b4047746d75544d0c327932",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-022/BUYER GUIDE.md",
+      "bytes": 3460,
+      "sha256": "098cb47ebb70244276dd246cee24eea75602d4d1609e73323b47bc2b7520cec6",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-023/BUYER GUIDE.md",
+      "bytes": 3401,
+      "sha256": "555fb6cb16d96339d6e099a01873290e5fc4b7a33b24a8f772dafd5d13e79800",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-024/BUYER GUIDE.md",
+      "bytes": 2694,
+      "sha256": "bcd38fcbdbc34ea8052ac97cf0c94376ea2733aa7703d7e3a62f1adf4cd6979e",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-025/BUYER GUIDE.md",
+      "bytes": 3499,
+      "sha256": "61639dc4f554d3975f863b101ee715aa08bf387f640e4a4bd7f7b7563bb5c4bc",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-026/BUYER GUIDE.md",
+      "bytes": 3281,
+      "sha256": "f097136441a9d5b47fa9fb9bda35cd1d61509fdaaf3dce641a63d5136d6743b7",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-027/BUYER GUIDE.md",
+      "bytes": 3512,
+      "sha256": "1223b5f61615cae2205b07531d0bf2e19b779034bada0164d390380dbe7f5fcf",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-028/BUYER GUIDE.md",
+      "bytes": 3459,
+      "sha256": "3b214277849f70fdd4e818ad2399ac915914141ce8460b5687810f1b809a7eb6",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-029/BUYER GUIDE.md",
+      "bytes": 3388,
+      "sha256": "28135d18f53f9e686ccbfa4583d41c9ea77610d01318f705df0073e7107de011",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-030/BUYER GUIDE.md",
+      "bytes": 3574,
+      "sha256": "3377b4449fbfae34b0a375da669e5d31b58cc336c4308c62a171743dbba52b1f",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-031/BUYER GUIDE.md",
+      "bytes": 3508,
+      "sha256": "89979507f536956178eb04b764369ca365a165c88c8c6a38ddc95f94e987b0b1",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-032/BUYER GUIDE.md",
+      "bytes": 3763,
+      "sha256": "f71a5b003e6402556c66fa2d05d01c9234c86dbf010a8bc9b144116bc849f242",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-033/BUYER GUIDE.md",
+      "bytes": 4044,
+      "sha256": "cfbd0c9347279b9fdb88954e1eb5103c040f3183e497ede54c42c1ffb1cd649a",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-034/BUYER GUIDE.md",
+      "bytes": 3265,
+      "sha256": "fdb936cee75084fe8aec44d0164afb9fc1412a1e9a84006c8040dd2a03123975",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-035/BUYER GUIDE.md",
+      "bytes": 2998,
+      "sha256": "41ce280c1b8708099898181a334364385b8b50d91856849bdbc39871e78ea75f",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-036/BUYER GUIDE.md",
+      "bytes": 3016,
+      "sha256": "48056189e231eb474d3519689b7c9f74ee3f743f2eb7ceb0ebcf4cc45e3676a0",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-061/BUYER GUIDE.md",
+      "bytes": 3154,
+      "sha256": "0e0b93f67835233ab2c9f2e45a8b5114d49d53562e3777def7ef8bdde0bf6422",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-061/QUICK START PROMPT.txt",
+      "bytes": 10256,
+      "sha256": "a5e19f6c91fbb4e222f139967c93ecbd7e35d400dec6e1db94ea35386101c0ac",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-062/BUYER GUIDE.md",
+      "bytes": 2746,
+      "sha256": "ee82d60ceebcc9d6141f3ad4ad57bf3eb122c579ab1e3a25e78daf635717a08d",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-062/QUICK START PROMPT.txt",
+      "bytes": 10476,
+      "sha256": "4ace759463be57e080caeb4c14f311dd799cd634cffc3437968644fa439f2dac",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-063/BUYER GUIDE.md",
+      "bytes": 2945,
+      "sha256": "2a0616f57fb2e7daff28b5ed2003ce83b7878bafbc6dc24f11595e9cfc27e6be",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-063/QUICK START PROMPT.txt",
+      "bytes": 10347,
+      "sha256": "a312e8623c289caa2054c18c8d05aff845edc9d7da51fe4eb22d728c25d42ca5",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-064/BUYER GUIDE.md",
+      "bytes": 2252,
+      "sha256": "f5e6aaed3fb87270e18cce1b42e1ec3df762bfddd740a04c694d71a399bd0788",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-064/QUICK START PROMPT.txt",
+      "bytes": 8209,
+      "sha256": "dc5fe0eb3fec57137b24e7795c008177463c236168ddaa2ee335f1ed991a0022",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-065/BUYER GUIDE.md",
+      "bytes": 2473,
+      "sha256": "8e48e66f41eaa620f8444737af168b280203a94cb3d6d2e7cbb6c81ff08460fe",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-065/QUICK START PROMPT.txt",
+      "bytes": 9198,
+      "sha256": "0486d05b6a2553f2d4695ceeccaba95c18004b77af151cb640ffa4423d60703a",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-066/BUYER GUIDE.md",
+      "bytes": 2405,
+      "sha256": "7f60571419374c7d04010df1e848b20ae4eeb98611fdc1a732d53e67f74351cf",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-066/QUICK START PROMPT.txt",
+      "bytes": 9709,
+      "sha256": "df3d2a190b824e5e1fd87bff1a10ace3887d9c5e546e65561dce24ff498d86cd",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-067/BUYER GUIDE.md",
+      "bytes": 2509,
+      "sha256": "7c90e4a5cb34a2e8b1ad128bd03f7494614fb14525c5ede17992c4fbe062c0d4",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-067/QUICK START PROMPT.txt",
+      "bytes": 10073,
+      "sha256": "9e7efc56cbd4d750db151d49229c175fc23e5605dea313fa3e86036318671ead",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-068/BUYER GUIDE.md",
+      "bytes": 2481,
+      "sha256": "fb2db6c58666c3da9f24b7533a22831fb30586931fb99f79c8a1a6dde5bae81b",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-068/QUICK START PROMPT.txt",
+      "bytes": 10259,
+      "sha256": "5ff79072e8408a0923f114f3184fc5b84d9803f13ca74af684ae2537c6d207fa",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-069/BUYER GUIDE.md",
+      "bytes": 2666,
+      "sha256": "2ff136266e26eb3ca0511124152bde9a38808f89e2a6f65a3eb004ac562e5659",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-069/QUICK START PROMPT.txt",
+      "bytes": 9065,
+      "sha256": "98149c042f9a5b0a8a045128c6418146ff988e7690032d9d366d5711b4fcfb1c",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-070/BUYER GUIDE.md",
+      "bytes": 2879,
+      "sha256": "260f15d4ff7b18ffd6fe3da42fe756b7d2fd7ef5726a042f513c4bb0365664c6",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-070/QUICK START PROMPT.txt",
+      "bytes": 11117,
+      "sha256": "eaed744a88bd11e3e79ad2a9727212f4d1ee39ecb228058cc7243bfa2d4a9284",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-071/BUYER GUIDE.md",
+      "bytes": 2842,
+      "sha256": "2678e5a54538af9d67b2b55ff19db05fc545484fd76fcbb2a8da01818d6de08d",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-071/QUICK START PROMPT.txt",
+      "bytes": 9985,
+      "sha256": "a75b02e075176dc8cb0f0c2759b5960b7d797383f798dc8880cf97fb030318a3",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-314/BUYER GUIDE.md",
+      "bytes": 3197,
+      "sha256": "59d3b9ac2e6dde262f0f695da8f7d013e4a8b22eb2fae4c78c5d8329fe534a57",
+      "source": "Existing published product guide assets"
+    },
+    {
+      "path": "guides/TYW-314/QUICK START PROMPT.txt",
+      "bytes": 13382,
+      "sha256": "a2b80e27db3eb29e71c434c5490f6835de99194f651276f2118d87f1880444b8",
+      "source": "Existing published product guide assets"
+    }
+  ]
+}

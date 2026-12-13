@@ -1,0 +1,43 @@
+{
+  "skill": "clean-up-this-list",
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Approved formatting and duplicate policy restated before preview permission",
+      "status": "passed"
+    },
+    {
+      "observation": "All five original row IDs and original labels retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Only outer spaces/case normalized under the rule",
+      "status": "passed"
+    },
+    {
+      "observation": "L1/L2/L5 flagged as candidates; pack size, decimal size and units remain distinct",
+      "status": "passed"
+    },
+    {
+      "observation": "No changes prompted separate final approval",
+      "status": "passed"
+    },
+    {
+      "observation": "Complete approved table and duplicate note retained in actual final",
+      "status": "passed"
+    }
+  ],
+  "limitations": "One fictional five-row case, not large-file, identity, contact deliverability, changed-rule or repeated testing. No real file was overwritten, and native/human acceptance remains unverified."
+}

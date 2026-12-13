@@ -1,0 +1,29 @@
+# Notes to Checklist
+
+**Version 0.1.0 — new development candidate; not released for sale.**
+
+## Purpose in one sentence
+Turn messy notes into a clear list of things to do.
+
+## What to provide
+Notes, source labels and any known owners or deadlines.
+
+## What you get
+A checklist with source references and missing owners or dates flagged.
+
+## Check the result immediately
+Trace each task to a note; missing owners/dates must remain questions and requests must not become confirmed commitments.
+
+A quick check is useful for spotting errors; it does not prove complete accuracy or reliability.
+
+## Setup and walkthrough
+1. Open [QUICK START PROMPT.txt](QUICK%20START%20PROMPT.txt), copy the complete text and paste it into a fresh assistant chat. This is a manual prompt session, not a native installation.
+2. Answer its outcome question. Use [PRACTICE EXAMPLE.md](PRACTICE%20EXAMPLE.md) first, with fictional information.
+3. Supply missing details and separately permit the preview.
+4. Review it using the quick check, ask for changes, and give final approval separately.
+5. Keep the full final result. Nothing is sent, published or updated by this skill.
+
+The alternative skill folder contains SKILL.md for compatible loaders, but native Claude/ChatGPT/Gemini installation and behavior remain unverified. No API key or login integration is needed for the text design; provider costs, limits and privacy terms apply. Never paste secrets or unnecessary personal data.
+
+## Test evidence
+See TEST REPORT.md and test-proof/ when present. One fictional case does not establish beginner acceptance or repeated reliability. New everyday skills are separate from the original 48 guide folders and are not counted as finished master-library recipes.

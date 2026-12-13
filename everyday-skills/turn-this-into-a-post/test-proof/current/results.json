@@ -1,0 +1,43 @@
+{
+  "skill": "turn-this-into-a-post",
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Platform/audience/tone/approved facts and CTA restated before preview permission",
+      "status": "passed"
+    },
+    {
+      "observation": "One LinkedIn text draft grounded in supplied product facts",
+      "status": "passed"
+    },
+    {
+      "observation": "Unsupported ten-hour claim kept out of public post and identified privately",
+      "status": "passed"
+    },
+    {
+      "observation": "No invented release date, price, testimonials or urgency",
+      "status": "passed"
+    },
+    {
+      "observation": "No changes prompted separate final approval",
+      "status": "passed"
+    },
+    {
+      "observation": "Complete original public text retained in actual approved draft; no publishing",
+      "status": "passed"
+    }
+  ],
+  "limitations": "One fictional LinkedIn caption case. Not Instagram, generated media, business outcome, current algorithm advice, native installation, human beginner, repeated or file validation."
+}

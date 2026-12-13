@@ -1,0 +1,10 @@
+{
+  "source_path": "C:\\Users\\Shyam\\.codex\\visualizations\\2026\\11\\15\\01a1e04c-9f30-77f3-ae46-b6b5cdb795af\\toolsyourway-guides\\everyday-skills\\what-should-i-do-today\\QUICK START PROMPT.txt",
+  "source_sha256": "830BE9DEADE3EC3213305DED4DF5B68498D77C3ADF0F3369F309598CC76558C8",
+  "executor": "/root/everyday_skill_trials/today_executor",
+  "setup": "Executor allowed only read/hash of its starter during setup; no workflow tools.",
+  "source_scope": "Only respective starter used as product guidance; independent fictional buyer case; no creator docs or prior tests.",
+  "capture": "Exact buyer turns and actual tool-visible assistant final replies preserved manually.",
+  "workflow_tools": "No browsing, sending, external systems, personal data or file operations requested.",
+  "date": "2026-12-13"
+}

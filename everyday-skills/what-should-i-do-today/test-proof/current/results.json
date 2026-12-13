@@ -1,0 +1,43 @@
+{
+  "skill": "what-should-i-do-today",
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Rule/date restatement before preview permission",
+      "status": "passed"
+    },
+    {
+      "observation": "Preview only after consent",
+      "status": "passed"
+    },
+    {
+      "observation": "Done and blocked tasks excluded and retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Eligible order follows supplied rule; no time-fit claim",
+      "status": "passed"
+    },
+    {
+      "observation": "Separate final approval after No changes",
+      "status": "passed"
+    },
+    {
+      "observation": "Complete final reproduced",
+      "status": "passed"
+    }
+  ],
+  "limitations": "One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested."
+}

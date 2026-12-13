@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-13",
+  "originalGuideFolders": 48,
+  "newEverydaySkills": 10,
+  "originalCopiedFiles": 60,
+  "originalFilesSha256Match": true,
+  "tenStarterSkillPairsIdentical": true,
+  "oneSentencePurposeAndQuickCheckForAll58": true,
+  "highConfidenceCredentialScan": "No matches",
+  "manualPrivacyReviewFiles": [
+    "guides\\TYW-063\\QUICK START PROMPT.txt",
+    "VALIDATION NOTES.md"
+  ],
+  "limits": "Pattern scan is not a comprehensive security certification. Inspect any flagged files manually. Functional trial results are separate."
+}

@@ -1,0 +1,23 @@
+{
+  "skill": "turn-this-into-a-post",
+  "version": "0.1.0",
+  "checked": "2026-12-13",
+  "stage": "Verification",
+  "sale_ready": false,
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "source_sha256": "3084f02ce773b58f5d0168603e286e2496411c4a7e81ac1650b88702ac39a62b",
+  "scope": "One fictional supplied-text conversation through actual preview and explicit final approval",
+  "native_platform_installation": "Unverified for Claude, ChatGPT and Gemini",
+  "human_beginner_acceptance": "Unverified",
+  "repeated_reliability": "Unverified",
+  "files_and_live_integrations": "Not tested; no external changes",
+  "limits": "One fictional LinkedIn caption case. Not Instagram, generated media, business outcome, current algorithm advice, native installation, human beginner, repeated or file validation."
+}

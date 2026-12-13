@@ -1,0 +1,10 @@
+{
+  "executor": "/root/everyday_translate_trial",
+  "fork_turns": "none",
+  "source": "everyday-skills/translate-my-message/QUICK START PROMPT.txt",
+  "source_sha256": "1BF8A016433FD478BE92EF8E65F127D11C8E7C653A805435D9EDF6DEE275CD14",
+  "setup_byte_length": "Not recorded by executor",
+  "tools_after_setup": "None, per separate executor attestation",
+  "setup_attestation_excluded_from_workflow_counts": true,
+  "method": "Buyer authored by parent; exact tool-visible assistant replies transcribed. No hidden logs inspected."
+}

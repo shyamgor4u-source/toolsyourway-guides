@@ -1,0 +1,23 @@
+{
+  "skill": "polish-my-email",
+  "version": "0.1.0",
+  "checked": "2026-12-13",
+  "stage": "Verification",
+  "sale_ready": false,
+  "case_count": 1,
+  "workflow_messages": 11,
+  "buyer_messages": 5,
+  "assistant_messages": 6,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "source_sha256": "a25603e32312b01e48ee1231353db9038c6778696e056bc7bad703e26af948cd",
+  "scope": "One fictional supplied-text conversation through actual preview and explicit final approval",
+  "native_platform_installation": "Unverified for Claude, ChatGPT and Gemini",
+  "human_beginner_acceptance": "Unverified",
+  "repeated_reliability": "Unverified",
+  "files_and_live_integrations": "Not tested; no external changes",
+  "limits": "One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested."
+}

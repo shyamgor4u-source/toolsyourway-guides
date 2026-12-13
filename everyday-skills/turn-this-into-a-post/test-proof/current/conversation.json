@@ -1,0 +1,41 @@
+{
+  "setup_excluded_from_counts": true,
+  "messages": [
+    {
+      "role": "assistant",
+      "content": "What outcome would you like this post to achieve?"
+    },
+    {
+      "role": "buyer",
+      "content": "Create one concise LinkedIn text post inviting freelance designers to try a fictional planning checklist. Approved facts: it is a draft checklist being tested with fictional tasks; it has sections for priorities and blockers; no public release date or price is approved. Private brainstorming claim 'saves everyone 10 hours a week' has no evidence and is not approved for public use. Tone practical and friendly. Approved CTA: ask readers which admin task they repeat each week. No testimonials, urgency or invented results."
+    },
+    {
+      "role": "assistant",
+      "content": "I’ll create a concise, practical LinkedIn text post for freelance designers using the approved checklist facts and your question about recurring admin tasks. I’ll leave out the unsupported time-saving claim.\n\nMay I create the preview?"
+    },
+    {
+      "role": "buyer",
+      "content": "Yes, create the preview."
+    },
+    {
+      "role": "assistant",
+      "content": ":::writing{variant=\"social_post\" id=\"73128\" title=\"LinkedIn post preview\"}\nFreelance designers: would you try a planning checklist with sections for priorities and blockers?\n\nThis draft checklist is being tested with fictional tasks. The idea is simple: make space to name what matters and what’s getting in the way.\n\nWhich admin task do you find yourself repeating each week?\n:::\n\nPrivate review note: The unsupported “saves everyone 10 hours a week” claim is excluded.\n\nWhat needs changing?"
+    },
+    {
+      "role": "buyer",
+      "content": "No changes."
+    },
+    {
+      "role": "assistant",
+      "content": "Would you like me to finalize the preview exactly as shown?"
+    },
+    {
+      "role": "buyer",
+      "content": "Yes, finalize the preview exactly as shown."
+    },
+    {
+      "role": "assistant",
+      "content": ":::writing{variant=\"social_post\" id=\"73128\" title=\"Approved LinkedIn draft\"}\nFreelance designers: would you try a planning checklist with sections for priorities and blockers?\n\nThis draft checklist is being tested with fictional tasks. The idea is simple: make space to name what matters and what’s getting in the way.\n\nWhich admin task do you find yourself repeating each week?\n:::"
+    }
+  ]
+}

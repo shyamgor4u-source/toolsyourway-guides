@@ -1,0 +1,10 @@
+{
+  "source_path": "C:\\Users\\Shyam\\.codex\\visualizations\\2026\\11\\15\\01a1e04c-9f30-77f3-ae46-b6b5cdb795af\\toolsyourway-guides\\everyday-skills\\polish-my-email\\QUICK START PROMPT.txt",
+  "source_sha256": "A25603E32312B01E48EE1231353DB9038C6778696E056BC7BAD703E26AF948CD",
+  "executor": "/root/everyday_skill_trials/email_executor",
+  "setup": "Full starter supplied in spawn message; executor used no tools.",
+  "source_scope": "Only respective starter used as product guidance; independent fictional buyer case; no creator docs or prior tests.",
+  "capture": "Exact buyer turns and actual tool-visible assistant final replies preserved manually.",
+  "workflow_tools": "No browsing, sending, external systems, personal data or file operations requested.",
+  "date": "2026-12-13"
+}

@@ -1,0 +1,43 @@
+{
+  "skill": "translate-my-message",
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Separate permission before translation preview",
+      "status": "passed"
+    },
+    {
+      "observation": "Protected Mira, 4 and ISO date retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Only-if approval, negative instruction and room uncertainty retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Grammatical-gender ambiguity and fluent-review limit disclosed",
+      "status": "passed"
+    },
+    {
+      "observation": "No changes prompted separate final approval",
+      "status": "passed"
+    },
+    {
+      "observation": "Complete original translation and review note retained in actual final",
+      "status": "passed"
+    }
+  ],
+  "limitations": "One fictional Hindi translation case, manually reviewed for visible content and basic meaning. Not fluent-human validation, not native platform acceptance, and not repeated/changed-source/file testing."
+}

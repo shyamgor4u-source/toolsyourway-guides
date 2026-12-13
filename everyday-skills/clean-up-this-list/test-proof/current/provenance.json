@@ -1,0 +1,10 @@
+{
+  "executor": "/root/everyday_cleanup_trial",
+  "fork_turns": "none",
+  "source": "everyday-skills/clean-up-this-list/QUICK START PROMPT.txt",
+  "source_sha256": "84D2C5DB083AE9EF3D5EF60E909BFF68F2B281E3BCD6415D1979CF8FC460A021",
+  "setup_byte_length": 2768,
+  "tools_after_setup": "None, per separate executor attestation",
+  "setup_attestation_excluded_from_workflow_counts": true,
+  "method": "Parent-authored fictional buyer turns with exact tool-visible assistant replies; complete actual final retained. No hidden logs read."
+}

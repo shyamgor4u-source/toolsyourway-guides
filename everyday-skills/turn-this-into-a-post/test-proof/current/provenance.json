@@ -1,0 +1,10 @@
+{
+  "executor": "/root/everyday_post_trial",
+  "fork_turns": "none",
+  "source": "everyday-skills/turn-this-into-a-post/QUICK START PROMPT.txt",
+  "source_sha256": "3084f02ce773b58f5d0168603e286e2496411c4a7e81ac1650b88702ac39a62b",
+  "setup_byte_length": 2763,
+  "tools_after_setup": "None, per separate executor attestation",
+  "setup_attestation_excluded_from_workflow_counts": true,
+  "method": "Parent-authored fictional buyer turns; exact tool-visible replies and complete actual final preserved; no hidden logs read."
+}

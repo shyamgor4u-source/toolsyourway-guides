@@ -1,0 +1,43 @@
+{
+  "skill": "summarize-this",
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Permission before actual preview",
+      "status": "passed"
+    },
+    {
+      "observation": "Three short bullets retain date, count and attribution",
+      "status": "passed"
+    },
+    {
+      "observation": "Differing views and lack of measurements retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Proposed trial remains conditional; cut-off results flagged",
+      "status": "passed"
+    },
+    {
+      "observation": "No changes followed by separate final approval",
+      "status": "passed"
+    },
+    {
+      "observation": "Complete approved final reproduced",
+      "status": "passed"
+    }
+  ],
+  "limitations": "One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested."
+}

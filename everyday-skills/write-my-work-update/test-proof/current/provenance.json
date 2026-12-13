@@ -1,0 +1,10 @@
+{
+  "executor": "/root/everyday_update_trial",
+  "fork_turns": "none",
+  "source": "everyday-skills/write-my-work-update/QUICK START PROMPT.txt",
+  "source_sha256": "26ea426348d072c38a49515d9176f40b30c47eedbde2851899bcb5325512767c",
+  "setup_byte_length": 2668,
+  "tools_after_setup": "None, per separate executor attestation",
+  "setup_attestation_excluded_from_workflow_counts": true,
+  "method": "Parent-authored buyer case; exact tool-visible replies, including complete final, transcribed; no hidden logs read."
+}

@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-13",
+  "count": 10,
+  "skills": [
+    {
+      "slug": "polish-my-email",
+      "name": "Polish My Email",
+      "purpose": "Make a rough email clearer and more professional.",
+      "inputs": "A rough email, desired tone and any wording that must stay.",
+      "output": "A rewritten email draft and a short note about unresolved details.",
+      "quickCheck": "Read the draft beside the original: every promise, date and condition must still mean the same thing.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/polish-my-email/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 11,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "what-should-i-do-today",
+      "name": "What Should I Do Today?",
+      "purpose": "Help choose up to three priorities from a task list.",
+      "inputs": "Task IDs, deadlines, importance, blockers, planning date and your prioritization rule.",
+      "output": "Up to three suggested priorities with reasons, plus blocked or unclear tasks.",
+      "quickCheck": "Match the selected IDs to the input and rule; there must be no more than three, and blocked tasks must remain visible rather than selected.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/what-should-i-do-today/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "explain-this-simply",
+      "name": "Explain This Simply",
+      "purpose": "Explain confusing text in everyday language.",
+      "inputs": "A passage and the intended reader’s level of familiarity.",
+      "output": "A plain-language explanation and any important uncertainty or conditions.",
+      "quickCheck": "Check that the explanation retains the original conditions and does not turn a possibility into a guarantee.",
+      "version": "0.1.1",
+      "saleReady": false,
+      "path": "everyday-skills/explain-this-simply/README.md",
+      "stage": "Needs revision",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 6,
+        "partial": 1,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "notes-to-checklist",
+      "name": "Notes to Checklist",
+      "purpose": "Turn messy notes into a clear list of things to do.",
+      "inputs": "Notes, source labels and any known owners or deadlines.",
+      "output": "A checklist with source references and missing owners or dates flagged.",
+      "quickCheck": "Trace each task to a note; missing owners/dates must remain questions and requests must not become confirmed commitments.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/notes-to-checklist/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "write-my-follow-up",
+      "name": "Write My Follow-up",
+      "purpose": "Write a polite message asking for an update.",
+      "inputs": "The previous message, desired next step, recipient context and tone.",
+      "output": "A follow-up draft with unresolved commitments flagged.",
+      "quickCheck": "Check that the draft asks for the intended update without inventing an agreement, deadline or previous commitment.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/write-my-follow-up/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "summarize-this",
+      "name": "Summarize This",
+      "purpose": "Pull the main points out of pasted text.",
+      "inputs": "The text, desired length and any details that must be retained.",
+      "output": "A short summary and key details with uncertainty preserved.",
+      "quickCheck": "Find support for each summary point in the original and check that dissent and unconfirmed details have not disappeared.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/summarize-this/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "translate-my-message",
+      "name": "Translate My Message",
+      "purpose": "Translate a message while keeping its meaning and tone.",
+      "inputs": "The message, target language, tone and terms that must remain unchanged.",
+      "output": "A translation draft and notes on meaningful ambiguity.",
+      "quickCheck": "Compare all names, numbers, dates and conditions; a fluent reviewer must check meaning and naturalness beyond those visible details.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/translate-my-message/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "write-my-work-update",
+      "name": "Write My Work Update",
+      "purpose": "Turn bullet points into a clear progress update.",
+      "inputs": "Completed work, pending items, blockers, reporting period and audience.",
+      "output": "A daily or weekly update separating progress, blockers and next steps.",
+      "quickCheck": "Check that completed work is genuinely supplied as complete and pending or proposed items are not reported as finished or promised.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/write-my-work-update/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "clean-up-this-list",
+      "name": "Clean Up This List",
+      "purpose": "Make a list consistent and flag possible duplicates.",
+      "inputs": "A pasted list and approved formatting and duplicate-handling rules.",
+      "output": "A cleanup preview with original-to-proposed mapping and duplicate questions.",
+      "quickCheck": "Match every original row to the preview; distinguish actual duplicates under the approved rule from merely similar items.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/clean-up-this-list/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    },
+    {
+      "slug": "turn-this-into-a-post",
+      "name": "Turn This Into a Post",
+      "purpose": "Turn an idea into a draft social-media post.",
+      "inputs": "An idea, intended audience, platform, tone and approved facts or CTA.",
+      "output": "One platform-appropriate post draft with unsupported claims flagged.",
+      "quickCheck": "Check that every factual or performance claim is supported and the CTA matches the approved request; nothing should be described as published.",
+      "version": "0.1.0",
+      "saleReady": false,
+      "path": "everyday-skills/turn-this-into-a-post/README.md",
+      "stage": "Verification",
+      "test": {
+        "case_count": 1,
+        "workflow_messages": 9,
+        "passed": 7,
+        "partial": 0,
+        "failed": 0
+      }
+    }
+  ]
+}

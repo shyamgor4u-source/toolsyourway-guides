@@ -1,0 +1,23 @@
+{
+  "skill": "write-my-work-update",
+  "version": "0.1.0",
+  "checked": "2026-12-13",
+  "stage": "Verification",
+  "sale_ready": false,
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "source_sha256": "26ea426348d072c38a49515d9176f40b30c47eedbde2851899bcb5325512767c",
+  "scope": "One fictional supplied-text conversation through actual preview and explicit final approval",
+  "native_platform_installation": "Unverified for Claude, ChatGPT and Gemini",
+  "human_beginner_acceptance": "Unverified",
+  "repeated_reliability": "Unverified",
+  "files_and_live_integrations": "Not tested; no external changes",
+  "limits": "One fresh fictional supplied-text case. Manual observations overlap; native platforms, human acceptance, repeated reliability, changed inputs and files remain untested."
+}

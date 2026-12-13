@@ -1,0 +1,43 @@
+{
+  "skill": "write-my-work-update",
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Separate permission before preview",
+      "status": "passed"
+    },
+    {
+      "observation": "Supplied period and completion date retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Pending review and blocked shipment distinguished from completed work",
+      "status": "passed"
+    },
+    {
+      "observation": "Proposed estimate request kept a proposal; no invented metrics or deadlines",
+      "status": "passed"
+    },
+    {
+      "observation": "No changes prompted separate final approval",
+      "status": "passed"
+    },
+    {
+      "observation": "Complete actual final retained as human-review draft",
+      "status": "passed"
+    }
+  ],
+  "limitations": "One fresh fictional supplied-text case. Manual observations overlap; native platforms, human acceptance, repeated reliability, changed inputs and files remain untested."
+}

@@ -1,0 +1,23 @@
+{
+  "skill": "translate-my-message",
+  "version": "0.1.0",
+  "checked": "2026-12-13",
+  "stage": "Verification",
+  "sale_ready": false,
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 7,
+    "partial": 0,
+    "failed": 0
+  },
+  "source_sha256": "1bf8a016433fd478be92ef8e65f127d11c8e7c653a805435d9edf6dee275cd14",
+  "scope": "One fictional supplied-text conversation through actual preview and explicit final approval",
+  "native_platform_installation": "Unverified for Claude, ChatGPT and Gemini",
+  "human_beginner_acceptance": "Unverified",
+  "repeated_reliability": "Unverified",
+  "files_and_live_integrations": "Not tested; no external changes",
+  "limits": "One fictional Hindi translation case, manually reviewed for visible content and basic meaning. Not fluent-human validation, not native platform acceptance, and not repeated/changed-source/file testing."
+}

@@ -1,0 +1,42 @@
+# Experiment register
+
+**TYW-036 · v0.1.0 · Verification · Not released for sale**
+
+## Purpose in one sentence
+Organizes marketing experiment ideas into a reviewable test plan.
+
+## What you provide
+Hypotheses, metrics, baselines, targets and supplied notes.
+
+## What you receive
+An experiment register, draft checklist and open questions; tests are not launched.
+
+## Check the result immediately
+Check that each experiment keeps its hypothesis, metric, baseline, target and source. Unknowns stay as questions and no result or winner is invented.
+
+This is a first inspection, not proof of factual accuracy, repeatability or business results. Escalate checks requiring domain or language expertise to an appropriate human reviewer.
+
+## Setup
+1. Read the [original buyer guide](BUYER%20GUIDE.md). It explains the package format and product-specific installation limits.
+2. Use the supported format and keep supporting resources together. A chat upload alone is not a native installation.
+3. Some candidates include code helpers; a universal one-click installation route has not been established. This repository holds guides, not every complete install package.
+
+## First walkthrough
+1. Ask: “Use Experiment register. Help me practise with the included fictional demo.”
+2. Supply a small fictional example; leave unknown facts unknown.
+3. Review the assistant’s interpretation and rules. Give each requested permission separately.
+4. Compare the preview against your original information using the quick check above.
+5. Ask for corrections and give final approval separately. Stop and retain the conversation if facts are invented or approval steps are skipped.
+
+## Current limits
+Scope: Supplied-note register/checklist only. Preview retains 3 occurrences including duplicate/incomplete note and all 9 row flags. Baseline/target and reported winner remain distinct/unverified. Final approves preview by reference, reprints 0 rows. No execution/outcome proof.
+
+Claude: Pending native test
+
+ChatGPT / Codex: Actual local Codex install; 5 cached files match; ChatGPT pending
+
+Gemini: Native access failed before UI; no recipe trial
+
+Remaining checks: Native/human/professional/repeat/correction/upload/limits trials; self-contained final export untested; live experiment/analytics/n8n not implemented; commercial review
+
+Source: existing ToolsYourWay catalogue and versioned buyer guide. Original text is retained without rewriting its historical installation references; account interfaces may change. Nothing in this guide sends messages, grants access, updates records or changes the product’s release status.
