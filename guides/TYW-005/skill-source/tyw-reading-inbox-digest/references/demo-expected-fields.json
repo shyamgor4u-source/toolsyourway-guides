@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "ids": [
+        "A",
+        "B"
+      ],
+      "notes": [
+        "Use a clear folder structure.",
+        "Proxy files reduce editing load."
+      ],
+      "content_status": "Supplied notes only"
+    },
+    {
+      "ids": [
+        "C"
+      ],
+      "content_status": "Title/link only - contents not read"
+    }
+  ],
+  "duplicate_urls_merged": 1
+}

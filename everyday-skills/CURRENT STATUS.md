@@ -1,7 +1,5 @@
-# Current status at upload
+# Current status
 
-All ten requested everyday skills have been created and exercised in fictional text conversations through actual final approval. Each has a purpose, inputs, output, quick check, starter, guide, practice input, test report and raw proof.
+All ten Everyday Skills have completed one checked fictional text workflow. Explain This Simply is now v0.1.2, stage Verification, with the labelled example present in both preview and complete final. Earlier issues remain preserved.
 
-Nine current case observation sets passed. Explain This Simply v0.1.1 retained uncertainty correctly but omitted an illustrative example requested by its instructions; it remains Needs revision. Its earlier modality issue and original source are preserved separately.
-
-No native Claude/ChatGPT/Gemini installation, human beginner acceptance or repeated reliability is claimed. These are development candidates, not ten released commercial products. See [TEST SUMMARY.md](TEST%20SUMMARY.md) for individual results.
+These are development candidates, not released commercial products. Native provider installation, human beginner acceptance, repeated reliability and live account integrations remain unverified. See [TEST SUMMARY.md](TEST%20SUMMARY.md) for the bounded actual results.

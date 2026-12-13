@@ -1,0 +1,27 @@
+{
+  "id": "TYW-007",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "query": "client contract",
+    "indexed_count": 3,
+    "matches": [
+      {
+        "id": "D1",
+        "name": "Client contract.pdf",
+        "folder": "Business",
+        "description": "Signed service scope",
+        "link": "https://example.com/d1",
+        "matched_terms": [
+          "client",
+          "contract"
+        ]
+      }
+    ],
+    "invalid": [],
+    "needs_clarification": [],
+    "source_files_opened": 0
+  }
+}

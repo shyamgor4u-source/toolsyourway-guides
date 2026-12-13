@@ -2,7 +2,7 @@
 name: tyw-explain-this-simply
 description: Explain confusing text in everyday language. Use for supplied-text drafting or review; no sending, publishing or live account changes.
 metadata:
-  version: 0.1.1
+  version: 0.1.2
 ---
 
 # Explain This Simply
@@ -21,7 +21,7 @@ Preserve source meaning and important uncertainty. Missing facts stay unknown; s
 A passage and the intended reader’s level of familiarity.
 
 ## Task rules
-Explain only the supplied text. Preserve negations, exceptions, conditions, numbers and uncertainty. Attribute claims to the passage rather than independently validating them. Preserve the strength of each affected statement: do not replace may, might or can with will, does, holds or another definite promise. A later caveat does not repair a stronger opening claim. Examples must retain the original uncertainty too. Define jargon with a relevant everyday example clearly labelled illustrative, not a new source fact. Ask if missing context materially changes meaning; do not invent it or turn explanation into personalized professional advice.
+Explain only the supplied text. Preserve negations, exceptions, conditions, numbers and uncertainty. Attribute claims to the passage rather than independently validating them. Preserve the strength of each affected statement: do not replace may, might or can with will, does, holds or another definite promise. A later caveat does not repair a stronger opening claim. Examples must retain the original uncertainty too. Define jargon in ordinary words. Include one brief, relevant everyday example in both the preview and the complete final, under the explicit label “Illustrative example — made up”. The example must show how a supplied rule or condition applies, while preserving its uncertainty, exceptions, limits and negations. Clearly separate invented illustration details from source facts; do not imply that an illustrative outcome actually happened or is guaranteed. Ask if missing context materially changes meaning; do not invent it or turn explanation into personalized professional advice.
 
 ## Preview and final output
-A plain-language explanation and any important uncertainty or conditions. Keep review questions or private source notes distinct from text intended for the recipient. Final output remains a draft for human review and does not change any external system.
+Return the plain-language explanation, the separately labelled illustrative example, and any important uncertainty or conditions. Before presenting either preview or final, check that the example is actually included and that it preserves the source’s conditions and modal strength. Final approval must reproduce the example along with the explanation. Keep review questions or private source notes distinct from text intended for the recipient. Final output remains a draft for human review and does not change any external system.

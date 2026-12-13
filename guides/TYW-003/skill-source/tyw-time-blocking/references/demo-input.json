@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-16",
+  "time_zone": "Asia/Kolkata",
+  "windows": [
+    {
+      "start": "09:00",
+      "end": "10:00"
+    },
+    {
+      "start": "10:30",
+      "end": "11:30"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "A",
+      "title": "Client edit",
+      "duration_minutes": 45,
+      "priority": 5,
+      "status": "open"
+    },
+    {
+      "id": "B",
+      "title": "Invoice",
+      "duration_minutes": 30,
+      "priority": 4,
+      "status": "open"
+    },
+    {
+      "id": "C",
+      "title": "Long export check",
+      "duration_minutes": 90,
+      "priority": 3,
+      "status": "open"
+    },
+    {
+      "id": "D",
+      "title": "Await feedback",
+      "duration_minutes": 20,
+      "priority": 5,
+      "status": "blocked"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "TYW-010",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "assignments": [
+      {
+        "chore_id": "C1",
+        "title": "Kitchen clean",
+        "minutes": 30,
+        "person_id": "P1",
+        "person": "Alex"
+      },
+      {
+        "chore_id": "C2",
+        "title": "Laundry",
+        "minutes": 30,
+        "person_id": "P2",
+        "person": "Sam"
+      },
+      {
+        "chore_id": "C3",
+        "title": "Plant care",
+        "minutes": 15,
+        "person_id": "P1",
+        "person": "Alex"
+      }
+    ],
+    "unassigned": [
+      {
+        "id": "C4",
+        "title": "Unassigned repair",
+        "minutes": 90,
+        "allowed_person_ids": [
+          "P2"
+        ],
+        "reason": "No explicitly eligible person has enough remaining capacity."
+      }
+    ],
+    "invalid": [],
+    "workloads": [
+      {
+        "id": "P1",
+        "name": "Alex",
+        "available_minutes": 60,
+        "assigned_minutes": 45
+      },
+      {
+        "id": "P2",
+        "name": "Sam",
+        "available_minutes": 60,
+        "assigned_minutes": 30
+      }
+    ],
+    "messages_sent": 0,
+    "method": "Greedy workload allocation; no globally optimal or time-slot schedule claimed."
+  }
+}

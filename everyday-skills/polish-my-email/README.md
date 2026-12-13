@@ -1,5 +1,7 @@
 # Polish My Email
 
+[Observed walkthrough](EXAMPLE%20WALKTHROUGH.md) · [Platform setup](../../docs/PLATFORM%20SETUP.md) · [Connect skills step by step](../../docs/CONNECTING%20SKILLS.md)
+
 **Version 0.1.0 — new development candidate; not released for sale.**
 
 ## Purpose in one sentence

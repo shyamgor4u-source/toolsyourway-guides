@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "id": "D1",
+      "decision_state": "Chosen by buyer"
+    },
+    {
+      "id": "D2",
+      "decision_state": "Open"
+    }
+  ],
+  "review_queue": [
+    {
+      "id": "D1"
+    }
+  ],
+  "needs_clarification": [
+    {
+      "id": "D2",
+      "field": "assumptions"
+    }
+  ],
+  "decisions_made": 0
+}

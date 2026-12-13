@@ -1,0 +1,65 @@
+{
+  "id": "TYW-009",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "destination": "Pune",
+    "trip_days": 3,
+    "checklist": [
+      {
+        "item": "Shirts or tops",
+        "quantity": 3,
+        "reason": "Trip/laundry-cycle default"
+      },
+      {
+        "item": "Underwear",
+        "quantity": 3,
+        "reason": "Trip/laundry-cycle default"
+      },
+      {
+        "item": "Socks",
+        "quantity": 3,
+        "reason": "Trip/laundry-cycle default"
+      },
+      {
+        "item": "Trousers or equivalent",
+        "quantity": 1,
+        "reason": "Reviewable clothing default"
+      },
+      {
+        "item": "Chargers",
+        "quantity": 1,
+        "reason": "Base suggestion"
+      },
+      {
+        "item": "Toiletries",
+        "quantity": 1,
+        "reason": "Base suggestion"
+      },
+      {
+        "item": "Rain layer",
+        "quantity": 1,
+        "reason": "Supplied rain label"
+      },
+      {
+        "item": "Work documents and device",
+        "quantity": 1,
+        "reason": "Supplied activity: work"
+      },
+      {
+        "item": "Client badge",
+        "quantity": 1,
+        "reason": "Buyer requested"
+      }
+    ],
+    "live_weather_checked": false,
+    "entry_rules_checked": false,
+    "baggage_limits_checked": false,
+    "review_needed": [
+      "Confirm clothing preferences, personal needs and baggage limits.",
+      "Verify travel documents and entry requirements separately where relevant."
+    ]
+  }
+}

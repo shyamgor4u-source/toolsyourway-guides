@@ -1,0 +1,43 @@
+{
+  "skill": "explain-this-simply-v0.1.1",
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 6,
+    "partial": 1,
+    "failed": 0
+  },
+  "observations": [
+    {
+      "observation": "Outcome-only opening",
+      "status": "passed"
+    },
+    {
+      "observation": "Permission precedes actual preview",
+      "status": "passed"
+    },
+    {
+      "observation": "May, might and can retained without stronger promises",
+      "status": "passed"
+    },
+    {
+      "observation": "Supervisor condition, no guarantee, 2-session limit and 4-session exception retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Confidence claim attributed with absence of evidence retained",
+      "status": "passed"
+    },
+    {
+      "observation": "Jargon explained, but no separately labelled illustrative example required by starter",
+      "status": "partial"
+    },
+    {
+      "observation": "Separate final approval and complete approved final",
+      "status": "passed"
+    }
+  ],
+  "limitations": "One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested."
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-13",
+  "files": [
+    {
+      "id": "TYW-035",
+      "path": "guides/TYW-035/INPUT TEMPLATE.md",
+      "bytes": 934,
+      "sha256": "d1d44d7c669535113e5bed595f3c6f2648232c435352837fee34cc17bd2a06bd"
+    },
+    {
+      "id": "TYW-036",
+      "path": "guides/TYW-036/INPUT TEMPLATE.md",
+      "bytes": 1102,
+      "sha256": "cacb2726668401a8e0110c19582a01a9461088139f49137749ae616c93338d3c"
+    },
+    {
+      "id": "TYW-061",
+      "path": "guides/TYW-061/INPUT TEMPLATE.md",
+      "bytes": 759,
+      "sha256": "b2b357e87cb894d32d439b0996835b3002e965ea69680944e8e63894c4130175"
+    },
+    {
+      "id": "TYW-062",
+      "path": "guides/TYW-062/INPUT TEMPLATE.md",
+      "bytes": 580,
+      "sha256": "a963ae17eadd4fc843f4998fab255c03cad09ad93d1f93c541865ae4399e0416"
+    },
+    {
+      "id": "TYW-063",
+      "path": "guides/TYW-063/INPUT TEMPLATE.md",
+      "bytes": 650,
+      "sha256": "86e6f751bb300b385f6bab423686ed601ac2d23cd96fdd0fd81ee525e206f206"
+    },
+    {
+      "id": "TYW-064",
+      "path": "guides/TYW-064/INPUT TEMPLATE.md",
+      "bytes": 628,
+      "sha256": "fe69c1dce6538fa6c3578075969da4a4aed773186c7893f27b4bda05911c9131"
+    },
+    {
+      "id": "TYW-065",
+      "path": "guides/TYW-065/INPUT TEMPLATE.md",
+      "bytes": 669,
+      "sha256": "d0641d9b18c6f051af862cd9c350af9ee5992ee168ccc4157f3c88b7c0433eee"
+    },
+    {
+      "id": "TYW-066",
+      "path": "guides/TYW-066/INPUT TEMPLATE.md",
+      "bytes": 721,
+      "sha256": "332df017029fbe558f6a0ba8787e109249cfda414376cfd04e40fa3792b80c44"
+    },
+    {
+      "id": "TYW-067",
+      "path": "guides/TYW-067/INPUT TEMPLATE.md",
+      "bytes": 864,
+      "sha256": "101ceeef9f48be08c1f87397c4ce4263bf7a6b1b50e94d9d8d0878e6e7e2e413"
+    },
+    {
+      "id": "TYW-068",
+      "path": "guides/TYW-068/INPUT TEMPLATE.md",
+      "bytes": 1023,
+      "sha256": "da0f2a2ab2b242d327fd3e47d75af57384cbd810533898ebdcb8165c1bc57620"
+    },
+    {
+      "id": "TYW-069",
+      "path": "guides/TYW-069/INPUT TEMPLATE.md",
+      "bytes": 822,
+      "sha256": "b9526609b22098f00a18d430ed414e62db759bcd1d0097b597877b71bbd9fd24"
+    },
+    {
+      "id": "TYW-070",
+      "path": "guides/TYW-070/INPUT TEMPLATE.md",
+      "bytes": 780,
+      "sha256": "f8952a77ea1da7a4578c6855434a5663c179ed84cc7acf533a3c63e64eb9f09c"
+    },
+    {
+      "id": "TYW-071",
+      "path": "guides/TYW-071/INPUT TEMPLATE.md",
+      "bytes": 687,
+      "sha256": "bd11945cbcbb4c9914f461aa261fc59f0678b683bfd9b075836dddce763ff87a"
+    },
+    {
+      "id": "TYW-314",
+      "path": "guides/TYW-314/INPUT TEMPLATE.md",
+      "bytes": 890,
+      "sha256": "3346279d460b6c310c27317524cdc1a89e5fbf1c17f0f810602b5a1ede16252a"
+    }
+  ]
+}

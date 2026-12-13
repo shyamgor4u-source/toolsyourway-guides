@@ -1,0 +1,32 @@
+{
+  "assignments": [
+    {
+      "chore_id": "C1",
+      "person_id": "P1"
+    },
+    {
+      "chore_id": "C2",
+      "person_id": "P2"
+    },
+    {
+      "chore_id": "C3",
+      "person_id": "P1"
+    }
+  ],
+  "unassigned": [
+    {
+      "id": "C4"
+    }
+  ],
+  "workloads": [
+    {
+      "id": "P1",
+      "assigned_minutes": 45
+    },
+    {
+      "id": "P2",
+      "assigned_minutes": 30
+    }
+  ],
+  "messages_sent": 0
+}

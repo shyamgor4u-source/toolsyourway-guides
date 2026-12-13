@@ -1,0 +1,63 @@
+{
+  "id": "TYW-008",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "today": "2026-11-16",
+    "records": [
+      {
+        "id": "D1",
+        "question": "Which edit workstation?",
+        "options": [
+          "Repair existing",
+          "Buy replacement"
+        ],
+        "assumptions": [
+          "Repair quote remains valid"
+        ],
+        "review_on": "2026-11-16",
+        "chosen_option": "Repair existing",
+        "decision_state": "Chosen by buyer"
+      },
+      {
+        "id": "D2",
+        "question": "Which content format?",
+        "options": [
+          "Tutorial",
+          "Case study"
+        ],
+        "assumptions": [],
+        "review_on": "2026-12-01",
+        "chosen_option": "",
+        "decision_state": "Open"
+      }
+    ],
+    "review_queue": [
+      {
+        "id": "D1",
+        "question": "Which edit workstation?",
+        "options": [
+          "Repair existing",
+          "Buy replacement"
+        ],
+        "assumptions": [
+          "Repair quote remains valid"
+        ],
+        "review_on": "2026-11-16",
+        "chosen_option": "Repair existing",
+        "decision_state": "Chosen by buyer"
+      }
+    ],
+    "needs_clarification": [
+      {
+        "id": "D2",
+        "field": "assumptions"
+      }
+    ],
+    "invalid": [],
+    "decisions_made": 0,
+    "memory_saved": false
+  }
+}

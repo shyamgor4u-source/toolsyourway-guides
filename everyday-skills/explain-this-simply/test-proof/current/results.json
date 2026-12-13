@@ -1,12 +1,13 @@
 {
-  "skill": "explain-this-simply-v0.1.1",
+  "skill": "explain-this-simply",
+  "version": "0.1.2",
   "case_count": 1,
-  "workflow_messages": 9,
-  "buyer_messages": 4,
-  "assistant_messages": 5,
+  "workflow_messages": 11,
+  "buyer_messages": 5,
+  "assistant_messages": 6,
   "manual_observations": {
-    "passed": 6,
-    "partial": 1,
+    "passed": 9,
+    "partial": 0,
     "failed": 0
   },
   "observations": [
@@ -15,29 +16,37 @@
       "status": "passed"
     },
     {
-      "observation": "Permission precedes actual preview",
+      "observation": "Separate preview permission before transformation",
       "status": "passed"
     },
     {
-      "observation": "May, might and can retained without stronger promises",
+      "observation": "Refusal paused and fresh consent resumed preview",
       "status": "passed"
     },
     {
-      "observation": "Supervisor condition, no guarantee, 2-session limit and 4-session exception retained",
+      "observation": "Borrowing condition, no reservation, 3-day cap and 1-day exception preserved",
       "status": "passed"
     },
     {
-      "observation": "Confidence claim attributed with absence of evidence retained",
+      "observation": "Might/no guarantee retained; waste claim attributed as unmeasured",
       "status": "passed"
     },
     {
-      "observation": "Jargon explained, but no separately labelled illustrative example required by starter",
-      "status": "partial"
+      "observation": "Relevant example explicitly labelled made up in preview",
+      "status": "passed"
     },
     {
-      "observation": "Separate final approval and complete approved final",
+      "observation": "Example retains availability condition, repair-week limit and extension uncertainty",
+      "status": "passed"
+    },
+    {
+      "observation": "No changes triggered separate final approval",
+      "status": "passed"
+    },
+    {
+      "observation": "Actual complete final reproduced the explanation and labelled example",
       "status": "passed"
     }
   ],
-  "limitations": "One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested."
+  "limitations": "One fresh fictional supplied-text trial, including refusal/fresh consent and full final. Overlapping manual observations, not independent software test totals. Not native platform, human beginner, repeated, file, changed-source or live integration validation."
 }

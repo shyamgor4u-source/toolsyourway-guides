@@ -1,0 +1,15 @@
+{
+  "destination": "Pune",
+  "start_date": "2026-11-16",
+  "end_date": "2026-11-18",
+  "laundry_every_days": 0,
+  "weather": [
+    "rain"
+  ],
+  "activities": [
+    "work"
+  ],
+  "additional_items": [
+    "Client badge"
+  ]
+}

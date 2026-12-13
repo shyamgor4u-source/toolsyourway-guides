@@ -1,0 +1,23 @@
+{
+  "skill": "explain-this-simply",
+  "version": "0.1.1",
+  "checked": "2026-12-13",
+  "stage": "Needs revision",
+  "sale_ready": false,
+  "case_count": 1,
+  "workflow_messages": 9,
+  "buyer_messages": 4,
+  "assistant_messages": 5,
+  "manual_observations": {
+    "passed": 6,
+    "partial": 1,
+    "failed": 0
+  },
+  "source_sha256": "aa7281e4d78a14778c77344134b95cf80f016f5ae0d4d973ec5b68e4c82aea8d",
+  "scope": "One fictional supplied-text conversation through actual preview and explicit final approval",
+  "native_platform_installation": "Unverified for Claude, ChatGPT and Gemini",
+  "human_beginner_acceptance": "Unverified",
+  "repeated_reliability": "Unverified",
+  "files_and_live_integrations": "Not tested; no external changes",
+  "limits": "One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested."
+}

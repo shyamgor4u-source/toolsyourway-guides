@@ -1,0 +1,24 @@
+{
+  "query": "client contract",
+  "documents": [
+    {
+      "id": "D1",
+      "name": "Client contract.pdf",
+      "folder": "Business",
+      "description": "Signed service scope",
+      "link": "https://example.com/d1"
+    },
+    {
+      "id": "D2",
+      "name": "Client notes.txt",
+      "folder": "Business",
+      "description": "Discovery notes"
+    },
+    {
+      "id": "D3",
+      "name": "Personal budget.xlsx",
+      "folder": "Home",
+      "description": "Budget"
+    }
+  ]
+}

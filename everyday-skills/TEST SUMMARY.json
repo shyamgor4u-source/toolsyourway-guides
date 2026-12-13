@@ -30,15 +30,15 @@
     {
       "slug": "explain-this-simply",
       "name": "Explain This Simply",
-      "version": "0.1.1",
-      "stage": "Needs revision",
-      "workflowMessages": 9,
-      "buyerMessages": 4,
-      "assistantMessages": 5,
-      "passed": 6,
-      "partial": 1,
+      "version": "0.1.2",
+      "stage": "Verification",
+      "workflowMessages": 11,
+      "buyerMessages": 5,
+      "assistantMessages": 6,
+      "passed": 9,
+      "partial": 0,
       "failed": 0,
-      "sourceSha256": "aa7281e4d78a14778c77344134b95cf80f016f5ae0d4d973ec5b68e4c82aea8d"
+      "sourceSha256": "c2012e6d08ab8a486bd2565afaa08f3a97712bb42598547ace4d15b09c3a76f8"
     },
     {
       "slug": "notes-to-checklist",

@@ -1,0 +1,60 @@
+{
+  "id": "TYW-002",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "week_start": "2026-11-09",
+    "week_end": "2026-11-15",
+    "wins": [
+      {
+        "id": "A",
+        "title": "Deliver draft",
+        "next_action": "",
+        "blocker": "",
+        "completed_on": "2026-11-12"
+      }
+    ],
+    "blockers": [
+      {
+        "id": "B",
+        "title": "Await feedback",
+        "next_action": "Ask for review date",
+        "blocker": "Client response"
+      }
+    ],
+    "carryovers": [
+      {
+        "id": "C",
+        "title": "Edit sequence",
+        "next_action": "",
+        "blocker": ""
+      }
+    ],
+    "other_completions": [
+      {
+        "id": "D",
+        "title": "Older delivery",
+        "next_action": "",
+        "blocker": "",
+        "completed_on": "2026-11-01"
+      }
+    ],
+    "invalid": [],
+    "needs_clarification": [
+      {
+        "id": "C",
+        "field": "next_action"
+      }
+    ],
+    "counts": {
+      "input": 4,
+      "wins": 1,
+      "blocked": 1,
+      "open": 1,
+      "other_done": 1,
+      "invalid": 0
+    }
+  }
+}

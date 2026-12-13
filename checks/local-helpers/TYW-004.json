@@ -1,0 +1,46 @@
+{
+  "id": "TYW-004",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "start_date": "2026-11-13",
+    "end_date": "2026-11-16",
+    "habits": [
+      {
+        "id": "H1",
+        "name": "Read ten minutes",
+        "completed_days": 2,
+        "missed_days": [
+          "2026-11-14"
+        ],
+        "unknown_days": [
+          "2026-11-15"
+        ],
+        "current_streak": 1,
+        "longest_observed_streak": 1,
+        "days": [
+          {
+            "date": "2026-11-13",
+            "completed": true
+          },
+          {
+            "date": "2026-11-14",
+            "completed": false
+          },
+          {
+            "date": "2026-11-15",
+            "completed": null
+          },
+          {
+            "date": "2026-11-16",
+            "completed": true
+          }
+        ]
+      }
+    ],
+    "invalid": [],
+    "schedule": "Daily; missing does not mean missed."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-13",
+  "originalProducts": 48,
+  "everydaySkills": 10,
+  "originalFullTextStarters": 38,
+  "generatedCombinedStarters": 26,
+  "all48ProviderStatusFieldsPresent": true,
+  "all48DirectSourceLinks": true,
+  "all48LandingSetupLinks": true,
+  "historicalV011SourceHashMatch": true,
+  "limits": "New combined text starters are complete-source packaging only, not new AI/native behavior passes. Known original native failures remain unresolved."
+}

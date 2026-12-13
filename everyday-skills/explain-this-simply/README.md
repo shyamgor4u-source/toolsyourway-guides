@@ -1,6 +1,8 @@
 # Explain This Simply
 
-**Version 0.1.1 — new development candidate; not released for sale.**
+[Observed walkthrough](EXAMPLE%20WALKTHROUGH.md) · [Platform setup](../../docs/PLATFORM%20SETUP.md) · [Connect skills step by step](../../docs/CONNECTING%20SKILLS.md)
+
+**Version 0.1.2 — new development candidate; not released for sale.**
 
 ## Purpose in one sentence
 Explain confusing text in everyday language.
@@ -9,10 +11,10 @@ Explain confusing text in everyday language.
 A passage and the intended reader’s level of familiarity.
 
 ## What you get
-A plain-language explanation and any important uncertainty or conditions.
+A plain-language explanation, one clearly labelled made-up example, and important uncertainty or conditions.
 
 ## Check the result immediately
-Check that the explanation retains the original conditions and does not turn a possibility into a guarantee.
+Check that both the explanation and labelled made-up example retain the original conditions and uncertainty, and that the complete final still includes the example.
 
 A quick check is useful for spotting errors; it does not prove complete accuracy or reliability.
 
@@ -31,4 +33,5 @@ See TEST REPORT.md and test-proof/ when present. One fictional case does not est
 ## Revision history
 The v0.1.0 fictional trial softened a source uncertainty into a stronger opening statement. v0.1.1 explicitly preserves modal strength sentence by sentence. Original source and observed trial are retained in the test evidence; a new case is recorded separately. This does not establish universal reliability.
 
-**Current test status: Needs revision.** The v0.1.1 trial retained uncertainty but omitted the required labelled illustrative example. Read [TEST REPORT.md](TEST%20REPORT.md); this is not a fully passing release.
+## v0.1.2 correction and retest
+The preview and complete final must each contain one relevant “Illustrative example — made up”. The example must preserve the source’s conditions, exceptions and uncertainty. A fresh tool-library case passed nine overlapping manual observations across eleven workflow messages, including refusal/fresh consent and separate final approval. Current stage: **Verification**, not released for sale. Original v0.1.0 and v0.1.1 source and trial limitations are retained under test-proof.

@@ -1,0 +1,50 @@
+{
+  "people": [
+    {
+      "id": "P1",
+      "name": "Alex",
+      "available_minutes": 60
+    },
+    {
+      "id": "P2",
+      "name": "Sam",
+      "available_minutes": 60
+    }
+  ],
+  "chores": [
+    {
+      "id": "C1",
+      "title": "Kitchen clean",
+      "minutes": 30,
+      "allowed_person_ids": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "id": "C2",
+      "title": "Laundry",
+      "minutes": 30,
+      "allowed_person_ids": [
+        "P1",
+        "P2"
+      ]
+    },
+    {
+      "id": "C3",
+      "title": "Plant care",
+      "minutes": 15,
+      "allowed_person_ids": [
+        "P1"
+      ]
+    },
+    {
+      "id": "C4",
+      "title": "Unassigned repair",
+      "minutes": 90,
+      "allowed_person_ids": [
+        "P2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "date": "2026-12-13",
+  "structural": [
+    {
+      "id": "TYW-001",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-002",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-003",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-004",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-005",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-006",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-007",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-008",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-009",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-010",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-011",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-012",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-013",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-014",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-015",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-016",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-017",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-018",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-019",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-020",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-021",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-022",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-023",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-024",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-025",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-026",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-027",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-028",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-029",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-030",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-031",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-032",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-033",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-034",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-035",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-036",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-061",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-062",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-063",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-064",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-065",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-066",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-067",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-068",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-069",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-070",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-071",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "TYW-314",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "polish-my-email",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "what-should-i-do-today",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "explain-this-simply",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "notes-to-checklist",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "write-my-follow-up",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "summarize-this",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "translate-my-message",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "write-my-work-update",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "clean-up-this-list",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    },
+    {
+      "id": "turn-this-into-a-post",
+      "exitCode": 0,
+      "passed": true,
+      "output": "Skill is valid!"
+    }
+  ],
+  "syntax": [
+    {
+      "id": "TYW-001",
+      "file": "scripts/prioritize.js",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-002",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-002",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-002",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-003",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-003",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-003",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-004",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-004",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-004",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-005",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-005",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-005",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-006",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-006",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-006",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-007",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-007",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-007",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-008",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-008",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-008",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-009",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-009",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-009",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-010",
+      "file": "scripts/common.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-010",
+      "file": "scripts/engine.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    },
+    {
+      "id": "TYW-010",
+      "file": "scripts/run.cjs",
+      "passed": true,
+      "exitCode": 0,
+      "output": ""
+    }
+  ],
+  "helperDemos": [
+    {
+      "id": "TYW-001",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "exact demo result"
+    },
+    {
+      "id": "TYW-002",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-003",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-004",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-005",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-006",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-007",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-008",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-009",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    },
+    {
+      "id": "TYW-010",
+      "passed": true,
+      "exitCode": 0,
+      "comparison": "published selected expected fields only"
+    }
+  ],
+  "sourceFilesHashMatched": 183,
+  "limits": "Current structure/syntax/copy checks and ten local helper demos only. Expected-fields comparisons are partial published fixture checks. These do not establish AI workflow, native installation, human beginner or repeated reliability for all 58 products."
+}

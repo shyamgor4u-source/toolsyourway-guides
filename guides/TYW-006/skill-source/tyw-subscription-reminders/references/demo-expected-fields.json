@@ -1,0 +1,23 @@
+{
+  "upcoming": [
+    {
+      "id": "A",
+      "days_until": 4
+    },
+    {
+      "id": "B",
+      "days_until": 14
+    }
+  ],
+  "overdue": [
+    {
+      "id": "C"
+    }
+  ],
+  "totals_by_currency": {
+    "INR": "999",
+    "USD": "5"
+  },
+  "cancelled_count": 1,
+  "notifications_sent": 0
+}

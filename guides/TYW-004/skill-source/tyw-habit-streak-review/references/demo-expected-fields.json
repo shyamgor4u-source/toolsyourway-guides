@@ -1,0 +1,16 @@
+{
+  "habits": [
+    {
+      "id": "H1",
+      "completed_days": 2,
+      "missed_days": [
+        "2026-11-14"
+      ],
+      "unknown_days": [
+        "2026-11-15"
+      ],
+      "current_streak": 1,
+      "longest_observed_streak": 1
+    }
+  ]
+}

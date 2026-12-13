@@ -1,0 +1,83 @@
+{
+  "id": "TYW-005",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "items": [
+      {
+        "url": "https://example.com/edit",
+        "ids": [
+          "A",
+          "B"
+        ],
+        "titles": [
+          "Editing tips",
+          "Editing guide saved twice"
+        ],
+        "notes": [
+          "Use a clear folder structure.",
+          "Proxy files reduce editing load."
+        ],
+        "tags": [
+          "Editing"
+        ],
+        "sources": [
+          {
+            "id": "A",
+            "title": "Editing tips",
+            "notes": "Use a clear folder structure.",
+            "note_status": "Supplied notes"
+          },
+          {
+            "id": "B",
+            "title": "Editing guide saved twice",
+            "notes": "Proxy files reduce editing load.",
+            "note_status": "Supplied notes"
+          }
+        ],
+        "content_status": "Supplied notes only"
+      },
+      {
+        "url": "https://example.com/business",
+        "ids": [
+          "C"
+        ],
+        "titles": [
+          "Business article"
+        ],
+        "notes": [],
+        "tags": [
+          "Business"
+        ],
+        "sources": [
+          {
+            "id": "C",
+            "title": "Business article",
+            "notes": "",
+            "note_status": "Not supplied"
+          }
+        ],
+        "content_status": "Title/link only - contents not read"
+      }
+    ],
+    "themes": [
+      {
+        "name": "Editing",
+        "urls": [
+          "https://example.com/edit"
+        ]
+      },
+      {
+        "name": "Business",
+        "urls": [
+          "https://example.com/business"
+        ]
+      }
+    ],
+    "invalid": [],
+    "duplicate_urls_merged": 1,
+    "urls_fetched": 0
+  }
+}

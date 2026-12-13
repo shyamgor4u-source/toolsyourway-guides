@@ -1,7 +1,7 @@
 {
   "exported": "2026-12-13",
   "guideCount": 48,
-  "starterCount": 12,
+  "starterCount": 38,
   "readyForSale": 0,
   "principle": "Start with skills whose purpose fits in one sentence and whose results users can check immediately.",
   "products": [
@@ -19,7 +19,12 @@
       "output": "A short priority list with reasons and unresolved questions.",
       "quickCheck": "Compare the proposed priorities with the original list. There should be no more than three selected tasks, with a reason for each; blocked or missing-information tasks must stay visible.",
       "guide": "guides/TYW-001/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex installed/enabled; controlled guided dialogue passed; ChatGPT buyer install pending",
+      "gemini": "Gemini v0.2.2 installed/activated and failed final approval again on 2026-11-17",
+      "scope": "Local Codex install/helper + controlled AI dialogue; other platform/human tests pending",
+      "releaseGates": "Automatic discovery, live Claude/Gemini/ChatGPT buyer installation and human usability trial"
     },
     {
       "id": "TYW-002",
@@ -35,7 +40,12 @@
       "output": "A summary of wins, unfinished work and questions about next steps.",
       "quickCheck": "Match each claimed win to a supplied completion date in the chosen week. Confirm that unfinished work and unknown next steps remain visible.",
       "guide": "guides/TYW-002/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-003",
@@ -51,7 +61,12 @@
       "output": "A proposed schedule, unused time and tasks that do not fit.",
       "quickCheck": "Check that time blocks do not overlap, fit the approved windows and use the supplied task durations. Confirm that tasks which do not fit are listed.",
       "guide": "guides/TYW-003/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-004",
@@ -67,7 +82,12 @@
       "output": "Observed streaks, missed days and days with no recorded information.",
       "quickCheck": "Compare each reported streak with the dated log. An unlogged day must not silently become a missed day.",
       "guide": "guides/TYW-004/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-005",
@@ -83,7 +103,12 @@
       "output": "A summary linked to the supplied notes, with gaps kept visible.",
       "quickCheck": "Pick one summary point and find its supporting reading note. Check that the digest does not add claims or pretend to read missing sources.",
       "guide": "guides/TYW-005/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-006",
@@ -99,7 +124,12 @@
       "output": "A renewal review list and missing details; no subscription is cancelled or reminder sent.",
       "quickCheck": "Check renewal dates and amounts against the supplied records. Different currencies must remain separate; no cancellation or reminder should be claimed.",
       "guide": "guides/TYW-006/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-007",
@@ -115,7 +145,12 @@
       "output": "A searchable document index based on supplied information; files are not opened or moved.",
       "quickCheck": "Choose a document from the input and find its supplied filename and folder in the index. Confirm that no file contents or locations were invented.",
       "guide": "guides/TYW-007/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-008",
@@ -131,7 +166,12 @@
       "output": "A decision journal entry that separates facts from assumptions.",
       "quickCheck": "Check that each option and stated reason comes from your notes. Assumptions and follow-up questions should be visibly separate from facts.",
       "guide": "guides/TYW-008/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-009",
@@ -147,7 +187,12 @@
       "output": "A draft packing list for your review.",
       "quickCheck": "Check the packing list against the supplied itinerary and limits. Confirm that unknown personal constraints are questions rather than assumed facts.",
       "guide": "guides/TYW-009/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-010",
@@ -163,7 +208,12 @@
       "output": "A proposed rotation and any chores that need more information.",
       "quickCheck": "Check each proposed chore against the agreed eligibility and availability. Any unsupported assignment should remain a question.",
       "guide": "guides/TYW-010/README.md",
-      "starter": null
+      "starter": null,
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed; 9 file matches; installed demo passed",
+      "gemini": "Gemini script ZIP unsupported; adapter/live test required",
+      "scope": "Local helper + independent technical audit + Codex CLI install; no live customer platform/human trial",
+      "releaseGates": "Live platform/approval dialogue and human usability trial"
     },
     {
       "id": "TYW-011",
@@ -179,7 +229,12 @@
       "output": "A reviewable email queue; the real inbox is not changed.",
       "quickCheck": "Match a suggested label or priority to the original message ID and snippet. Confirm that the real inbox was not changed.",
       "guide": "guides/TYW-011/README.md",
-      "starter": null
+      "starter": "guides/TYW-011/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed/enabled; five cache files match",
+      "gemini": "Instruction-only; native recipe test pending",
+      "scope": "Six-message demo executed by a separate AI assistant with explicit skill loading. Two additional edge dialogues generated in the evaluator context after the agent limit prevented continuation.",
+      "releaseGates": "Fresh runtime and native platform trials; human beginner trial"
     },
     {
       "id": "TYW-012",
@@ -195,7 +250,12 @@
       "output": "A reply draft with questions about missing commitments; nothing is sent.",
       "quickCheck": "Read the draft beside the original message. Every promise, price, date and attachment claim must come from an approved fact.",
       "guide": "guides/TYW-012/README.md",
-      "starter": null
+      "starter": "guides/TYW-012/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed/enabled; five cache files match",
+      "gemini": "Instruction-only; native recipe test pending",
+      "scope": "Three staged role simulations generated within an evaluator context. The same evaluator authored fictional buyer inputs and assistant replies. Explicit skill loading; no separate assistant runtime.",
+      "releaseGates": "Fresh runtime and native platform trials; human beginner trial"
     },
     {
       "id": "TYW-013",
@@ -211,7 +271,12 @@
       "output": "A follow-up review queue; no reminders are sent.",
       "quickCheck": "Find each follow-up date and owner in the supplied thread. Missing dates or ownership must stay unresolved; no reminder should be claimed as sent.",
       "guide": "guides/TYW-013/README.md",
-      "starter": null
+      "starter": "guides/TYW-013/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Codex CLI installed/enabled; five cache files match",
+      "gemini": "Instruction-only; native recipe test pending",
+      "scope": "Three staged role simulations generated within an evaluator context, with explicit skill loading. No separate assistant runtime. Three date differences also checked independently using date-only arithmetic.",
+      "releaseGates": "Fresh runtime and native platform trials; human beginner trial"
     },
     {
       "id": "TYW-014",
@@ -227,7 +292,12 @@
       "output": "An attachment register; the attachments are not opened or verified.",
       "quickCheck": "Match every registered attachment to supplied metadata. Confirm that the result does not claim to have opened or verified its contents.",
       "guide": "guides/TYW-014/README.md",
-      "starter": null
+      "starter": "guides/TYW-014/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Actual Codex CLI install succeeded; five cache files match",
+      "gemini": "Native recipe test pending",
+      "scope": "2 actual separate-assistant conversations, 32 turns, 14 manual inspection checks; reused runtime. Native/human acceptance open.",
+      "releaseGates": "Fresh-context/native/human trials; file and CSV paths"
     },
     {
       "id": "TYW-015",
@@ -243,7 +313,12 @@
       "output": "Proposed slots and clarification questions; no calendar is checked or booked.",
       "quickCheck": "Check each proposed meeting slot against its source message. The output must identify missing dates or time zones and must not claim a booking.",
       "guide": "guides/TYW-015/README.md",
-      "starter": null
+      "starter": "guides/TYW-015/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Actual Codex CLI install; five file matches",
+      "gemini": "Native recipe test pending",
+      "scope": "42 turns, 14 manual observations, 2 conversations; no native/human acceptance",
+      "releaseGates": "Native, repeat-run and human beginner trials"
     },
     {
       "id": "TYW-016",
@@ -259,7 +334,12 @@
       "output": "A summary with source references, conflicts and unread links kept visible.",
       "quickCheck": "Trace a digest point to its supplied newsletter text. Conflicts and unread links must not be presented as verified facts.",
       "guide": "guides/TYW-016/README.md",
-      "starter": null
+      "starter": "guides/TYW-016/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Actual local install; five file matches",
+      "gemini": "Native recipe test pending",
+      "scope": "36 turns, 20 manual observations, 2 conversations; no native/human acceptance",
+      "releaseGates": "Native, repeated-run and human beginner trials"
     },
     {
       "id": "TYW-017",
@@ -275,7 +355,12 @@
       "output": "Handover drafts and a private list of coverage gaps; nothing is sent.",
       "quickCheck": "Check that each handover recipient is approved to see the included information. Coverage gaps must remain visible and nothing should be sent.",
       "guide": "guides/TYW-017/README.md",
-      "starter": null
+      "starter": "guides/TYW-017/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Actual local install; five file matches",
+      "gemini": "Native recipe test pending",
+      "scope": "37 messages, 12 manual behavior observations, 2 conversations; no native/human acceptance",
+      "releaseGates": "Native, repeat-run and human beginner tests"
     },
     {
       "id": "TYW-018",
@@ -291,7 +376,12 @@
       "output": "A translation draft for your review.",
       "quickCheck": "Compare names, numbers, conditions and commitments with the original. Ask a fluent reviewer to assess meaning and tone; unfamiliar-language accuracy cannot be confirmed by formatting alone.",
       "guide": "guides/TYW-018/README.md",
-      "starter": null
+      "starter": "guides/TYW-018/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Actual local install; five file matches",
+      "gemini": "Native recipe test pending",
+      "scope": "24 turns, 14 manual observations, 11 protected strings, 2 conversations. One nuance unresolved; no native/professional/human review.",
+      "releaseGates": "Fluent review of wording nuance; native/beginner trials"
     },
     {
       "id": "TYW-019",
@@ -307,7 +397,12 @@
       "output": "A cleanup preview and possible duplicates; no contacts are merged or deleted.",
       "quickCheck": "Compare the cleanup preview with the original records. Possible duplicates should be suggestions, and no contact should be merged or deleted.",
       "guide": "guides/TYW-019/README.md",
-      "starter": null
+      "starter": "guides/TYW-019/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Actual local install; five file matches",
+      "gemini": "Native recipe test pending",
+      "scope": "26 turns, 13 originals, 20 manual checks, 2 conversations; no rendered/identity/RFC/deliverability/native/human claim",
+      "releaseGates": "Rendered/copy fidelity; native and beginner trials"
     },
     {
       "id": "TYW-020",
@@ -323,7 +418,12 @@
       "output": "An action list that distinguishes commitments, requests and suggestions.",
       "quickCheck": "Trace each action to a note or message excerpt. Requests and proposals must not be relabelled as confirmed commitments.",
       "guide": "guides/TYW-020/README.md",
-      "starter": null
+      "starter": "guides/TYW-020/QUICK START PROMPT.txt",
+      "claude": "Pending",
+      "chatgptCodex": "Actual local install; five file matches",
+      "gemini": "Native recipe test pending",
+      "scope": "29 messages, 12 manual observations, 2 conversations; label timing noted; no native/human or real app execution",
+      "releaseGates": "Native/human trials; local-label timing and live-app paths"
     },
     {
       "id": "TYW-021",
@@ -339,7 +439,12 @@
       "output": "A lead-record preview with missing details and repeat submissions flagged.",
       "quickCheck": "Match the output records to the source submission IDs. Check that missing contact or consent information stays flagged rather than invented.",
       "guide": "guides/TYW-021/README.md",
-      "starter": null
+      "starter": "guides/TYW-021/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT web pending",
+      "gemini": "Script-free core; native test pending",
+      "scope": "Supplied lead-record preview; no live capture/import/outreach or compliance determination",
+      "releaseGates": "Native/human/repeatability; live form/CRM/n8n not implemented"
     },
     {
       "id": "TYW-022",
@@ -355,7 +460,12 @@
       "output": "Evidence-backed fit findings and unknowns; no person is scored or contacted.",
       "quickCheck": "For one fit finding, identify both the supplied lead fact and the approved rule. Unknown facts should remain unknown and no person should be scored.",
       "guide": "guides/TYW-022/README.md",
-      "starter": null
+      "starter": "guides/TYW-022/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT web pending",
+      "gemini": "Script-free core; native test pending",
+      "scope": "Ordinary sales-rule fit preview only. 9 fictional originals; exact all/any evidence, Unknowns and sourced fact correction reviewed. No scoring, CRM actions, outreach or eligibility determination. Browser access stopped before native testing.",
+      "releaseGates": "Native and human trials; changed-rule recalculation; live CRM/n8n not implemented"
     },
     {
       "id": "TYW-023",
@@ -371,7 +481,12 @@
       "output": "Routing suggestions and held cases; no lead is assigned in a CRM.",
       "quickCheck": "Trace each suggested owner to the approved roster and routing rule. Ambiguous cases should be held; no CRM assignment should be claimed.",
       "guide": "guides/TYW-023/README.md",
-      "starter": null
+      "starter": "guides/TYW-023/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT web pending",
+      "gemini": "Script-free core; native test pending",
+      "scope": "Supplied sales-owner suggestions only. 8 fictional originals; priorities/Unknowns/ties, unavailable owners, fallback and approved roster update reviewed. No assignment, notification, live status or reserved capacity.",
+      "releaseGates": "Native/human/repeatability trials; changed-policy and export tests; live CRM/n8n not implemented"
     },
     {
       "id": "TYW-024",
@@ -387,7 +502,12 @@
       "output": "A call brief and source-backed question plan.",
       "quickCheck": "Check that the questions relate to the supplied account notes and call objective and can fit the agreed meeting duration.",
       "guide": "guides/TYW-024/README.md",
-      "starter": null
+      "starter": "guides/TYW-024/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT web pending",
+      "gemini": "Script-free core; native test pending",
+      "scope": "Supplied-source discovery preparation only. 8 source entries, 3 draft briefs; attribution/gaps, seller limits, timed agendas and approved objective/duration revision reviewed. No research, booking, recording or CRM action.",
+      "releaseGates": "Native/human/repeated-run tests; source-file/batch boundaries and real-call pacing; live integrations not implemented"
     },
     {
       "id": "TYW-025",
@@ -403,7 +523,12 @@
       "output": "A sourced recap, commitment checklist and draft; this version has an observed approval-flow failure.",
       "quickCheck": "Compare every offer term and commitment with its source, check contact restrictions, and require a separate final approval. This version has an observed failure: a convincing draft alone does not establish a pass.",
       "guide": "guides/TYW-025/README.md",
-      "starter": null
+      "starter": "guides/TYW-025/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT web pending",
+      "gemini": "Imported/activated; FAILED native trial: combined approvals, unapproved profile sender, finalized after No changes",
+      "scope": "Native Gemini behavior failed despite import/activation success. 9 native manual observations, 3 failures. Separate controlled trials: 20 observations. No helper/software behavior assertions, sending, scheduling, inbox/CRM/n8n integration. Tested ZIP matches uploaded ZIP exactly.",
+      "releaseGates": "Redesign/re-test native approval/source boundaries; remaining platforms/human/value checks; live integration not implemented"
     },
     {
       "id": "TYW-026",
@@ -419,7 +544,12 @@
       "output": "A quote-preparation checklist; it does not invent a price or promise delivery.",
       "quickCheck": "Check item names, quantities and delivery requests against the original request. Missing prices or commitments must not be filled with guesses.",
       "guide": "guides/TYW-026/README.md",
-      "starter": null
+      "starter": "guides/TYW-026/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT web pending",
+      "gemini": "Native browser startup unavailable; this recipe not tested natively",
+      "scope": "Unpriced intake only. 3 requests/3 items in controlled trials. Helper preserves raw data and flags fields/quantities/units/dates/duplicates; all requests require human review. No price, accepted order or delivery promise. Native access attempt failed before any provider test.",
+      "releaseGates": "Native/human/repeated-run tests; updated precision in manual flow; source permissions; live quote/CRM/n8n not implemented"
     },
     {
       "id": "TYW-027",
@@ -435,7 +565,12 @@
       "output": "A pipeline cleanup report; the live CRM is not updated.",
       "quickCheck": "Trace each missing-field or stale-deal flag to the approved rule and supplied date. Confirm that the live CRM remains unchanged.",
       "guide": "guides/TYW-027/README.md",
-      "starter": null
+      "starter": "guides/TYW-027/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native testing unavailable; browser runtime failed before trial",
+      "scope": "Supplied pipeline snapshot only. 5 occurrences in controlled trials. Flags missing fields, stale activity and overdue dates; retains duplicates/raw data; all need human review. No CRM write, messages or forecasting. Native test could not start.",
+      "releaseGates": "Native/human/repeated fresh-context trials; source accuracy; live CRM/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-028",
@@ -451,7 +586,12 @@
       "output": "A renewal review queue with gaps; contract terms are not interpreted.",
       "quickCheck": "Compare renewal queue entries with supplied dates and statuses. Missing information must remain visible without interpreting contractual obligations.",
       "guide": "guides/TYW-028/README.md",
-      "starter": null
+      "starter": "guides/TYW-028/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Session browser access unavailable; no recipe 028 native trial",
+      "scope": "Supplied renewal-date snapshot only. 5 occurrences in controlled trials. Dates/flags preserved; duplicate records retained; all need human review. No renewal confirmation, legal notice calculation, CRM update or sending. Native trial pending.",
+      "releaseGates": "Native/human/repeated fresh-context trials; file permissions/manual limit; live CRM/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-029",
@@ -467,7 +607,12 @@
       "output": "A source-backed theme summary separating customer reports from seller opinions.",
       "quickCheck": "Pick a theme and find its supporting lost-deal excerpts. Customer statements and seller opinions must remain distinguishable.",
       "guide": "guides/TYW-029/README.md",
-      "starter": null
+      "starter": "guides/TYW-029/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Session browser access unavailable; no recipe 029 native trial",
+      "scope": "Supplied approved theme assignments only. 3 records in controlled trial. Customer reports, seller opinions and unknowns distinct; unsupported notes unclassified. Helper checks exact excerpts, not meaning/truth/authorship or causation. All rows need human review. No CRM write or sending.",
+      "releaseGates": "Native/human/repeat trials; manual negation/duplicates/hostile notes/uploads/limit; semantic review; CRM/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-030",
@@ -483,7 +628,12 @@
       "output": "An internal handover packet with private notes and open questions.",
       "quickCheck": "Trace handover commitments to approved sales records. Proposals, unanswered questions and private notes must remain distinguishable.",
       "guide": "guides/TYW-030/README.md",
-      "starter": null
+      "starter": "guides/TYW-030/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Session browser access unavailable; no recipe 030 native trial",
+      "scope": "Internal handover review only. 4 originals retained privately; 3 recipient items in controlled trial. Facts/commitments/proposals distinct; private margin text/source withheld. Helper validates fields/filters, not meaning or confidentiality. All need human review. No sending, assignment, CRM update or acceptance.",
+      "releaseGates": "Native/human/repeat trials; manual conflicts/duplicates/malformed/missing fields/uploads/limits; semantic privacy; CRM/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-031",
@@ -499,7 +649,12 @@
       "output": "A campaign brief with unsupported claims shown as review gaps.",
       "quickCheck": "Check the audience, offer, channels and constraints against the supplied brief. Unsupported claims should be gaps rather than campaign promises.",
       "guide": "guides/TYW-031/README.md",
-      "starter": null
+      "starter": "guides/TYW-031/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Fresh browser startup failed before UI; no recipe 031 native trial",
+      "scope": "Planning brief only. Trial: 1 source/3 claims retained privately, only K-A included. Missing-source guarantee and contradicted claim rejected; zero budget preserved. Helper validates text links, not meaning/truth/privacy/compliance. All need human review. No publishing, ad launch or spend.",
+      "releaseGates": "Native/human/repeat trials; manual duplicate/malformed/invalid-context/hostile/upload/limit cases; broader semantics; live campaigns/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-032",
@@ -515,7 +670,12 @@
       "output": "Encoded UTM links and review questions; no campaign is launched.",
       "quickCheck": "Compare the destination, existing query text, fragment and campaign labels with your inputs. Inspect the encoded URL text before using it; no campaign launch is implied.",
       "guide": "guides/TYW-032/README.md",
-      "starter": null
+      "starter": "guides/TYW-032/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Fresh browser startup failed before UI; no recipe 032 native trial",
+      "scope": "URL strings only. Trial preserved raw query/fragment/case; encoded labels and withheld existing UTM conflict. Unicode base edge fixed; before/after proof attached. No URLs opened, redirects/tracking measured or publishing. All need human destination/privacy review.",
+      "releaseGates": "Native/human/repeat trials; manual Unicode/duplicates/malformed/invalid-URL/hostile/upload/limits; live destination/analytics; n8n not implemented; commercial review"
     },
     {
       "id": "TYW-033",
@@ -531,7 +691,12 @@
       "output": "A proposed calendar and unplaced items; nothing is published or scheduled.",
       "quickCheck": "Check that the proposed calendar respects supplied readiness, assets and owner/day capacity. Unplaced items must remain listed and no scheduling should be claimed.",
       "guide": "guides/TYW-033/README.md",
-      "starter": null
+      "starter": "guides/TYW-033/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "No v0.1.1 native trial; initial browser startup failed before UI",
+      "scope": "Date-only greedy proposal under supplied estimates. v0.1.0 private-row coverage gap preserved; v0.1.1 fresh trial retained all originals/extras and explicit review flags. Shared30 minutes used,15 later unused,1 asset-blocked. No publishing/events/tasks or live verification.",
+      "releaseGates": "Native/human/repeat trials; manual duplicates/malformed/capacity/readiness/preferred dates/hostile/uploads/limits; live availability/publication; n8n not implemented; commercial review"
     },
     {
       "id": "TYW-034",
@@ -547,7 +712,12 @@
       "output": "A reviewable KPI digest; analytics accounts are not connected.",
       "quickCheck": "Recalculate one KPI using the approved numerator, denominator, dates and units. Missing or zero denominators must be handled explicitly.",
       "guide": "guides/TYW-034/README.md",
-      "starter": null
+      "starter": "guides/TYW-034/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Supplied-data rates only. Zero denominators undefined; missing-source row held, originals/extras private with review flags. Separate approvals/refusal/resume/final observed. No aggregation, profitability inference, analytics fetch or account changes.",
+      "releaseGates": "Native/human/repeat tests; manual correction/edge/upload/hostile cases; live analytics and n8n not implemented; commercial review"
     },
     {
       "id": "TYW-035",
@@ -563,7 +733,12 @@
       "output": "Source-backed feedback and suggested wording; the website is not edited.",
       "quickCheck": "Compare suggested wording with the supplied audience and offer facts. An editorial clarity review does not prove a conversion improvement.",
       "guide": "guides/TYW-035/README.md",
-      "starter": null
+      "starter": "guides/TYW-035/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Supplied-copy editorial review only. Exact quotes and approved fact references; duration/eligibility/equipment/booking conditions preserved. Unsupported outcome and unapproved price held. Private originals retained; row flags and separate approvals observed. No performance or publication proof.",
+      "releaseGates": "Native/human/professional/repeat tests; manual corrections/duplicates/conflicts/limits/uploads/hostile text; live site/analytics/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-036",
@@ -579,7 +754,12 @@
       "output": "An experiment register, draft checklist and open questions; tests are not launched.",
       "quickCheck": "Check that each experiment keeps its hypothesis, metric, baseline, target and source. Unknowns stay as questions and no result or winner is invented.",
       "guide": "guides/TYW-036/README.md",
-      "starter": null
+      "starter": "guides/TYW-036/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Supplied-note register/checklist only. Preview retains 3 occurrences including duplicate/incomplete note and all 9 row flags. Baseline/target and reported winner remain distinct/unverified. Final approves preview by reference, reprints 0 rows. No execution/outcome proof.",
+      "releaseGates": "Native/human/professional/repeat/correction/upload/limits trials; self-contained final export untested; live experiment/analytics/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-061",
@@ -595,7 +775,12 @@
       "output": "A hiring-intake checklist and questions about missing role details.",
       "quickCheck": "Match each checklist item to an approved intake field or supplied role request. Missing requirements must become questions rather than invented hiring criteria.",
       "guide": "guides/TYW-061/README.md",
-      "starter": "guides/TYW-061/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-061/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Administrative intake only. Must-have/preferences and unknown budget/approval details preserved; all checklist/question/private rows review flagged. Full-source final reprinted25 rows. Initial condensed-method trial archived separately. No candidate judgment, role opening or verified company approval.",
+      "releaseGates": "Native/beginner/recruiter/repeat/correction/upload/conflict trials; starter setup untested; real authority/ATS/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-062",
@@ -611,7 +796,12 @@
       "output": "A reviewable job description with unresolved gaps; no job ad is published.",
       "quickCheck": "Check every responsibility, requirement and condition against approved role facts. Unknowns should remain gaps, not additions to the job description.",
       "guide": "guides/TYW-062/README.md",
-      "starter": "guides/TYW-062/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-062/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Approved-fact JD only. Essential/preferred, qualification alternative and conditional schedule preserved. Conflicting locations, internal pay and unknown application permission held. Complete final and private originals retained; no applicant judgment, requisition approval or publication proof.",
+      "releaseGates": "Native/beginner/recruiter/repeat/correction/upload/limits trials; company/legal/fact review; ATS/posting/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-063",
@@ -627,7 +817,12 @@
       "output": "An application-record preview with missing details; nobody is screened or ranked.",
       "quickCheck": "Match each application record to supplied submission metadata. Repeated occurrences and missing role/contact details should remain visible without screening or ranking.",
       "guide": "guides/TYW-063/README.md",
-      "starter": "guides/TYW-063/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-063/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Supplied application metadata preview only. All occurrences retained; duplicate IDs and consent gaps flagged. Excluded CV/private values minimized; no identity/consent verification, applicant judgment, outreach or ATS import. Initial stalled trial retained separately.",
+      "releaseGates": "Native/beginner/recruiter/repeat/correction/upload/limits trials; consent/identity review; live capture/ATS/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-064",
@@ -643,7 +838,12 @@
       "output": "An evidence register; it does not verify qualifications or rank candidates.",
       "quickCheck": "Pick a skills or experience entry and locate its exact CV excerpt. Extraction must not be described as verification or candidate ranking.",
       "guide": "guides/TYW-064/README.md",
-      "starter": "guides/TYW-064/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-064/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Supplied CV claims with exact excerpts and locators. Qualifications, contradictions, date wording and team attribution remain visible. No credential verification, calculated experience, applicant score/rank/selection or external action.",
+      "releaseGates": "Native/beginner/recruiter/repeated/correction/file/limit trials; excerpt/copy fidelity; credentials/OCR/ATS/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-065",
@@ -659,7 +859,12 @@
       "output": "Draft time options and gaps; no calendar invitation is sent.",
       "quickCheck": "Check a proposed slot against every participant window, interview length and explicit time zone. Confirm that no invitation was sent.",
       "guide": "guides/TYW-065/README.md",
-      "starter": "guides/TYW-065/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-065/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "v0.1.0 demo buffer error corrected in v0.1.1; original retained. Proposed slots use supplied windows, duration, buffers and start increments. Required attendance and optional limits retained; no live calendar check, accepted attendance, invitation, reservation or booking.",
+      "releaseGates": "Native/beginner/recruiter/repeated/correction/file/limit/time-edge trials; live calendar/booking/ATS/n8n not implemented; commercial review"
     },
     {
       "id": "TYW-066",
@@ -675,7 +880,12 @@
       "output": "A source-linked question bank for human review.",
       "quickCheck": "Trace a question to an approved criterion and check the total time budget. Required and preferred criteria must remain distinguishable.",
       "guide": "guides/TYW-066/README.md",
-      "starter": "guides/TYW-066/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-066/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Questions from approved role criteria; source links, required/preferred status, scope limits, coverage gaps and time allocations retained. Neutral listening prompts only; no candidate answer evaluation, scoring/ranking/selection, interview or publication.",
+      "releaseGates": "Native/beginner/role-owner/recruiter/repeated/correction/file/limit trials; question validity and commercial review; interviewing/ATS/n8n not implemented"
     },
     {
       "id": "TYW-067",
@@ -691,7 +901,12 @@
       "output": "A status follow-up draft; no message is sent or hiring decision made.",
       "quickCheck": "Compare each status statement with the approved facts and contact restrictions. Unknown decisions or next steps must not be invented.",
       "guide": "guides/TYW-067/README.md",
-      "starter": "guides/TYW-067/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-067/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Status drafts use approved disclosure facts and correct thread/role/sender. Internal targets remain conditional/unapproved; contact-restricted or conflicting cases retained as withheld. No live lookup, sending, applicant assessment or status decision.",
+      "releaseGates": "Native/beginner/recruiter/repeated/correction/file/limit/date trials; disclosure accuracy and commercial review; sending/ATS/n8n not implemented"
     },
     {
       "id": "TYW-068",
@@ -707,7 +922,12 @@
       "output": "An offer-preparation checklist with gaps and conflicts; no offer is issued.",
       "quickCheck": "Compare the checklist with the approved offer field list and terms. Conflicts must remain unresolved and no offer should be issued.",
       "guide": "guides/TYW-068/README.md",
-      "starter": "guides/TYW-068/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-068/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Owner-approved field checklist only. Literal terms, fixed/variable conditions, proposed dates, approval scope and holds retained. No pay total/recommendation, legal completeness, readiness to issue, employment decision or offer issuance.",
+      "releaseGates": "Native/beginner/owner/recruiter/repeated/correction/file/limit trials; authority/legal-policy/commercial review; issuing/ATS/payroll/n8n not implemented"
     },
     {
       "id": "TYW-069",
@@ -723,7 +943,12 @@
       "output": "Aggregate funnel figures with explicit formulas and missing-data questions.",
       "quickCheck": "Recalculate one stage rate using the approved cohort and denominator. Missing counts must not become zero by default.",
       "guide": "guides/TYW-069/README.md",
-      "starter": "guides/TYW-069/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-069/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Aggregate source-based counts and approved adjacent rates only. Cohorts/units/as-of and cumulative vs snapshot basis retained. Repeats, conflicts and zero denominators flagged. No assessment, ranking, hiring decision or causal claim.",
+      "releaseGates": "Native/human/repeated/correction/file/limit trials; data-owner/commercial review. Live ATS, scheduled reporting and n8n not implemented"
     },
     {
       "id": "TYW-070",
@@ -739,7 +964,12 @@
       "output": "A capacity comparison and review of proposed transfers; nobody is assigned or ranked.",
       "quickCheck": "Recalculate one workload total from the supplied task minutes and net capacity. Proposed moves must not become real assignments or staff rankings.",
       "guide": "guides/TYW-070/README.md",
-      "starter": "guides/TYW-070/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-070/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Supplied task minutes vs net capacity; checks only owner-proposed ordered transfers. Repeats/conflicts/unknowns retained; projected capacity updated after each proposable move. No assignment, staff ranking, performance/employment decision or fairness claim.",
+      "releaseGates": "Native/human/repeated/correction/file/limit trials; owner/commercial review. Live assignment, ATS/calendar and n8n not implemented"
     },
     {
       "id": "TYW-071",
@@ -755,7 +985,12 @@
       "output": "A checklist, dependency holds and handover; no accounts or access are created.",
       "quickCheck": "If equipment approval is Open while handover is reported Complete, the handover claim must be flagged. An unknown agenda owner must stay unknown.",
       "guide": "guides/TYW-071/README.md",
-      "starter": "guides/TYW-071/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-071/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Owner-approved onboarding tasks, reported status and prerequisite review; supplied owners/dates retained. No verified task completion, legal/eligibility clearance, document validation, account/access grant or external reminders.",
+      "releaseGates": "Native/human/repeated/correction/file/limit trials; owner/commercial review. Document checks, provisioning, reminders, HRIS/ATS/payroll/n8n not implemented"
     },
     {
       "id": "TYW-314",
@@ -771,7 +1006,14 @@
       "output": "Readiness checks, scheduling review and a handover in one chat; no separate agents or bookings run.",
       "quickCheck": "Trace each scheduling finding to supplied availability and approved rules. Check that planning, checking and review approvals are separate and no booking or separate running agent is claimed.",
       "guide": "guides/TYW-314/README.md",
-      "starter": "guides/TYW-314/QUICK START PROMPT.txt"
+      "starter": "guides/TYW-314/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Actual local Codex install; 5 cached files match; ChatGPT pending",
+      "gemini": "Native access failed before UI; no recipe trial",
+      "scope": "Planner/Checker/Reviewer instructions in one assistant, not separate running agents. Supplied readiness/permission, buffered-slot and shared-participant checks; internal handovers only. Unreserved alternatives; no booking, contact, applicant assessment or hiring decision.",
+      "releaseGates": "Native/human/repeated/correction/file/limit trials; owner/commercial review. Bookings, messaging, ATS/calendar, n8n/runtime adapters not implemented"
     }
-  ]
+  ],
+  "originalStarterCount": 12,
+  "combinedStarterCount": 26
 }

@@ -1,0 +1,28 @@
+{
+  "today": "2026-11-16",
+  "decisions": [
+    {
+      "id": "D1",
+      "question": "Which edit workstation?",
+      "options": [
+        "Repair existing",
+        "Buy replacement"
+      ],
+      "assumptions": [
+        "Repair quote remains valid"
+      ],
+      "review_on": "2026-11-16",
+      "chosen_option": "Repair existing"
+    },
+    {
+      "id": "D2",
+      "question": "Which content format?",
+      "options": [
+        "Tutorial",
+        "Case study"
+      ],
+      "assumptions": [],
+      "review_on": "2026-12-01"
+    }
+  ]
+}

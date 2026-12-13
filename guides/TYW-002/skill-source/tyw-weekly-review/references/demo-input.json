@@ -1,0 +1,31 @@
+{
+  "week_start": "2026-11-09",
+  "week_end": "2026-11-15",
+  "tasks": [
+    {
+      "id": "A",
+      "title": "Deliver draft",
+      "status": "done",
+      "completed_on": "2026-11-12"
+    },
+    {
+      "id": "B",
+      "title": "Await feedback",
+      "status": "blocked",
+      "blocker": "Client response",
+      "next_action": "Ask for review date"
+    },
+    {
+      "id": "C",
+      "title": "Edit sequence",
+      "status": "open",
+      "next_action": ""
+    },
+    {
+      "id": "D",
+      "title": "Older delivery",
+      "status": "done",
+      "completed_on": "2026-11-01"
+    }
+  ]
+}

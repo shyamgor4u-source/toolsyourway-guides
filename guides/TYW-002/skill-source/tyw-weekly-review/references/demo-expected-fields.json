@@ -1,0 +1,28 @@
+{
+  "wins": [
+    {
+      "id": "A"
+    }
+  ],
+  "blockers": [
+    {
+      "id": "B"
+    }
+  ],
+  "carryovers": [
+    {
+      "id": "C"
+    }
+  ],
+  "other_completions": [
+    {
+      "id": "D"
+    }
+  ],
+  "needs_clarification": [
+    {
+      "id": "C",
+      "field": "next_action"
+    }
+  ]
+}

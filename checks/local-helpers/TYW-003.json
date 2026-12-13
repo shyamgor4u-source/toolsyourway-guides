@@ -1,0 +1,51 @@
+{
+  "id": "TYW-003",
+  "exitCode": 0,
+  "passed": true,
+  "comparison": "published selected expected fields only",
+  "stderr": "",
+  "actual": {
+    "date": "2026-11-16",
+    "time_zone": "Asia/Kolkata",
+    "blocks": [
+      {
+        "id": "A",
+        "title": "Client edit",
+        "duration_minutes": 45,
+        "priority": 5,
+        "start": "09:00",
+        "end": "09:45"
+      },
+      {
+        "id": "B",
+        "title": "Invoice",
+        "duration_minutes": 30,
+        "priority": 4,
+        "start": "10:30",
+        "end": "11:00"
+      }
+    ],
+    "unscheduled": [
+      {
+        "id": "C",
+        "title": "Long export check",
+        "duration_minutes": 90,
+        "priority": 3,
+        "reason": "No remaining whole window fits."
+      }
+    ],
+    "excluded": [
+      {
+        "id": "D",
+        "title": "Await feedback",
+        "duration_minutes": 20,
+        "priority": 5,
+        "status": "blocked"
+      }
+    ],
+    "invalid": [],
+    "remaining_minutes": 45,
+    "calendar_events_created": false,
+    "method": "Greedy whole-task placement; not an optimization proof."
+  }
+}

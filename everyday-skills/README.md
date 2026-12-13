@@ -23,7 +23,7 @@ Ten new text-only development candidates. Each includes a full standalone skill,
 |---|---|---|
 | [Polish My Email](polish-my-email/README.md) | A rough email, desired tone and any wording that must stay. | A rewritten email draft and a short note about unresolved details. |
 | [What Should I Do Today?](what-should-i-do-today/README.md) | Task IDs, deadlines, importance, blockers, planning date and your prioritization rule. | Up to three suggested priorities with reasons, plus blocked or unclear tasks. |
-| [Explain This Simply](explain-this-simply/README.md) | A passage and the intended reader’s level of familiarity. | A plain-language explanation and any important uncertainty or conditions. |
+| [Explain This Simply](explain-this-simply/README.md) | A passage and the intended reader’s level of familiarity. | A plain-language explanation, one clearly labelled made-up example, and important uncertainty or conditions. |
 | [Notes to Checklist](notes-to-checklist/README.md) | Notes, source labels and any known owners or deadlines. | A checklist with source references and missing owners or dates flagged. |
 | [Write My Follow-up](write-my-follow-up/README.md) | The previous message, desired next step, recipient context and tone. | A follow-up draft with unresolved commitments flagged. |
 | [Summarize This](summarize-this/README.md) | The text, desired length and any details that must be retained. | A short summary and key details with uncertainty preserved. |

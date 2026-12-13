@@ -1,6 +1,12 @@
-# ToolsYourWay — 48 Product Guides
+# ToolsYourWay — Guides & Everyday Skills
 
-Private development documentation: beginner guides, setup notes, practice walkthroughs and current limitations. **48 candidates; zero marked ready for sale.** This is a documentation repository, not a collection of 48 fully tested live integrations.
+Private development documentation: beginner guides, setup notes, practice walkthroughs and current limitations. **48 original candidates plus ten Everyday Skills; zero marked ready for sale.** This is a documentation repository, not a collection of 48 fully tested live integrations.
+
+## Use and connect the skills
+
+[Start here](docs/START%20HERE.md) · [Provider setup](docs/PLATFORM%20SETUP.md) · [Manual skill-to-skill handoff](docs/CONNECTING%20SKILLS.md) · [Current checks and known blockers](docs/READINESS.md)
+
+The original 48 now include their complete named skill-source folders and fictional practice material, plus the original 14 available input templates. The ten Everyday Skills include starters and observed example walkthroughs. These are guided skills; no automatic cross-chat or live app integration is implied.
 
 ## Product principle
 **Start with skills whose purpose fits in one sentence and whose results users can check immediately.**
@@ -13,7 +19,7 @@ Every guide includes a one-sentence purpose, required inputs, expected result an
 3. Where supplied, the full QUICK START PROMPT.txt is a manual chat route, not proof of native installation.
 4. Work through the fictional practice and review the output before relying on it.
 
-Includes all 48 existing guide folders and 12 existing full starters. Complete skill archives, executable helpers and raw audits are not all included here. Native Claude/ChatGPT/Gemini compatibility and beginner acceptance remain product-specific release checks. Product status is preserved; TYW-001 and TYW-025 require revision.
+Includes all 48 existing guide folders and 38 original-product full starters (12 existing and 26 newly combined from complete source instructions). Complete named original skill-source folders are included; ten contain executable helpers. Complete install archives, optional helper extras outside those folders, and every original raw audit are not all included here. Native Claude/ChatGPT/Gemini compatibility and beginner acceptance remain product-specific release checks. Product status is preserved; TYW-001 and TYW-025 require revision.
 
 
 ## New: ten Everyday Skills

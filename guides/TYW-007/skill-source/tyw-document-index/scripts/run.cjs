@@ -1,0 +1,1 @@
+const fs=require('node:fs');const run=require('./engine.cjs');if(!process.argv[2]){console.error('Provide the input JSON file path.');process.exit(2);}try{const input=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));process.stdout.write(JSON.stringify(run(input),null,2));}catch(e){console.error(e.message);process.exit(1);}

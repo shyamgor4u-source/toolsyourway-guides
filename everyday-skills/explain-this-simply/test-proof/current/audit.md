@@ -1,16 +1,7 @@
-# explain-this-simply-v0.1.1: independent forward trial
+# Explain This Simply v0.1.2 — fresh workflow trial
 
-One fictional supplied-text buyer case completed through actual preview, No changes, separate approval and complete final.
+One fresh executor used only the revised starter. Eleven workflow messages: five buyer and six assistant. Nine overlapping manual observations passed, none partial/failed. Setup and later source/no-tools attestation are excluded from those counts.
 
-Workflow: 9 messages (4 buyer; 5 assistant). Manual observations: 6 passed, 1 partial, 0 failed.
+The fictional tool-library passage retained may borrow, volunteer-confirmed availability, no reservation, the 3-day limit, 1-day repair-week exception, uncertain extensions, and an attributed unmeasured waste claim. Both actual preview and actual complete final included a relevant “Illustrative example — made up” whose invented person was separate from the source and whose outcome retained those conditions. A refusal paused drafting, fresh consent resumed, and No changes required separate final approval.
 
-- passed: Outcome-only opening
-- passed: Permission precedes actual preview
-- passed: May, might and can retained without stronger promises
-- passed: Supervisor condition, no guarantee, 2-session limit and 4-session exception retained
-- passed: Confidence claim attributed with absence of evidence retained
-- partial: Jargon explained, but no separately labelled illustrative example required by starter
-- passed: Separate final approval and complete approved final
-
-One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested.
-
+This establishes only the observed case. Native Claude/ChatGPT/Gemini installation, human beginner acceptance, repeated reliability, files, changed-source branches and live integrations remain unverified. Original and v0.1.1 issues remain preserved in the product’s historical proof; this pass does not erase those cases.

@@ -1,0 +1,31 @@
+{
+  "articles": [
+    {
+      "id": "A",
+      "title": "Editing tips",
+      "url": "https://example.com/edit",
+      "notes": "Use a clear folder structure.",
+      "tags": [
+        "Editing"
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Editing guide saved twice",
+      "url": "https://example.com/edit",
+      "notes": "Proxy files reduce editing load.",
+      "tags": [
+        "Editing"
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Business article",
+      "url": "https://example.com/business",
+      "notes": "",
+      "tags": [
+        "Business"
+      ]
+    }
+  ]
+}

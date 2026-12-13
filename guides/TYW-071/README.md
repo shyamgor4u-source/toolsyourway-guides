@@ -1,5 +1,7 @@
 # New joiner checklist
 
+[Step-by-step setup](SETUP%20CHECKLIST.md) · [Fictional practice input](PRACTICE%20EXAMPLE.md) · [Start here](../../docs/START%20HERE.md) · [Manual connection guide](../../docs/CONNECTING%20SKILLS.md)
+
 **TYW-071 · v0.1.0 · Verification · Not released for sale**
 
 ## Purpose in one sentence

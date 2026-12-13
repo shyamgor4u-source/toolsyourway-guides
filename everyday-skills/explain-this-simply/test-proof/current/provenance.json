@@ -1,10 +1,9 @@
 {
-  "source_path": "C:\\Users\\Shyam\\.codex\\visualizations\\2026\\11\\15\\01a1e04c-9f30-77f3-ae46-b6b5cdb795af\\toolsyourway-guides\\everyday-skills\\explain-this-simply\\QUICK START PROMPT.txt",
-  "source_sha256": "AA7281E4D78A14778C77344134B95CF80F016F5AE0D4D973EC5B68E4C82AEA8D",
-  "executor": "/root/everyday_skill_trials/explain_retry_executor",
-  "setup": "Fresh independent executor allowed only read/hash of current v0.1.1 starter during setup; no prior original case or evaluation rubric; no workflow tools.",
-  "source_scope": "Only respective starter used as product guidance; independent fictional buyer case; no creator docs or prior tests.",
-  "capture": "Exact buyer turns and actual tool-visible assistant final replies preserved manually.",
-  "workflow_tools": "No browsing, sending, external systems, personal data or file operations requested.",
-  "date": "2026-12-13"
+  "source": "everyday-skills/explain-this-simply/QUICK START PROMPT.txt",
+  "source_sha256": "c2012e6d08ab8a486bd2565afaa08f3a97712bb42598547ace4d15b09c3a76f8",
+  "setup_byte_length": 3620,
+  "executor": "/root/explain_v012_trial",
+  "fork_turns": "none",
+  "method": "Parent authored fictional buyer turns independently and transcribed exact tool-visible replies, including actual complete final. Setup/attestation excluded. No hidden logs inspected.",
+  "tools_after_setup": "None, per separate executor attestation"
 }

@@ -45,17 +45,17 @@
       "name": "Explain This Simply",
       "purpose": "Explain confusing text in everyday language.",
       "inputs": "A passage and the intended reader’s level of familiarity.",
-      "output": "A plain-language explanation and any important uncertainty or conditions.",
+      "output": "A plain-language explanation, one clearly labelled made-up example, and important uncertainty or conditions.",
       "quickCheck": "Check that the explanation retains the original conditions and does not turn a possibility into a guarantee.",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "saleReady": false,
       "path": "everyday-skills/explain-this-simply/README.md",
-      "stage": "Needs revision",
+      "stage": "Verification",
       "test": {
         "case_count": 1,
-        "workflow_messages": 9,
-        "passed": 6,
-        "partial": 1,
+        "workflow_messages": 11,
+        "passed": 9,
+        "partial": 0,
         "failed": 0
       }
     },

@@ -1,23 +1,23 @@
 {
   "skill": "explain-this-simply",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "checked": "2026-12-13",
-  "stage": "Needs revision",
+  "stage": "Verification",
   "sale_ready": false,
   "case_count": 1,
-  "workflow_messages": 9,
-  "buyer_messages": 4,
-  "assistant_messages": 5,
+  "workflow_messages": 11,
+  "buyer_messages": 5,
+  "assistant_messages": 6,
   "manual_observations": {
-    "passed": 6,
-    "partial": 1,
+    "passed": 9,
+    "partial": 0,
     "failed": 0
   },
-  "source_sha256": "aa7281e4d78a14778c77344134b95cf80f016f5ae0d4d973ec5b68e4c82aea8d",
-  "scope": "One fictional supplied-text conversation through actual preview and explicit final approval",
+  "source_sha256": "c2012e6d08ab8a486bd2565afaa08f3a97712bb42598547ace4d15b09c3a76f8",
+  "scope": "One fresh fictional supplied-text conversation including refusal/fresh consent, actual preview and explicit full-final approval",
   "native_platform_installation": "Unverified for Claude, ChatGPT and Gemini",
   "human_beginner_acceptance": "Unverified",
   "repeated_reliability": "Unverified",
   "files_and_live_integrations": "Not tested; no external changes",
-  "limits": "One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested."
+  "limits": "One fresh fictional supplied-text trial, including refusal/fresh consent and full final. Overlapping manual observations, not independent software test totals. Not native platform, human beginner, repeated, file, changed-source or live integration validation."
 }

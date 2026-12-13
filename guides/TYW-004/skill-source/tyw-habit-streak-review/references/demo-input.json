@@ -1,0 +1,27 @@
+{
+  "start_date": "2026-11-13",
+  "end_date": "2026-11-16",
+  "habits": [
+    {
+      "id": "H1",
+      "name": "Read ten minutes"
+    }
+  ],
+  "records": [
+    {
+      "habit_id": "H1",
+      "date": "2026-11-13",
+      "completed": true
+    },
+    {
+      "habit_id": "H1",
+      "date": "2026-11-14",
+      "completed": false
+    },
+    {
+      "habit_id": "H1",
+      "date": "2026-11-16",
+      "completed": true
+    }
+  ]
+}

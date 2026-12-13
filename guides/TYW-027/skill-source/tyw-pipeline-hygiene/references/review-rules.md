@@ -1,0 +1,12 @@
+# Review rules and editable template
+Confirm as_of as a real Gregorian YYYY-MM-DD date, open_stages and closed_stages as explicit disjoint nonempty lists of distinct trimmed case-sensitive names, and stale_days as an integer 1–3650. No system-date default. A snapshot does not establish events after its supplied as-of date.
+Template: id | name | stage | owner | value | currency | close_date | last_activity | next_action | source.
+Retain every raw occurrence and extra field. A source is a supplied label, not verified truth or a link to open.
+All deals require nonblank text id/name/stage/owner/source. Exact common placeholders TBC/TBD/Unknown/Not provided (case-insensitive) are unresolved, not valid data. Padded IDs are flagged; compare trimmed IDs case-sensitively for duplicate warnings but never merge.
+Unknown stage: flag; do not infer open/closed or apply time flags.
+Recognized closed stages: no staleness/overdue or open-field completeness requirement; do not reopen them. If optional date/value/currency fields are supplied, flag malformed values; missing optional fields stay missing.
+Open deals additionally require numeric finite value >=0, nonblank currency, real date-only close_date and last_activity, and nonblank next_action. Text numbers are not coerced. Unsafe integer values are flagged. Never sum currencies or calculate forecasts. Currency labels are supplied text, not validated ISO codes.
+Dates use Gregorian calendar years 0001–9999. Invalid/relative dates remain raw and unresolved. Last activity after as_of is flagged and has no activity age or stale result. For valid nonfuture activity, activity_age_days is whole calendar days from last_activity to as_of; stale is true when age >= stale_days. Close date before as_of means overdue; equality means not overdue. Both apply only to recognized open stages. Missing/invalid dates yield null, not false.
+Return independent flags: a stale/overdue deal may ALSO need clarification. No flag means only no issue under the supplied rules, not a verified healthy/winnable deal. All rows retain needs_human_review=true.
+Output is an unranked review register. Do not judge individual employee performance. Suggested next action is a human clarification question, not an assigned task or customer commitment.
+Manual mode <=10 deals. Optional helper <=1000 deals, explicit JSON schema in its own READ ME. Do not silently truncate, discard malformed records or claim a live integration.

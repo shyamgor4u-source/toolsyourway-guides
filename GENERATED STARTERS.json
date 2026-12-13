@@ -1,0 +1,319 @@
+{
+  "date": "2026-12-13",
+  "count": 26,
+  "route": "Combined complete existing Markdown sources; not a new product version or native behavior test",
+  "starters": [
+    {
+      "id": "TYW-011",
+      "path": "guides/TYW-011/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/triage-policy.md"
+      ],
+      "bytes": 8670,
+      "sha256": "d866b2adaeb3d0b8f8876e4ffc40f481bf7d8a3a4bf0d13db42c260e98f505ac",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-012",
+      "path": "guides/TYW-012/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/reply-method.md"
+      ],
+      "bytes": 7711,
+      "sha256": "7175d04b495e34a138c080f00365cd08c21bb7fba73f759a42039673a6f4099b",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-013",
+      "path": "guides/TYW-013/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/follow-up-rules.md"
+      ],
+      "bytes": 7829,
+      "sha256": "8844135d0f9f449e182401afb2dfe967c8f0add1dfdb9a7121ff7c17f225cb77",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-014",
+      "path": "guides/TYW-014/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/register-rules.md"
+      ],
+      "bytes": 8922,
+      "sha256": "aa9e169845d94a46ed07361b8702a91eac9b34460e56fc6fe402dfa0e6cf06a0",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-015",
+      "path": "guides/TYW-015/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/slot-rules.md"
+      ],
+      "bytes": 9406,
+      "sha256": "3bc58e00a0a414e407a87bc85862900f055cc42dc1f0e3598d7552223f244e9b",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-016",
+      "path": "guides/TYW-016/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/digest-rules.md"
+      ],
+      "bytes": 10032,
+      "sha256": "c87b1e2ddf4243ac85a83c1c81ef5d55cfb616377616bce66d0a7739208f6d48",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-017",
+      "path": "guides/TYW-017/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/handover-rules.md"
+      ],
+      "bytes": 10935,
+      "sha256": "76082853f9aeaade10f6de7d614da7349199dcea41c034c4ce793deb4d7fb4d7",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-018",
+      "path": "guides/TYW-018/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/translation-rules.md"
+      ],
+      "bytes": 9007,
+      "sha256": "f24fc4288d771d1793cc98c294012d89a864d17c7ba4907159b8a29468bfa871",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-019",
+      "path": "guides/TYW-019/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/cleanup-rules.md",
+        "references/demo.md"
+      ],
+      "bytes": 10115,
+      "sha256": "72bdfb5898adbf60610459537bbe226c0fa579bd2d9839c48cf6f82095f7c32a",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-020",
+      "path": "guides/TYW-020/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/action-rules.md",
+        "references/demo.md"
+      ],
+      "bytes": 10107,
+      "sha256": "5c1374722850c7d5478df265d1f6e8fb503e076d48a1db322788440f417f2780",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-021",
+      "path": "guides/TYW-021/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/lead-rules.md"
+      ],
+      "bytes": 10374,
+      "sha256": "5f16003086601721c0f9787cd0a831a29520e1d411082bec77ed0509d7b82a24",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-022",
+      "path": "guides/TYW-022/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/qualification-rules.md"
+      ],
+      "bytes": 10135,
+      "sha256": "002e7940e50ae0ad59bf9d62428c0a0c9888a4d6b06b4b52e1b404489b1f3d3f",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-023",
+      "path": "guides/TYW-023/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/routing-rules.md"
+      ],
+      "bytes": 9887,
+      "sha256": "84cf6de2b8cae5f24bb429a900009566aca44abc2283388b72cf90b5e7274064",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-024",
+      "path": "guides/TYW-024/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/discovery-rules.md"
+      ],
+      "bytes": 9944,
+      "sha256": "2080555c565da955eae7a593cd00db2972b145064e9f12b2ea6680b8ff84a3c1",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-025",
+      "path": "guides/TYW-025/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/sales-evidence.md"
+      ],
+      "bytes": 11658,
+      "sha256": "ccf409e247059e4566a811d67574ab876043e79092af7cf050c9083bc870ffac",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-026",
+      "path": "guides/TYW-026/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/intake-rules.md"
+      ],
+      "bytes": 9846,
+      "sha256": "0b5e969241cd16b2371d27cd23393163c7701a5c534630ef426e4f55707edfbc",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-027",
+      "path": "guides/TYW-027/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/review-rules.md"
+      ],
+      "bytes": 6495,
+      "sha256": "035f69149b8425d41fa973d18e365967a1ea0fd3f8dd76a78d4242030a0b0de5",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-028",
+      "path": "guides/TYW-028/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/queue-rules.md"
+      ],
+      "bytes": 7115,
+      "sha256": "ad148c61158c5312da9dae8e05aab270e4dbd58ef7e4ccad8a96c51859c3c31e",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-029",
+      "path": "guides/TYW-029/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/theme-rules.md"
+      ],
+      "bytes": 7358,
+      "sha256": "35ba732bb32ca26d2cce884401768a87185d61faf6a0d3e8d0b9ceac25c1fc63",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-030",
+      "path": "guides/TYW-030/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/handover-rules.md"
+      ],
+      "bytes": 7846,
+      "sha256": "09ceffd3909bb2f40dfe029b840ad37c023f4c251c52b9731b6869d2b61aca58",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-031",
+      "path": "guides/TYW-031/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/brief-rules.md",
+        "references/demo.md"
+      ],
+      "bytes": 8198,
+      "sha256": "ae75f82b9b74cc1c37ba7e6d0278f28f59c38ba49bbb61dda03755a1d6cfb232",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-032",
+      "path": "guides/TYW-032/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/link-rules.md"
+      ],
+      "bytes": 8160,
+      "sha256": "cc1484911b7e57152629097e8cfb3a0a43353cf4f505fa056c535ea4d5333068",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-033",
+      "path": "guides/TYW-033/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/planning-rules.md"
+      ],
+      "bytes": 8780,
+      "sha256": "b3670e94521fe704f25020916ba97cc1805a1e9729b4011f8c1979aff80b6650",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-034",
+      "path": "guides/TYW-034/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/calculation-rules.md",
+        "references/demo.md"
+      ],
+      "bytes": 8129,
+      "sha256": "60536c6fef61eb16321df49910eb637eb914c4d3da2ceb14ddd1fb7176eb7ec0",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-035",
+      "path": "guides/TYW-035/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/review-rules.md"
+      ],
+      "bytes": 10480,
+      "sha256": "49bd3747cbbc0040877e93e435dd1a5fa49503478a35068d940e2e4ff802c075",
+      "nativeBehavior": "Not tested"
+    },
+    {
+      "id": "TYW-036",
+      "path": "guides/TYW-036/QUICK START PROMPT.txt",
+      "includedSources": [
+        "SKILL.md",
+        "references/demo.md",
+        "references/register-rules.md"
+      ],
+      "bytes": 10332,
+      "sha256": "06c5fd8dcf8639627676755b33872b3a4ffbe43eba24efea21bd88f93e95e464",
+      "nativeBehavior": "Not tested"
+    }
+  ]
+}

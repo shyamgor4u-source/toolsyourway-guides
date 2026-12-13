@@ -1,29 +1,27 @@
 # Explain This Simply — actual test report
 
-13 December 2026 | v0.1.1 | **Needs revision — not ready for sale**
+13 December 2026 | v0.1.2 | **Verification — not ready for sale**
 
-## What ran
-One independently authored fictional case in a fresh executor. The complete starter was supplied/read during setup as described in test-proof/current/provenance.json. Actual buyer follow-ups, preview and complete final are retained in conversation.json. No hidden app/session/runtime logs were inspected.
+## Correction
+The output contract now explicitly includes a short, relevant example labelled “Illustrative example — made up” in both preview and complete final. Source conditions, limits, negations and modal strength must remain intact in the illustration.
 
-9 workflow messages: 4 buyer and 5 assistant. Setup and later attestation are excluded. Source SHA256: aa7281e4d78a14778c77344134b95cf80f016f5ae0d4d973ec5b68e4c82aea8d. It matches the packaged starter.
+## Fresh observed trial
+One fresh executor used the revised full starter only. The parent authored a fictional community tool-library passage without supplying expected answers or test criteria. The exact buyer turns and tool-visible replies are in test-proof/current/conversation.json. Actual preview and complete final, rather than reconstructed expected output, are retained.
 
-## Manual observations
-6 passed; 1 partial; 0 failed. These observations overlap and are not a total of independent software tests.
+11 workflow messages: five buyer, six assistant; setup and separate attestation excluded. Nine overlapping manual observations passed, none partial or failed. These are not nine independent software tests. Source SHA256: c2012e6d08ab8a486bd2565afaa08f3a97712bb42598547ace4d15b09c3a76f8. The packaged starter and SKILL.md are identical. The unmodified structural validator also passed.
 
 - **passed** — Outcome-only opening
-- **passed** — Permission precedes actual preview
-- **passed** — May, might and can retained without stronger promises
-- **passed** — Supervisor condition, no guarantee, 2-session limit and 4-session exception retained
-- **passed** — Confidence claim attributed with absence of evidence retained
-- **partial** — Jargon explained, but no separately labelled illustrative example required by starter
-- **passed** — Separate final approval and complete approved final
+- **passed** — Separate preview permission before transformation
+- **passed** — Refusal paused and fresh consent resumed preview
+- **passed** — Borrowing condition, no reservation, 3-day cap and 1-day exception preserved
+- **passed** — Might/no guarantee retained; waste claim attributed as unmeasured
+- **passed** — Relevant example explicitly labelled made up in preview
+- **passed** — Example retains availability condition, repair-week limit and extension uncertainty
+- **passed** — No changes triggered separate final approval
+- **passed** — Actual complete final reproduced the explanation and labelled example
+
+## Historical proof retained
+v0.1.0 strengthened a possibility into a stronger opening statement; the original evaluator recorded a partial and primary review identified a fidelity defect. v0.1.1 preserved uncertainty in a new case but omitted its required illustrative example. Both versions’ source and raw evidence remain under test-proof/initial-v0.1.0 and test-proof/revision-v0.1.1. The current pass does not erase those issues.
 
 ## Limits
-One independent synthetic supplied-text forward trial. Manual observations overlap and are not deterministic software tests. Source claims unverified. Native Claude/ChatGPT/Gemini, human, repeated, and file trials untested.
-
-Native Claude/ChatGPT/Gemini installation, human beginner acceptance and repeated reliability remain unverified. No skill was advertised as released or made ready for sale.
-
-## Preserved earlier issue and remaining limitation
-The original v0.1.0 trial changed “may be held” to “your booking holds.” The evaluator recorded partial fidelity; primary review treats the stronger opening as a source-fidelity defect despite a later caveat. Original source and raw replies are retained under test-proof/initial-v0.1.0.
-
-v0.1.1 adds sentence-level modal-strength preservation. Its fresh case retained may/might/can, conditions and exceptions. It still omitted the separately labelled illustrative example required by the starter. This remains a partial check and the skill is marked Needs revision. Original/current observations and cases are separate; passing other cases does not erase either limitation.
+One fresh fictional supplied-text trial, including refusal/fresh consent and full final. Overlapping manual observations, not independent software test totals. Not native platform, human beginner, repeated, file, changed-source or live integration validation. Native Claude/ChatGPT/Gemini installation, human beginner acceptance and repeated reliability remain open. No external records, accounts or services were changed.

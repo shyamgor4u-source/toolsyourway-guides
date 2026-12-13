@@ -1,0 +1,42 @@
+{
+  "trip_days": 3,
+  "checklist": [
+    {
+      "item": "Shirts or tops",
+      "quantity": 3
+    },
+    {
+      "item": "Underwear",
+      "quantity": 3
+    },
+    {
+      "item": "Socks",
+      "quantity": 3
+    },
+    {
+      "item": "Trousers or equivalent",
+      "quantity": 1
+    },
+    {
+      "item": "Chargers",
+      "quantity": 1
+    },
+    {
+      "item": "Toiletries",
+      "quantity": 1
+    },
+    {
+      "item": "Rain layer",
+      "quantity": 1
+    },
+    {
+      "item": "Work documents and device",
+      "quantity": 1
+    },
+    {
+      "item": "Client badge",
+      "quantity": 1
+    }
+  ],
+  "live_weather_checked": false
+}

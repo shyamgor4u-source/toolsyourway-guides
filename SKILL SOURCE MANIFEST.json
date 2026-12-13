@@ -1,0 +1,1286 @@
+{
+  "date": "2026-12-13",
+  "files": [
+    {
+      "id": "TYW-001",
+      "version": "0.2.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/SKILL.md",
+      "bytes": 4426,
+      "sha256": "efb6752b14d6c0e8e799e4ee57ca58655e6b0503c8099abe28bfdde2a66e3e60"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.2.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo-input.json",
+      "bytes": 1063,
+      "sha256": "4566e585a93a3bde79cd3d3cfe8fdb2ae6ca3364fbd8c3cec4f381c82bdc00aa"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.2.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo-output.json",
+      "bytes": 1908,
+      "sha256": "70d7aef15211c1ea5f2031b9a8f0e21c7a02264b45d4784dca889313138e9163"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.2.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/demo.md",
+      "bytes": 843,
+      "sha256": "5d4017bc404d1e2ed54bcc7bd48bbe356aef67028fe2b0b11ef1e64d67dbacf4"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.2.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/references/ranking-rules.md",
+      "bytes": 1253,
+      "sha256": "c47a7cb853de430f9883b49cf5679119ca23aca1e54f78e079e1d6721bdb806e"
+    },
+    {
+      "id": "TYW-001",
+      "version": "0.2.0",
+      "path": "guides/TYW-001/skill-source/tyw-daily-priorities/scripts/prioritize.js",
+      "bytes": 3953,
+      "sha256": "47388bd9b5cb02a1eea4bc8c3e7da40c65fb03f54c3eccb1699704ef7c480dde"
+    },
+    {
+      "id": "TYW-002",
+      "version": "0.1.1",
+      "path": "guides/TYW-002/skill-source/tyw-weekly-review/SKILL.md",
+      "bytes": 3512,
+      "sha256": "e332d9c6faf26259e3419397c13a420a68d140ea64abd503652bbe91db6b381d"
+    },
+    {
+      "id": "TYW-002",
+      "version": "0.1.1",
+      "path": "guides/TYW-002/skill-source/tyw-weekly-review/references/demo-expected-fields.json",
+      "bytes": 295,
+      "sha256": "b87a0fd7aadf133c0bdccbeb5bddfcd8ff6bbce4026d4e02a65f3abd0de6cb7d"
+    },
+    {
+      "id": "TYW-002",
+      "version": "0.1.1",
+      "path": "guides/TYW-002/skill-source/tyw-weekly-review/references/demo-input.json",
+      "bytes": 599,
+      "sha256": "271e4066a1aac1cda56a68788d0dbc3973ae30246baa34e7696ac51c323cca4a"
+    },
+    {
+      "id": "TYW-002",
+      "version": "0.1.1",
+      "path": "guides/TYW-002/skill-source/tyw-weekly-review/references/input-and-rules.md",
+      "bytes": 1229,
+      "sha256": "baca8f41ac579a481023cb21a44ddc7269aa3c1d64a76ed7445d7246f21ed96c"
+    },
+    {
+      "id": "TYW-002",
+      "version": "0.1.1",
+      "path": "guides/TYW-002/skill-source/tyw-weekly-review/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-002",
+      "version": "0.1.1",
+      "path": "guides/TYW-002/skill-source/tyw-weekly-review/scripts/engine.cjs",
+      "bytes": 1764,
+      "sha256": "89c164a0b1a51b0fb2dbb029272320aa932ba7cfb7c96134a086dbc1210e3e5b"
+    },
+    {
+      "id": "TYW-002",
+      "version": "0.1.1",
+      "path": "guides/TYW-002/skill-source/tyw-weekly-review/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-003",
+      "version": "0.1.1",
+      "path": "guides/TYW-003/skill-source/tyw-time-blocking/SKILL.md",
+      "bytes": 3668,
+      "sha256": "d401b356b8c2055021f05a2f2782bc65c43d755b12e388de3fb238cbf672b1a9"
+    },
+    {
+      "id": "TYW-003",
+      "version": "0.1.1",
+      "path": "guides/TYW-003/skill-source/tyw-time-blocking/references/demo-expected-fields.json",
+      "bytes": 298,
+      "sha256": "8be123424bc5798ed6516493008bb319f96cabfb2d2ba95b7053649507020bee"
+    },
+    {
+      "id": "TYW-003",
+      "version": "0.1.1",
+      "path": "guides/TYW-003/skill-source/tyw-time-blocking/references/demo-input.json",
+      "bytes": 753,
+      "sha256": "0238c66811595f82ad4921e86c0f3fd56da885699dd9e3c734b2a1f919c66d93"
+    },
+    {
+      "id": "TYW-003",
+      "version": "0.1.1",
+      "path": "guides/TYW-003/skill-source/tyw-time-blocking/references/input-and-rules.md",
+      "bytes": 1387,
+      "sha256": "a35da6a223217804e0b33c898afa8dbc412c9f03c8499290e4ed9843f54d261d"
+    },
+    {
+      "id": "TYW-003",
+      "version": "0.1.1",
+      "path": "guides/TYW-003/skill-source/tyw-time-blocking/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-003",
+      "version": "0.1.1",
+      "path": "guides/TYW-003/skill-source/tyw-time-blocking/scripts/engine.cjs",
+      "bytes": 1991,
+      "sha256": "6ed319fc968759b4dffd3495d5de411fc97df9361d1d3cd8be6d050521841328"
+    },
+    {
+      "id": "TYW-003",
+      "version": "0.1.1",
+      "path": "guides/TYW-003/skill-source/tyw-time-blocking/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-004",
+      "version": "0.1.1",
+      "path": "guides/TYW-004/skill-source/tyw-habit-streak-review/SKILL.md",
+      "bytes": 3532,
+      "sha256": "1dd55206c8111a86b17d1b7f4f08a8de2b1c14ada2250b09e5104c907b071875"
+    },
+    {
+      "id": "TYW-004",
+      "version": "0.1.1",
+      "path": "guides/TYW-004/skill-source/tyw-habit-streak-review/references/demo-expected-fields.json",
+      "bytes": 247,
+      "sha256": "b68e2ba338fa578844015a4a2afddfd926792372124736494f5199a16244d91d"
+    },
+    {
+      "id": "TYW-004",
+      "version": "0.1.1",
+      "path": "guides/TYW-004/skill-source/tyw-habit-streak-review/references/demo-input.json",
+      "bytes": 429,
+      "sha256": "83b8f0a36d843cd3c51f7faa6c7ad5a301d2f0ebe97e8a6ee69e726f2e4db499"
+    },
+    {
+      "id": "TYW-004",
+      "version": "0.1.1",
+      "path": "guides/TYW-004/skill-source/tyw-habit-streak-review/references/input-and-rules.md",
+      "bytes": 1216,
+      "sha256": "5d6b1c694391c8eb2188606a9b07674d8060cb8526f55840f176940fda35b238"
+    },
+    {
+      "id": "TYW-004",
+      "version": "0.1.1",
+      "path": "guides/TYW-004/skill-source/tyw-habit-streak-review/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-004",
+      "version": "0.1.1",
+      "path": "guides/TYW-004/skill-source/tyw-habit-streak-review/scripts/engine.cjs",
+      "bytes": 1793,
+      "sha256": "65d068d8ae1fe9a43346f255f218040edeac76506bbe85d05db9d83cbd402139"
+    },
+    {
+      "id": "TYW-004",
+      "version": "0.1.1",
+      "path": "guides/TYW-004/skill-source/tyw-habit-streak-review/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-005",
+      "version": "0.1.1",
+      "path": "guides/TYW-005/skill-source/tyw-reading-inbox-digest/SKILL.md",
+      "bytes": 3685,
+      "sha256": "5c7da8d212b842b06be5faf62618695e9384b438ffa729162d7d487823d51a31"
+    },
+    {
+      "id": "TYW-005",
+      "version": "0.1.1",
+      "path": "guides/TYW-005/skill-source/tyw-reading-inbox-digest/references/demo-expected-fields.json",
+      "bytes": 378,
+      "sha256": "869bcaab93011c544ec5e1776b2841ebc7a812452228c370caf0ac9f120c9bba"
+    },
+    {
+      "id": "TYW-005",
+      "version": "0.1.1",
+      "path": "guides/TYW-005/skill-source/tyw-reading-inbox-digest/references/demo-input.json",
+      "bytes": 594,
+      "sha256": "99953578f722ad15b8c35f822cadd19020577298f672c7e8250629867db304fc"
+    },
+    {
+      "id": "TYW-005",
+      "version": "0.1.1",
+      "path": "guides/TYW-005/skill-source/tyw-reading-inbox-digest/references/input-and-rules.md",
+      "bytes": 1385,
+      "sha256": "bd8633dac4e70d4237fd289797dd10a6c46344e855c39c334c20a689ce0762b5"
+    },
+    {
+      "id": "TYW-005",
+      "version": "0.1.1",
+      "path": "guides/TYW-005/skill-source/tyw-reading-inbox-digest/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-005",
+      "version": "0.1.1",
+      "path": "guides/TYW-005/skill-source/tyw-reading-inbox-digest/scripts/engine.cjs",
+      "bytes": 1834,
+      "sha256": "db60e93893fc5af4832dd8017a260fdc6f8077de4e7a7d9984449384012b6bf8"
+    },
+    {
+      "id": "TYW-005",
+      "version": "0.1.1",
+      "path": "guides/TYW-005/skill-source/tyw-reading-inbox-digest/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-006",
+      "version": "0.1.1",
+      "path": "guides/TYW-006/skill-source/tyw-subscription-reminders/SKILL.md",
+      "bytes": 3747,
+      "sha256": "cd1c6cd60acb6454fa79b55a2f0a4d377755e9e6ec077d3057e93916bd0e3a21"
+    },
+    {
+      "id": "TYW-006",
+      "version": "0.1.1",
+      "path": "guides/TYW-006/skill-source/tyw-subscription-reminders/references/demo-expected-fields.json",
+      "bytes": 290,
+      "sha256": "e74b07c6d77dd0bc71741051cdb21a2ef59c9da97eb84eb554e1a5d693ba95ff"
+    },
+    {
+      "id": "TYW-006",
+      "version": "0.1.1",
+      "path": "guides/TYW-006/skill-source/tyw-subscription-reminders/references/demo-input.json",
+      "bytes": 726,
+      "sha256": "a2901d5d787890c8b7b18b7ba8c0cce6df0cee0dee7d4fd3fbaab36e4734f15c"
+    },
+    {
+      "id": "TYW-006",
+      "version": "0.1.1",
+      "path": "guides/TYW-006/skill-source/tyw-subscription-reminders/references/input-and-rules.md",
+      "bytes": 1396,
+      "sha256": "349aaf61552312be818caacc739a9537acfad7973068b64bbc860462be5d7319"
+    },
+    {
+      "id": "TYW-006",
+      "version": "0.1.1",
+      "path": "guides/TYW-006/skill-source/tyw-subscription-reminders/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-006",
+      "version": "0.1.1",
+      "path": "guides/TYW-006/skill-source/tyw-subscription-reminders/scripts/engine.cjs",
+      "bytes": 1581,
+      "sha256": "0fb8e514566bfa05a4d16622f7ead68fd3278bd7b3ebf57aa484cbf6ebfcfb53"
+    },
+    {
+      "id": "TYW-006",
+      "version": "0.1.1",
+      "path": "guides/TYW-006/skill-source/tyw-subscription-reminders/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-007",
+      "version": "0.1.1",
+      "path": "guides/TYW-007/skill-source/tyw-document-index/SKILL.md",
+      "bytes": 3682,
+      "sha256": "ac556021a9fa95ee7f826195c3d290fff0f69fd7b25ca616152cdf2a345f7b47"
+    },
+    {
+      "id": "TYW-007",
+      "version": "0.1.1",
+      "path": "guides/TYW-007/skill-source/tyw-document-index/references/demo-expected-fields.json",
+      "bytes": 101,
+      "sha256": "e11c92dc35ce9be4c623d866b29410a83134a5bc76e76fbef6e79f4631252960"
+    },
+    {
+      "id": "TYW-007",
+      "version": "0.1.1",
+      "path": "guides/TYW-007/skill-source/tyw-document-index/references/demo-input.json",
+      "bytes": 488,
+      "sha256": "29f773299d34a9e627cd9e699ee28a98f61c274e613eede7853be14327c29c49"
+    },
+    {
+      "id": "TYW-007",
+      "version": "0.1.1",
+      "path": "guides/TYW-007/skill-source/tyw-document-index/references/input-and-rules.md",
+      "bytes": 1376,
+      "sha256": "07d299a2527f4a8ee2c9b45b0f98a3186bb000d99bdad94da7db155d826ab429"
+    },
+    {
+      "id": "TYW-007",
+      "version": "0.1.1",
+      "path": "guides/TYW-007/skill-source/tyw-document-index/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-007",
+      "version": "0.1.1",
+      "path": "guides/TYW-007/skill-source/tyw-document-index/scripts/engine.cjs",
+      "bytes": 1433,
+      "sha256": "39196c17bc1cb33adc8ea779e1b6dc560ab669503184d845f7f7bf3ef549af28"
+    },
+    {
+      "id": "TYW-007",
+      "version": "0.1.1",
+      "path": "guides/TYW-007/skill-source/tyw-document-index/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-008",
+      "version": "0.1.1",
+      "path": "guides/TYW-008/skill-source/tyw-decision-journal/SKILL.md",
+      "bytes": 3566,
+      "sha256": "de3ac0ea1d0138505ecb74f826cde26b17321b146d951bc3d64cae5c0b999027"
+    },
+    {
+      "id": "TYW-008",
+      "version": "0.1.1",
+      "path": "guides/TYW-008/skill-source/tyw-decision-journal/references/demo-expected-fields.json",
+      "bytes": 324,
+      "sha256": "1e595731c8c47b5411f64d45c51615a20a64143aa4a60cb0152391c40794d69e"
+    },
+    {
+      "id": "TYW-008",
+      "version": "0.1.1",
+      "path": "guides/TYW-008/skill-source/tyw-decision-journal/references/demo-input.json",
+      "bytes": 548,
+      "sha256": "480abfefc1d7bf118f1464c1f98faa70784bfc8d3fc128255a138f59dfcdb8fb"
+    },
+    {
+      "id": "TYW-008",
+      "version": "0.1.1",
+      "path": "guides/TYW-008/skill-source/tyw-decision-journal/references/input-and-rules.md",
+      "bytes": 1267,
+      "sha256": "9ca7056f8f3858e4dc9f37edde62272b71f69906ed2a3b834f416e431c0ea961"
+    },
+    {
+      "id": "TYW-008",
+      "version": "0.1.1",
+      "path": "guides/TYW-008/skill-source/tyw-decision-journal/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-008",
+      "version": "0.1.1",
+      "path": "guides/TYW-008/skill-source/tyw-decision-journal/scripts/engine.cjs",
+      "bytes": 1539,
+      "sha256": "a87110be8f701441f0f2585c448630ce55e921cf10f98c149c2d9a378cfc14c0"
+    },
+    {
+      "id": "TYW-008",
+      "version": "0.1.1",
+      "path": "guides/TYW-008/skill-source/tyw-decision-journal/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-009",
+      "version": "0.1.1",
+      "path": "guides/TYW-009/skill-source/tyw-travel-packing/SKILL.md",
+      "bytes": 3807,
+      "sha256": "fdaf8b09518d13a388a3160e05f5e91e9aff460299f0bf1cf6d0d6b6bc176108"
+    },
+    {
+      "id": "TYW-009",
+      "version": "0.1.1",
+      "path": "guides/TYW-009/skill-source/tyw-travel-packing/references/demo-expected-fields.json",
+      "bytes": 648,
+      "sha256": "391b85c34e2dd9ccd86815f7321536c6c9066351890519d27d181b7a84a7cc47"
+    },
+    {
+      "id": "TYW-009",
+      "version": "0.1.1",
+      "path": "guides/TYW-009/skill-source/tyw-travel-packing/references/demo-input.json",
+      "bytes": 225,
+      "sha256": "9e51b9de09ca7e7ced145484efa44ec7acf30f20bb54da0ac4bad0010fc934d4"
+    },
+    {
+      "id": "TYW-009",
+      "version": "0.1.1",
+      "path": "guides/TYW-009/skill-source/tyw-travel-packing/references/input-and-rules.md",
+      "bytes": 1468,
+      "sha256": "c5d786f73e15eb61b229bb1f2e7527932da0a7e01f7e4591cc1d5e7f2f41a641"
+    },
+    {
+      "id": "TYW-009",
+      "version": "0.1.1",
+      "path": "guides/TYW-009/skill-source/tyw-travel-packing/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-009",
+      "version": "0.1.1",
+      "path": "guides/TYW-009/skill-source/tyw-travel-packing/scripts/engine.cjs",
+      "bytes": 2198,
+      "sha256": "c76503b18757af15213411b060a2b5c9d3340f753fbb208736253024baecf87f"
+    },
+    {
+      "id": "TYW-009",
+      "version": "0.1.1",
+      "path": "guides/TYW-009/skill-source/tyw-travel-packing/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-010",
+      "version": "0.1.1",
+      "path": "guides/TYW-010/skill-source/tyw-household-rotation/SKILL.md",
+      "bytes": 3678,
+      "sha256": "831968f2feef677f0891d0da50657ba57f52cc5a208a47a7f5a790690148bbdd"
+    },
+    {
+      "id": "TYW-010",
+      "version": "0.1.1",
+      "path": "guides/TYW-010/skill-source/tyw-household-rotation/references/demo-expected-fields.json",
+      "bytes": 423,
+      "sha256": "3c1c81e8d16c27e5eae1806027a569b46bcd798bd5d5534bc7bd052856499b01"
+    },
+    {
+      "id": "TYW-010",
+      "version": "0.1.1",
+      "path": "guides/TYW-010/skill-source/tyw-household-rotation/references/demo-input.json",
+      "bytes": 766,
+      "sha256": "116cd4313d3c36ca7eb7109f1469036006aac18b730d8cbdef4b59dc738a7387"
+    },
+    {
+      "id": "TYW-010",
+      "version": "0.1.1",
+      "path": "guides/TYW-010/skill-source/tyw-household-rotation/references/input-and-rules.md",
+      "bytes": 1344,
+      "sha256": "d5368aa26e232863f7c19a73cf1359aaffda1a5e23f3a1511f7e599ba3f0562e"
+    },
+    {
+      "id": "TYW-010",
+      "version": "0.1.1",
+      "path": "guides/TYW-010/skill-source/tyw-household-rotation/scripts/common.cjs",
+      "bytes": 2511,
+      "sha256": "5ae7de86f8416a3e7c9962dfd86a50d60348c7fa8b96492b1f1d00e22030a46b"
+    },
+    {
+      "id": "TYW-010",
+      "version": "0.1.1",
+      "path": "guides/TYW-010/skill-source/tyw-household-rotation/scripts/engine.cjs",
+      "bytes": 1978,
+      "sha256": "33088dafb7f6e6eec768f3490a183a1a366cbf46cba79d9f20e1d7f719d02dfb"
+    },
+    {
+      "id": "TYW-010",
+      "version": "0.1.1",
+      "path": "guides/TYW-010/skill-source/tyw-household-rotation/scripts/run.cjs",
+      "bytes": 328,
+      "sha256": "67435a2d302e6288fb0455453397592b587be0f74e194a00769a630c3963e5b1"
+    },
+    {
+      "id": "TYW-011",
+      "version": "0.1.0",
+      "path": "guides/TYW-011/skill-source/tyw-inbox-triage/SKILL.md",
+      "bytes": 4396,
+      "sha256": "c71de33be4c52bc411eb225cc68d8bfdb108328a32706542599e5fbde5ef0276"
+    },
+    {
+      "id": "TYW-011",
+      "version": "0.1.0",
+      "path": "guides/TYW-011/skill-source/tyw-inbox-triage/references/demo.md",
+      "bytes": 1272,
+      "sha256": "8904645b234aff209f9b6a88d62ee6d6b275f6ea60ae8928eb7710da9a2ce705"
+    },
+    {
+      "id": "TYW-011",
+      "version": "0.1.0",
+      "path": "guides/TYW-011/skill-source/tyw-inbox-triage/references/triage-policy.md",
+      "bytes": 2652,
+      "sha256": "209b8e699292b1bee2b072d19615cad16488d57e681f504c9912dc15363e06a8"
+    },
+    {
+      "id": "TYW-012",
+      "version": "0.1.0",
+      "path": "guides/TYW-012/skill-source/tyw-reply-drafts/SKILL.md",
+      "bytes": 4535,
+      "sha256": "dd6ecf55770fe972a16b34ea04d7b21d9130eac6bb66faef9b780b7523eca565"
+    },
+    {
+      "id": "TYW-012",
+      "version": "0.1.0",
+      "path": "guides/TYW-012/skill-source/tyw-reply-drafts/references/demo.md",
+      "bytes": 767,
+      "sha256": "efeb49d20aaf63b308e8037661843f9d57e5711ec0e7d5a2b2369dd54f7b8c3c"
+    },
+    {
+      "id": "TYW-012",
+      "version": "0.1.0",
+      "path": "guides/TYW-012/skill-source/tyw-reply-drafts/references/reply-method.md",
+      "bytes": 2060,
+      "sha256": "d151cd26848b1784464c2a8284d8e08d20454e125742e33f82128e9949f2aa68"
+    },
+    {
+      "id": "TYW-013",
+      "version": "0.1.0",
+      "path": "guides/TYW-013/skill-source/tyw-follow-up-queue/SKILL.md",
+      "bytes": 3972,
+      "sha256": "08b22cb155a7f30722373499445c18f0a5d9d3986a4124425a5565022b82b587"
+    },
+    {
+      "id": "TYW-013",
+      "version": "0.1.0",
+      "path": "guides/TYW-013/skill-source/tyw-follow-up-queue/references/demo.md",
+      "bytes": 1045,
+      "sha256": "a4216441424148aea78fa82bb99ced58cd4424dac8d27337ed359ac3484c77e0"
+    },
+    {
+      "id": "TYW-013",
+      "version": "0.1.0",
+      "path": "guides/TYW-013/skill-source/tyw-follow-up-queue/references/follow-up-rules.md",
+      "bytes": 2457,
+      "sha256": "454a0a46549f4ab3c2d002489989b2c0e63b75a6eda0b64f1533ea523b04724d"
+    },
+    {
+      "id": "TYW-014",
+      "version": "0.1.0",
+      "path": "guides/TYW-014/skill-source/tyw-attachment-register/SKILL.md",
+      "bytes": 4437,
+      "sha256": "5030b9485a91621699697ef7b5d7dd30a72945a5cf3ade27bbdcdcfb76d7cc7b"
+    },
+    {
+      "id": "TYW-014",
+      "version": "0.1.0",
+      "path": "guides/TYW-014/skill-source/tyw-attachment-register/references/demo.md",
+      "bytes": 1026,
+      "sha256": "1674afb6e4411a63ccf7b4ddea0280945a6e7fa4797798ab6a98043efa0c68d6"
+    },
+    {
+      "id": "TYW-014",
+      "version": "0.1.0",
+      "path": "guides/TYW-014/skill-source/tyw-attachment-register/references/register-rules.md",
+      "bytes": 3101,
+      "sha256": "42722f7a818bf5e405bd559fff8dce5983a30559b1fb84c77fa72891a6393125"
+    },
+    {
+      "id": "TYW-015",
+      "version": "0.1.0",
+      "path": "guides/TYW-015/skill-source/tyw-meeting-request-parser/SKILL.md",
+      "bytes": 4408,
+      "sha256": "8c050a438d5027a20b8918aa7d8af2bcf7972ffa9328a5898a5bb22c6e81f5ec"
+    },
+    {
+      "id": "TYW-015",
+      "version": "0.1.0",
+      "path": "guides/TYW-015/skill-source/tyw-meeting-request-parser/references/demo.md",
+      "bytes": 1416,
+      "sha256": "b06776f89b0431ad9b6f716e31c7dc1bbb3b1988c8c340fc46643df808fa15b0"
+    },
+    {
+      "id": "TYW-015",
+      "version": "0.1.0",
+      "path": "guides/TYW-015/skill-source/tyw-meeting-request-parser/references/slot-rules.md",
+      "bytes": 3225,
+      "sha256": "d86c7edb80880b873bee3bf3fbdd0e252092a0bc3a0a4fde686de5f3bf445d30"
+    },
+    {
+      "id": "TYW-016",
+      "version": "0.1.0",
+      "path": "guides/TYW-016/skill-source/tyw-newsletter-digest/SKILL.md",
+      "bytes": 4340,
+      "sha256": "ebd6be141e64cb911de8a496dc21e1dce864a63aedb982cd638688e9d0665eb0"
+    },
+    {
+      "id": "TYW-016",
+      "version": "0.1.0",
+      "path": "guides/TYW-016/skill-source/tyw-newsletter-digest/references/demo.md",
+      "bytes": 1813,
+      "sha256": "c0ef9c01bf4a78162b13a9a13788b07f0642f62e147bcbbf8012239401cdd202"
+    },
+    {
+      "id": "TYW-016",
+      "version": "0.1.0",
+      "path": "guides/TYW-016/skill-source/tyw-newsletter-digest/references/digest-rules.md",
+      "bytes": 3525,
+      "sha256": "0633edc4d04ded557ff0bc7c7170e968aba67009bb6e811a2f46246881101c0b"
+    },
+    {
+      "id": "TYW-017",
+      "version": "0.1.0",
+      "path": "guides/TYW-017/skill-source/tyw-out-of-office-handover/SKILL.md",
+      "bytes": 4922,
+      "sha256": "210376ab21dd0a69f1fc7caa47108b4f4a136a6bf6671eb0303f4638293b9da6"
+    },
+    {
+      "id": "TYW-017",
+      "version": "0.1.0",
+      "path": "guides/TYW-017/skill-source/tyw-out-of-office-handover/references/demo.md",
+      "bytes": 1783,
+      "sha256": "b3a61d2ca3cdae9ad15d63dec07844cddc58b183bdb6252e8c1fb9043a7c7cd6"
+    },
+    {
+      "id": "TYW-017",
+      "version": "0.1.0",
+      "path": "guides/TYW-017/skill-source/tyw-out-of-office-handover/references/handover-rules.md",
+      "bytes": 3869,
+      "sha256": "e29d29c1501b412631a2c6b8468715f13b0e6f70a64cb45dbd62f88788793d8d"
+    },
+    {
+      "id": "TYW-018",
+      "version": "0.1.0",
+      "path": "guides/TYW-018/skill-source/tyw-message-translation/SKILL.md",
+      "bytes": 4466,
+      "sha256": "a58f2c003437aedf14f7d39a8dda0a227a01430cdbdc63039b14f47bf0e34a14"
+    },
+    {
+      "id": "TYW-018",
+      "version": "0.1.0",
+      "path": "guides/TYW-018/skill-source/tyw-message-translation/references/demo.md",
+      "bytes": 1148,
+      "sha256": "718fc735c6bd5b91297a8c5da6014b610b7ca0e37b224ac65178c0890c3221e5"
+    },
+    {
+      "id": "TYW-018",
+      "version": "0.1.0",
+      "path": "guides/TYW-018/skill-source/tyw-message-translation/references/translation-rules.md",
+      "bytes": 3032,
+      "sha256": "9835e6112b6c120195ec07f44fd1a672e32c30f98e5ac2e5fef639d0e221d444"
+    },
+    {
+      "id": "TYW-019",
+      "version": "0.1.0",
+      "path": "guides/TYW-019/skill-source/tyw-contact-cleanup/SKILL.md",
+      "bytes": 4724,
+      "sha256": "a6753b3644747913a0f45e4b982e629bb75e65a69208c92e6f6b2817d67acf18"
+    },
+    {
+      "id": "TYW-019",
+      "version": "0.1.0",
+      "path": "guides/TYW-019/skill-source/tyw-contact-cleanup/references/cleanup-rules.md",
+      "bytes": 3746,
+      "sha256": "1b166a17a6c7d7243c2fdd6ced7ed1ee1971dc64884c70f575a1ce0211f9a1f3"
+    },
+    {
+      "id": "TYW-019",
+      "version": "0.1.0",
+      "path": "guides/TYW-019/skill-source/tyw-contact-cleanup/references/demo.md",
+      "bytes": 1292,
+      "sha256": "876029e7da90084fe6c9ea0c84968ccff6542307bf8eac5bada425f23c69ceca"
+    },
+    {
+      "id": "TYW-020",
+      "version": "0.1.0",
+      "path": "guides/TYW-020/skill-source/tyw-communication-action-log/SKILL.md",
+      "bytes": 4532,
+      "sha256": "6ae3b5c0cab16768e0015d94fd995f71bc232d710c51fc7f0a2fcd4848e6a41e"
+    },
+    {
+      "id": "TYW-020",
+      "version": "0.1.0",
+      "path": "guides/TYW-020/skill-source/tyw-communication-action-log/references/action-rules.md",
+      "bytes": 3652,
+      "sha256": "5850d5b44e77282e90898bb28c61c096ef41555ddb90e1b61ed3fb639dac9b86"
+    },
+    {
+      "id": "TYW-020",
+      "version": "0.1.0",
+      "path": "guides/TYW-020/skill-source/tyw-communication-action-log/references/demo.md",
+      "bytes": 1562,
+      "sha256": "6a967cf2c1d8083b079f7915dfcab83e02db60f7eb81fecd428cde4b3baaf314"
+    },
+    {
+      "id": "TYW-021",
+      "version": "0.1.0",
+      "path": "guides/TYW-021/skill-source/tyw-inbound-lead-capture/SKILL.md",
+      "bytes": 4779,
+      "sha256": "6043d79224296b7b02dbda4a5a27c446506d74199586ef06dcd2783dbf1a15bb"
+    },
+    {
+      "id": "TYW-021",
+      "version": "0.1.0",
+      "path": "guides/TYW-021/skill-source/tyw-inbound-lead-capture/references/demo.md",
+      "bytes": 1564,
+      "sha256": "c409b669b0b5f6b0c825e030a4a6bc33a9ba140a70dbcf32030a2106c37192a7"
+    },
+    {
+      "id": "TYW-021",
+      "version": "0.1.0",
+      "path": "guides/TYW-021/skill-source/tyw-inbound-lead-capture/references/lead-rules.md",
+      "bytes": 3676,
+      "sha256": "00d2d43ae64c89af455758bdaa1f42668899f7a448c8159e13e2c651a7f7c34c"
+    },
+    {
+      "id": "TYW-022",
+      "version": "0.1.0",
+      "path": "guides/TYW-022/skill-source/tyw-lead-qualification/SKILL.md",
+      "bytes": 4554,
+      "sha256": "3a64ad21225eb65f596917fcaa2f2d9d2c59c2db11ffafc6fa1e25fa8a3a290c"
+    },
+    {
+      "id": "TYW-022",
+      "version": "0.1.0",
+      "path": "guides/TYW-022/skill-source/tyw-lead-qualification/references/demo.md",
+      "bytes": 1354,
+      "sha256": "6f2117f748191610a1df6262418946bb1f16bec73ba832a562df0fd6b5897a14"
+    },
+    {
+      "id": "TYW-022",
+      "version": "0.1.0",
+      "path": "guides/TYW-022/skill-source/tyw-lead-qualification/references/qualification-rules.md",
+      "bytes": 3865,
+      "sha256": "acde5b903205896cbd5160819bb67fbba2a42905eeed51673d34665e6e754239"
+    },
+    {
+      "id": "TYW-023",
+      "version": "0.1.0",
+      "path": "guides/TYW-023/skill-source/tyw-lead-owner-routing/SKILL.md",
+      "bytes": 4359,
+      "sha256": "874cb4fe2c3d53d5c1b1b88f564464fe9bf0a3bc04d113f0932d42dbd9ba87cc"
+    },
+    {
+      "id": "TYW-023",
+      "version": "0.1.0",
+      "path": "guides/TYW-023/skill-source/tyw-lead-owner-routing/references/demo.md",
+      "bytes": 1202,
+      "sha256": "b5a9fb1a6a58273d07f2a05f9dda0e9364efdd6f1361bb52e1e89aecb59a759b"
+    },
+    {
+      "id": "TYW-023",
+      "version": "0.1.0",
+      "path": "guides/TYW-023/skill-source/tyw-lead-owner-routing/references/routing-rules.md",
+      "bytes": 3970,
+      "sha256": "daaa06359dcfba08f85940e125c87643dce5509dc95067a11a1401a3199fb864"
+    },
+    {
+      "id": "TYW-024",
+      "version": "0.1.0",
+      "path": "guides/TYW-024/skill-source/tyw-discovery-preparation/SKILL.md",
+      "bytes": 4524,
+      "sha256": "1318ca5333366d647ecc059784c8bd9a103f3a3a67481ee8fa774d993d4d0b19"
+    },
+    {
+      "id": "TYW-024",
+      "version": "0.1.0",
+      "path": "guides/TYW-024/skill-source/tyw-discovery-preparation/references/demo.md",
+      "bytes": 1703,
+      "sha256": "f9f5a7d139927b8bfba67004fbd33dbca2cfcfc5e191b6438b001e219c968f0d"
+    },
+    {
+      "id": "TYW-024",
+      "version": "0.1.0",
+      "path": "guides/TYW-024/skill-source/tyw-discovery-preparation/references/discovery-rules.md",
+      "bytes": 3356,
+      "sha256": "aff7b1a0404a4d2d83c5045d2686bbf799adacfe7d41cde1f38efd7151f4aa7f"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.0",
+      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/SKILL.md",
+      "bytes": 5215,
+      "sha256": "104b7ed869a4dc96ec5c13704410f54d41312a1d006cd5cb85855dbe364c7fac"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.0",
+      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/references/demo.md",
+      "bytes": 1963,
+      "sha256": "928fb56a5ec99927088a94e6a0f06ba47878d898346118d7c17ff994cf16f81d"
+    },
+    {
+      "id": "TYW-025",
+      "version": "0.1.0",
+      "path": "guides/TYW-025/skill-source/tyw-sales-follow-up-draft/references/sales-evidence.md",
+      "bytes": 4120,
+      "sha256": "a40792c599581db669d09c011684edb06203eeeae63147de4ee36665efd32ad9"
+    },
+    {
+      "id": "TYW-026",
+      "version": "0.1.0",
+      "path": "guides/TYW-026/skill-source/tyw-quote-request-intake/SKILL.md",
+      "bytes": 4635,
+      "sha256": "c45c98444bda1241af3cc108d2bb77fbdc964f20a9ebd72eebcc59eb4b72cb66"
+    },
+    {
+      "id": "TYW-026",
+      "version": "0.1.0",
+      "path": "guides/TYW-026/skill-source/tyw-quote-request-intake/references/intake-rules.md",
+      "bytes": 3768,
+      "sha256": "d55cb958b3722137d49f081183f681e430a9c57793608b23ac1b76c32b775301"
+    },
+    {
+      "id": "TYW-026",
+      "version": "0.1.0",
+      "path": "guides/TYW-026/skill-source/tyw-quote-request-intake/references/demo.md",
+      "bytes": 1086,
+      "sha256": "39af94895074d5524f37b14aaec006cd012bea10db51da23a7cba8ca4f2a982b"
+    },
+    {
+      "id": "TYW-027",
+      "version": "0.1.0",
+      "path": "guides/TYW-027/skill-source/tyw-pipeline-hygiene/SKILL.md",
+      "bytes": 2903,
+      "sha256": "966c6ff1127f2923a417c10ecc599b806bf0d442bb045029d2f33c77ebe94238"
+    },
+    {
+      "id": "TYW-027",
+      "version": "0.1.0",
+      "path": "guides/TYW-027/skill-source/tyw-pipeline-hygiene/references/review-rules.md",
+      "bytes": 2462,
+      "sha256": "f1de160c441ee2c08c5da655d994d2f8b79fb097ce7d6400aaad0609719912a0"
+    },
+    {
+      "id": "TYW-027",
+      "version": "0.1.0",
+      "path": "guides/TYW-027/skill-source/tyw-pipeline-hygiene/references/demo.md",
+      "bytes": 777,
+      "sha256": "12812e278f930947a4492764ed442e2ff225d1fb26d71f04328762e5c547ae28"
+    },
+    {
+      "id": "TYW-028",
+      "version": "0.1.0",
+      "path": "guides/TYW-028/skill-source/tyw-renewal-opportunity-queue/SKILL.md",
+      "bytes": 2955,
+      "sha256": "66fbdb79a6a2150d4bd7fcdb9cfc5e6d7652a4d1443930f8d62e172fa9547c1a"
+    },
+    {
+      "id": "TYW-028",
+      "version": "0.1.0",
+      "path": "guides/TYW-028/skill-source/tyw-renewal-opportunity-queue/references/queue-rules.md",
+      "bytes": 2922,
+      "sha256": "46aabc52f3d7754851d1a83252a676fa5c79e5e8b8744de7e4ddd2ff354ede1e"
+    },
+    {
+      "id": "TYW-028",
+      "version": "0.1.0",
+      "path": "guides/TYW-028/skill-source/tyw-renewal-opportunity-queue/references/demo.md",
+      "bytes": 877,
+      "sha256": "d66d16f7f0a362e841ee025819589175a786ca491b46f4de827eb14aa20318b4"
+    },
+    {
+      "id": "TYW-029",
+      "version": "0.1.0",
+      "path": "guides/TYW-029/skill-source/tyw-lost-deal-themes/SKILL.md",
+      "bytes": 3166,
+      "sha256": "85cb3f723d64a0ffa83a45371494553736be267ab1fca8a496c04f65e2674489"
+    },
+    {
+      "id": "TYW-029",
+      "version": "0.1.0",
+      "path": "guides/TYW-029/skill-source/tyw-lost-deal-themes/references/theme-rules.md",
+      "bytes": 2980,
+      "sha256": "d0f2d1ff38fa7e94884f2b525db3be8185f06902be413453efb5a190f538b2a4"
+    },
+    {
+      "id": "TYW-029",
+      "version": "0.1.0",
+      "path": "guides/TYW-029/skill-source/tyw-lost-deal-themes/references/demo.md",
+      "bytes": 860,
+      "sha256": "d2a9c1db0f9e87446cce0496a62449954f2653d32243f4f7bec459ad5b5fb8cb"
+    },
+    {
+      "id": "TYW-030",
+      "version": "0.1.0",
+      "path": "guides/TYW-030/skill-source/tyw-sales-handover-packet/SKILL.md",
+      "bytes": 3535,
+      "sha256": "2cc4d33879fec53564f5a3e215617d5fecf952fcb4596a895fe3929b4255a43e"
+    },
+    {
+      "id": "TYW-030",
+      "version": "0.1.0",
+      "path": "guides/TYW-030/skill-source/tyw-sales-handover-packet/references/handover-rules.md",
+      "bytes": 3091,
+      "sha256": "f050670e78c448ee7a25820289f826a4450e357f79f27788dcfdced2299e4368"
+    },
+    {
+      "id": "TYW-030",
+      "version": "0.1.0",
+      "path": "guides/TYW-030/skill-source/tyw-sales-handover-packet/references/demo.md",
+      "bytes": 860,
+      "sha256": "0218669424168d3eccbf42531423663cd8b56f97d6bad8dba494c0b5793d8487"
+    },
+    {
+      "id": "TYW-031",
+      "version": "0.1.0",
+      "path": "guides/TYW-031/skill-source/tyw-campaign-brief-builder/SKILL.md",
+      "bytes": 3707,
+      "sha256": "4a09513e0c3903f41ae79316b09984b214db7f24b271ba0f8f9908cf93164083"
+    },
+    {
+      "id": "TYW-031",
+      "version": "0.1.0",
+      "path": "guides/TYW-031/skill-source/tyw-campaign-brief-builder/references/brief-rules.md",
+      "bytes": 3213,
+      "sha256": "6a35728f2864c7c8f8d482e87f73bd345c0bb1090ca4e46362d185f16a0a7a0e"
+    },
+    {
+      "id": "TYW-031",
+      "version": "0.1.0",
+      "path": "guides/TYW-031/skill-source/tyw-campaign-brief-builder/references/demo.md",
+      "bytes": 920,
+      "sha256": "fffb9c587f171d392dc8c89de9d14e12e0d9b9dde8c06dd35c13cd70fa9b43ea"
+    },
+    {
+      "id": "TYW-032",
+      "version": "0.1.0",
+      "path": "guides/TYW-032/skill-source/tyw-utm-link-builder/SKILL.md",
+      "bytes": 3508,
+      "sha256": "e55e3f9f971a39191a4bd999d6c60703f5e73a565b312be908e16d2a43bf241a"
+    },
+    {
+      "id": "TYW-032",
+      "version": "0.1.0",
+      "path": "guides/TYW-032/skill-source/tyw-utm-link-builder/references/link-rules.md",
+      "bytes": 3433,
+      "sha256": "a7941a4183636cc13313c829893715fe8bd139b3406685e28e1a2578ee2551e9"
+    },
+    {
+      "id": "TYW-032",
+      "version": "0.1.0",
+      "path": "guides/TYW-032/skill-source/tyw-utm-link-builder/references/demo.md",
+      "bytes": 868,
+      "sha256": "7dcd1503b7272cbb041bf7c4ebbc88e9ef6d2ffb867d61608677cc66d036e2be"
+    },
+    {
+      "id": "TYW-033",
+      "version": "0.1.1",
+      "path": "guides/TYW-033/skill-source/tyw-content-calendar/SKILL.md",
+      "bytes": 3975,
+      "sha256": "0f4aea822e77161b17aa441415abff8fd71781dc1005af6d36d2ae7bd42ff58e"
+    },
+    {
+      "id": "TYW-033",
+      "version": "0.1.1",
+      "path": "guides/TYW-033/skill-source/tyw-content-calendar/references/planning-rules.md",
+      "bytes": 3494,
+      "sha256": "8fa87e7edf477bac3710d15d85d7e5e89de8356b1752dd8171da5a8e176b3eda"
+    },
+    {
+      "id": "TYW-033",
+      "version": "0.1.1",
+      "path": "guides/TYW-033/skill-source/tyw-content-calendar/references/demo.md",
+      "bytes": 956,
+      "sha256": "31c5db9035bf5014f25011e0fc7a71b69280984553c8031c3dfd3ae256000af4"
+    },
+    {
+      "id": "TYW-034",
+      "version": "0.1.0",
+      "path": "guides/TYW-034/skill-source/tyw-campaign-kpi-digest/SKILL.md",
+      "bytes": 4219,
+      "sha256": "4ec30b07f8f81a7870c77ea1c3a97358c53520837489cc316df5e76d3a0cddf7"
+    },
+    {
+      "id": "TYW-034",
+      "version": "0.1.0",
+      "path": "guides/TYW-034/skill-source/tyw-campaign-kpi-digest/references/calculation-rules.md",
+      "bytes": 2658,
+      "sha256": "9a4bd16f63ac638854a61d6ac3f07ac1c91d48a9385ae9e24c61a38cc2e91738"
+    },
+    {
+      "id": "TYW-034",
+      "version": "0.1.0",
+      "path": "guides/TYW-034/skill-source/tyw-campaign-kpi-digest/references/demo.md",
+      "bytes": 891,
+      "sha256": "15154b18b419f5021ac3bf3bd50420d0a2d864268e5cd94c0e0d224fbb64f04e"
+    },
+    {
+      "id": "TYW-035",
+      "version": "0.1.0",
+      "path": "guides/TYW-035/skill-source/tyw-landing-page-review/SKILL.md",
+      "bytes": 5202,
+      "sha256": "5bc937618c1bf87099152aff0b23e8ba16a964a4397663b11ceb20705336aad8"
+    },
+    {
+      "id": "TYW-035",
+      "version": "0.1.0",
+      "path": "guides/TYW-035/skill-source/tyw-landing-page-review/references/review-rules.md",
+      "bytes": 3440,
+      "sha256": "77153cee895fa1d3d7eaa537716211fb5fe7c4e2c181945e453491ddb7531722"
+    },
+    {
+      "id": "TYW-035",
+      "version": "0.1.0",
+      "path": "guides/TYW-035/skill-source/tyw-landing-page-review/references/demo.md",
+      "bytes": 1482,
+      "sha256": "6d34a904ac42c70d41c6ac7db0444819cc86719d7d93156a46243cb4dd429ee7"
+    },
+    {
+      "id": "TYW-036",
+      "version": "0.1.0",
+      "path": "guides/TYW-036/skill-source/tyw-experiment-register/SKILL.md",
+      "bytes": 5353,
+      "sha256": "24b01aaa4a16cb92cf8a30907a7d2c00813759aed4180df140c1c4829f592c99"
+    },
+    {
+      "id": "TYW-036",
+      "version": "0.1.0",
+      "path": "guides/TYW-036/skill-source/tyw-experiment-register/references/register-rules.md",
+      "bytes": 3024,
+      "sha256": "66a8fe5df8a2e5e3ccd88986f5ea98962fa6eb88e54b2680ec6110fd90c8182c"
+    },
+    {
+      "id": "TYW-036",
+      "version": "0.1.0",
+      "path": "guides/TYW-036/skill-source/tyw-experiment-register/references/demo.md",
+      "bytes": 1597,
+      "sha256": "3566e6e20e0ad1b012b4b36db1ed8a05a0f40e31d2d41767802037c3fe3a1f2e"
+    },
+    {
+      "id": "TYW-061",
+      "version": "0.1.0",
+      "path": "guides/TYW-061/skill-source/tyw-job-intake-checklist/SKILL.md",
+      "bytes": 5309,
+      "sha256": "02a793fc7fb29c3cb023f38e765eb261440602b010ef2cc8ab0be7b722d26bad"
+    },
+    {
+      "id": "TYW-061",
+      "version": "0.1.0",
+      "path": "guides/TYW-061/skill-source/tyw-job-intake-checklist/references/intake-rules.md",
+      "bytes": 3138,
+      "sha256": "3ca44c5990461660c384a478c35cd5f4b44057194607887d30c599c5392410e4"
+    },
+    {
+      "id": "TYW-061",
+      "version": "0.1.0",
+      "path": "guides/TYW-061/skill-source/tyw-job-intake-checklist/references/demo.md",
+      "bytes": 1326,
+      "sha256": "98151f722a3c7db346cef072fa493d35e509ed59e426d822f0252c3412408cae"
+    },
+    {
+      "id": "TYW-062",
+      "version": "0.1.0",
+      "path": "guides/TYW-062/skill-source/tyw-job-description-draft/SKILL.md",
+      "bytes": 5391,
+      "sha256": "0d94ba1e1eac3d1f70413319d10970905116b7d09012eea0ee884cb7c7c1722d"
+    },
+    {
+      "id": "TYW-062",
+      "version": "0.1.0",
+      "path": "guides/TYW-062/skill-source/tyw-job-description-draft/references/drafting-rules.md",
+      "bytes": 3097,
+      "sha256": "59815fd4037083d38a9e1d80d6bd06d9976015ee738dc67d20dbce065fb86016"
+    },
+    {
+      "id": "TYW-062",
+      "version": "0.1.0",
+      "path": "guides/TYW-062/skill-source/tyw-job-description-draft/references/demo.md",
+      "bytes": 1524,
+      "sha256": "352d91709a03b877dd414aa4d6041f9e791592db504c9e2867755cd7f134b062"
+    },
+    {
+      "id": "TYW-063",
+      "version": "0.1.0",
+      "path": "guides/TYW-063/skill-source/tyw-application-capture/SKILL.md",
+      "bytes": 5210,
+      "sha256": "49aba1db6ec0089fa74c285d8e8ee77e9c1820d06966cda827c9aa2411378895"
+    },
+    {
+      "id": "TYW-063",
+      "version": "0.1.0",
+      "path": "guides/TYW-063/skill-source/tyw-application-capture/references/capture-rules.md",
+      "bytes": 3266,
+      "sha256": "81c24a93dc1c02670daa45ab7dc261a6f4c113c78abc340fdb1ff19cab4d98ab"
+    },
+    {
+      "id": "TYW-063",
+      "version": "0.1.0",
+      "path": "guides/TYW-063/skill-source/tyw-application-capture/references/demo.md",
+      "bytes": 1411,
+      "sha256": "7ab4f83c638a7b1f3736614cccd3d2b5193836d75b4dee3fbb4a380a2663dbb9"
+    },
+    {
+      "id": "TYW-064",
+      "version": "0.1.0",
+      "path": "guides/TYW-064/skill-source/tyw-cv-evidence-extraction/SKILL.md",
+      "bytes": 4585,
+      "sha256": "557e5168a1b8469430d6afc8003c985e34da52d79db37bb1529d92e84fd97f43"
+    },
+    {
+      "id": "TYW-064",
+      "version": "0.1.0",
+      "path": "guides/TYW-064/skill-source/tyw-cv-evidence-extraction/references/extraction-rules.md",
+      "bytes": 2295,
+      "sha256": "2395cfca3e7e86310f3d6799f20b01c9ea050aa6c7997d706051ea6a463af818"
+    },
+    {
+      "id": "TYW-064",
+      "version": "0.1.0",
+      "path": "guides/TYW-064/skill-source/tyw-cv-evidence-extraction/references/demo.md",
+      "bytes": 860,
+      "sha256": "886eb5cb07c236b4f8fc3fcd4d1dcf6cd90c098743a5383b85cdf31a1f435c81"
+    },
+    {
+      "id": "TYW-065",
+      "version": "0.1.1",
+      "path": "guides/TYW-065/skill-source/tyw-interview-scheduling-plan/SKILL.md",
+      "bytes": 4888,
+      "sha256": "3ce92235ff83032c16b3786fa4a3a42f03cd92233a87d21b58703539cbe63df2"
+    },
+    {
+      "id": "TYW-065",
+      "version": "0.1.1",
+      "path": "guides/TYW-065/skill-source/tyw-interview-scheduling-plan/references/planning-rules.md",
+      "bytes": 2960,
+      "sha256": "4bc3371e8bedd600adeb64c01d98e3abbee9dd542a6d00cd0d6d6264053ae8bb"
+    },
+    {
+      "id": "TYW-065",
+      "version": "0.1.1",
+      "path": "guides/TYW-065/skill-source/tyw-interview-scheduling-plan/references/demo.md",
+      "bytes": 882,
+      "sha256": "8628fc32c4414b4668bce879c2ea6adc03c8db50dbf855450a4fe1df4448cf90"
+    },
+    {
+      "id": "TYW-066",
+      "version": "0.1.0",
+      "path": "guides/TYW-066/skill-source/tyw-interview-question-bank/SKILL.md",
+      "bytes": 5229,
+      "sha256": "827e3e2a1013d174a88e5fe3c97fd6f78c574ca39415df193ba4da6022bbf5e9"
+    },
+    {
+      "id": "TYW-066",
+      "version": "0.1.0",
+      "path": "guides/TYW-066/skill-source/tyw-interview-question-bank/references/question-rules.md",
+      "bytes": 3115,
+      "sha256": "f1ab1cb69079171203da0b9602109a3a32a4fbeb560b86fc3b7e70d2c4ddaaaa"
+    },
+    {
+      "id": "TYW-066",
+      "version": "0.1.0",
+      "path": "guides/TYW-066/skill-source/tyw-interview-question-bank/references/demo.md",
+      "bytes": 899,
+      "sha256": "fb7eb7619370d142bb45b37e0dd741f8a688d3eecbb39c622300a45f46d275f1"
+    },
+    {
+      "id": "TYW-067",
+      "version": "0.1.0",
+      "path": "guides/TYW-067/skill-source/tyw-candidate-status-follow-up/SKILL.md",
+      "bytes": 5394,
+      "sha256": "7c501d88471c1ea9ff053196b06428599cf89d14672d66cf5c0ff3b98d6782d9"
+    },
+    {
+      "id": "TYW-067",
+      "version": "0.1.0",
+      "path": "guides/TYW-067/skill-source/tyw-candidate-status-follow-up/references/follow-up-rules.md",
+      "bytes": 3144,
+      "sha256": "2fda9405e9cefac9831d7ce851aa7a711037e3b7ad86a3cc5167b979d0e27ade"
+    },
+    {
+      "id": "TYW-067",
+      "version": "0.1.0",
+      "path": "guides/TYW-067/skill-source/tyw-candidate-status-follow-up/references/demo.md",
+      "bytes": 1064,
+      "sha256": "90941ff2911624406e25a36af0127749010f6aaa647c8ec14dcd9300a264e38d"
+    },
+    {
+      "id": "TYW-068",
+      "version": "0.1.0",
+      "path": "guides/TYW-068/skill-source/tyw-offer-preparation-checklist/SKILL.md",
+      "bytes": 5439,
+      "sha256": "049ec39249481aa1367f671759aecf85a31436681971b1da98dd17196c1da112"
+    },
+    {
+      "id": "TYW-068",
+      "version": "0.1.0",
+      "path": "guides/TYW-068/skill-source/tyw-offer-preparation-checklist/references/checklist-rules.md",
+      "bytes": 3261,
+      "sha256": "53630b7f3e5f7f4ba255fe9e90dadc534143982f83eed10f212ac3acee297f67"
+    },
+    {
+      "id": "TYW-068",
+      "version": "0.1.0",
+      "path": "guides/TYW-068/skill-source/tyw-offer-preparation-checklist/references/demo.md",
+      "bytes": 1087,
+      "sha256": "0036539c93590c4a9f46080bf5c11df011a940639adadd01bbea6721a8ab71ea"
+    },
+    {
+      "id": "TYW-069",
+      "version": "0.1.0",
+      "path": "guides/TYW-069/skill-source/tyw-hiring-funnel-report/SKILL.md",
+      "bytes": 3272,
+      "sha256": "95f89ba1905b15e1ac9dfc13287565846e7eab6b9f0d8cf8b71b2f17c23fa74e"
+    },
+    {
+      "id": "TYW-069",
+      "version": "0.1.0",
+      "path": "guides/TYW-069/skill-source/tyw-hiring-funnel-report/references/report-rules.md",
+      "bytes": 4485,
+      "sha256": "061d14e0df0ecc6db34a28ad487cb8b54af639b856e83cfa91188290aacbba4e"
+    },
+    {
+      "id": "TYW-069",
+      "version": "0.1.0",
+      "path": "guides/TYW-069/skill-source/tyw-hiring-funnel-report/references/demo.md",
+      "bytes": 1090,
+      "sha256": "f5f7e02943e0e1bf77190a996c89bb2120e7bb5e39d9b2ac5c48c6d8de5dbf3c"
+    },
+    {
+      "id": "TYW-070",
+      "version": "0.1.0",
+      "path": "guides/TYW-070/skill-source/tyw-recruiter-workload-balance/SKILL.md",
+      "bytes": 3285,
+      "sha256": "128dc21d56f9a7b47bb19f185f925bc6e479e8e488a80abe11cb370ce5a30aee"
+    },
+    {
+      "id": "TYW-070",
+      "version": "0.1.0",
+      "path": "guides/TYW-070/skill-source/tyw-recruiter-workload-balance/references/planning-rules.md",
+      "bytes": 6401,
+      "sha256": "dbe963ee651eec460fdc2751aeef1aed638b9df5d03d0bb3b56a635224f9fd22"
+    },
+    {
+      "id": "TYW-070",
+      "version": "0.1.0",
+      "path": "guides/TYW-070/skill-source/tyw-recruiter-workload-balance/references/demo.md",
+      "bytes": 1205,
+      "sha256": "9b3f90705727a6a0a229edfeb70e540df973c3eff44e9be23b4f222ace407687"
+    },
+    {
+      "id": "TYW-071",
+      "version": "0.1.0",
+      "path": "guides/TYW-071/skill-source/tyw-new-joiner-checklist/SKILL.md",
+      "bytes": 2929,
+      "sha256": "1880601a06bec75ce5f3d63aeb843c6abaf4ad7f6b5b4848e4c2b63e14865bbc"
+    },
+    {
+      "id": "TYW-071",
+      "version": "0.1.0",
+      "path": "guides/TYW-071/skill-source/tyw-new-joiner-checklist/references/checklist-rules.md",
+      "bytes": 5690,
+      "sha256": "46a340ccce1e543e19c79e35449e301e230d9541228a286e9242c3435940d1ce"
+    },
+    {
+      "id": "TYW-071",
+      "version": "0.1.0",
+      "path": "guides/TYW-071/skill-source/tyw-new-joiner-checklist/references/demo.md",
+      "bytes": 1145,
+      "sha256": "2eccc8c2cf5dfee205d0d8e24eb57a964e4c9397af225d322c855cba547a1839"
+    },
+    {
+      "id": "TYW-314",
+      "version": "0.1.1",
+      "path": "guides/TYW-314/skill-source/tyw-recruitment-coordinator/SKILL.md",
+      "bytes": 4037,
+      "sha256": "e9776365329dd1d5d9707f68ae463e574fdf8e5b8ad82f8c553e4389f3ef762d"
+    },
+    {
+      "id": "TYW-314",
+      "version": "0.1.1",
+      "path": "guides/TYW-314/skill-source/tyw-recruitment-coordinator/references/coordination-rules.md",
+      "bytes": 7663,
+      "sha256": "3bba9d4b1124fced1c8b180d60a1be069b397823869a1ec3c7be4ac1eb82f6af"
+    },
+    {
+      "id": "TYW-314",
+      "version": "0.1.1",
+      "path": "guides/TYW-314/skill-source/tyw-recruitment-coordinator/references/demo.md",
+      "bytes": 1449,
+      "sha256": "8bd4aa92d2085be1bfb428561ea7df70de90731cd1539bccc94938289cfe80f2"
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Subscription reminders
 
+[Step-by-step setup](SETUP%20CHECKLIST.md) · [Fictional practice input](PRACTICE%20EXAMPLE.md) · [Start here](../../docs/START%20HERE.md) · [Manual connection guide](../../docs/CONNECTING%20SKILLS.md)
+
 **TYW-006 · v0.1.1 · Verification · Not released for sale**
 
 ## Purpose in one sentence

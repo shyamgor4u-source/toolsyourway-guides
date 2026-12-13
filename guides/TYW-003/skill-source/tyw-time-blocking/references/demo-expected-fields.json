@@ -1,0 +1,25 @@
+{
+  "blocks": [
+    {
+      "id": "A",
+      "start": "09:00",
+      "end": "09:45"
+    },
+    {
+      "id": "B",
+      "start": "10:30",
+      "end": "11:00"
+    }
+  ],
+  "unscheduled": [
+    {
+      "id": "C"
+    }
+  ],
+  "excluded": [
+    {
+      "id": "D"
+    }
+  ],
+  "remaining_minutes": 45
+}
