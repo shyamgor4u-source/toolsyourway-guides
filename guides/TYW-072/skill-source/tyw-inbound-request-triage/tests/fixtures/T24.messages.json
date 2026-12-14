@@ -1,0 +1,10 @@
+[
+  {
+    "id": "x1",
+    "received_at": "2026-12-12T09:30:00+05:30",
+    "from": "tom@x.invalid",
+    "channel": "email",
+    "subject": "Complaint about delivery",
+    "body": "I am very unhappy. The delivery was late for the third time."
+  }
+]

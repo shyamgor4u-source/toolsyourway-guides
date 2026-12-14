@@ -72,6 +72,7 @@ All source folders and fictional practice material are now included. Optional he
 | TYW-070 Recruiter workload balance | Verification | 0 | [Setup](../guides/TYW-070/SETUP%20CHECKLIST.md) · [Example](../guides/TYW-070/PRACTICE%20EXAMPLE.md) |
 | TYW-071 New joiner checklist | Verification | 0 | [Setup](../guides/TYW-071/SETUP%20CHECKLIST.md) · [Example](../guides/TYW-071/PRACTICE%20EXAMPLE.md) |
 | TYW-314 Recruitment coordinator agent | Verification | 0 | [Setup](../guides/TYW-314/SETUP%20CHECKLIST.md) · [Example](../guides/TYW-314/PRACTICE%20EXAMPLE.md) |
+| TYW-072 Inbound request triage | Verification | 1 | [Setup](../guides/TYW-072/SETUP%20CHECKLIST.md) · [Example](../guides/TYW-072/PRACTICE%20EXAMPLE.md) |
 
 ## Everyday Skills
 

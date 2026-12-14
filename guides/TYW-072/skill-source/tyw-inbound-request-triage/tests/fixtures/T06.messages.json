@@ -1,0 +1,10 @@
+[
+  {
+    "id": "f1",
+    "received_at": "2026-12-08T12:00:00+05:30",
+    "from": "pay@customer.invalid",
+    "channel": "email",
+    "subject": "Charged twice",
+    "body": "My card 4111 1111 1111 1111 was charged twice on the invoice. Please fix."
+  }
+]

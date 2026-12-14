@@ -1,0 +1,18 @@
+[
+  {
+    "id": "q1",
+    "received_at": "2026-12-14T02:10:00+05:30",
+    "from": "ana@x.invalid",
+    "channel": "email",
+    "subject": "Pregunta",
+    "body": "Hola, necesito ayuda con mi cuenta por favor. No funciona."
+  },
+  {
+    "id": "q2",
+    "received_at": "2026-12-14T02:11:00+05:30",
+    "from": "bob@x.invalid",
+    "channel": "email",
+    "subject": "Quote",
+    "body": "Quote please"
+  }
+]

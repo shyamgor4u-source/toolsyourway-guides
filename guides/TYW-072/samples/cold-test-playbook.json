@@ -1,0 +1,140 @@
+{
+  "business_name": "Northfield Services (fictional)",
+  "utc_offset_minutes": 330,
+  "business_hours": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "start": "09:00",
+    "end": "18:00"
+  },
+  "default_owner": "front-desk",
+  "categories": [
+    {
+      "id": "appointment",
+      "label": "Booking / appointment request",
+      "keywords": [
+        "appointment",
+        "book an",
+        "book a",
+        "reschedule"
+      ],
+      "owner": "reception",
+      "sla_hours": 4,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "billing",
+      "label": "Billing / payment / invoice",
+      "keywords": [
+        "invoice",
+        "billing",
+        "payment",
+        "charged",
+        "receipt",
+        "refund"
+      ],
+      "owner": "accounts",
+      "sla_hours": 8,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "order_delivery",
+      "label": "Order, delivery or return",
+      "keywords": [
+        "order",
+        "delivery",
+        "damaged",
+        "broken",
+        "replacement",
+        "return it",
+        "tracking"
+      ],
+      "owner": "customer-care",
+      "sla_hours": 8,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "support",
+      "label": "Something is not working",
+      "keywords": [
+        "not working",
+        "cannot log",
+        "can't log",
+        "error",
+        "leaking",
+        "no hot water"
+      ],
+      "owner": "service-desk",
+      "sla_hours": 4,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "job_application",
+      "label": "Job application",
+      "keywords": [
+        "job application",
+        "apply for",
+        "vacancy",
+        "cv attached",
+        "resume"
+      ],
+      "owner": "people-team",
+      "sla_hours": 48,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "new_enquiry",
+      "label": "New business / sales enquiry",
+      "keywords": [
+        "pricing",
+        "interested in",
+        "demo",
+        "hire",
+        "quote"
+      ],
+      "owner": "sales",
+      "sla_hours": 4,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "vendor_pitch",
+      "label": "Vendor / partnership pitch",
+      "keywords": [
+        "partnership",
+        "collaborate",
+        "we offer",
+        "our services"
+      ],
+      "owner": "operations",
+      "sla_hours": 48,
+      "sla_clock": "business",
+      "auto_ack_allowed": false
+    },
+    {
+      "id": "complaint",
+      "label": "Complaint",
+      "keywords": [
+        "complaint",
+        "unhappy",
+        "disappointed",
+        "unacceptable",
+        "terrible"
+      ],
+      "owner": "manager",
+      "sla_hours": 2,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    }
+  ]
+}

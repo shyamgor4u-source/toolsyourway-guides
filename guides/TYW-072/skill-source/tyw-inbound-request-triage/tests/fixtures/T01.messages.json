@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "ravi@customer.invalid",
+    "channel": "email",
+    "subject": "Question about invoice 1043",
+    "body": "Hi, I was charged twice on my last invoice. Can you check?"
+  },
+  {
+    "id": "a2",
+    "received_at": "2026-12-08T10:15:00+05:30",
+    "from": "meena@prospect.invalid",
+    "channel": "email",
+    "subject": "Pricing for 20 seats",
+    "body": "Hello, we are interested in your service and would like a quote and a demo."
+  },
+  {
+    "id": "a3",
+    "received_at": "2026-12-08T11:00:00+05:30",
+    "from": "arjun@jobseeker.invalid",
+    "channel": "email",
+    "subject": "Job application - analyst",
+    "body": "Please find my resume. I would like to apply for the analyst vacancy."
+  }
+]

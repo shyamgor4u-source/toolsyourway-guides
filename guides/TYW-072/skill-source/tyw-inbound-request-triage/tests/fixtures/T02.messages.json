@@ -1,0 +1,10 @@
+[
+  {
+    "id": "b1",
+    "received_at": "2026-12-09T22:30:00+05:30",
+    "from": "angry@customer.invalid",
+    "channel": "email",
+    "subject": "Unacceptable service",
+    "body": "This is unacceptable. My lawyer will be sending you a legal notice tomorrow unless this is fixed."
+  }
+]

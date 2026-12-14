@@ -82,6 +82,7 @@ The requested [Everyday Skills collection](everyday-skills/README.md) adds ten s
 | TYW-070 | [Recruiter workload balance](guides/TYW-070/README.md) | Recruitment | Verification |
 | TYW-071 | [New joiner checklist](guides/TYW-071/README.md) | HR and employee operations | Verification |
 | TYW-314 | [Recruitment coordinator agent](guides/TYW-314/README.md) | Agentic business operations | Verification |
+| TYW-072 | [Inbound request triage](guides/TYW-072/README.md) | Agentic business operations | Verification |
 
 ## Privacy and rights
 Use fictional or de-identified examples and share only information you are permitted to give your chosen assistant. Provider charges and data terms apply. This private upload does not grant a public redistribution licence or change ownership. No credentials, account login files, browser state, customer/employee records or raw session logs are part of this export.

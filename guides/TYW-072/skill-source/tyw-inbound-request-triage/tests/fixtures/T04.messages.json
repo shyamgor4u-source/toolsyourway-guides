@@ -1,0 +1,18 @@
+[
+  {
+    "id": "d1",
+    "received_at": "2026-12-11T17:30:00+05:30",
+    "from": "a@customer.invalid",
+    "channel": "email",
+    "subject": "Help with login",
+    "body": "There is an issue with my login, it shows an error."
+  },
+  {
+    "id": "d2",
+    "received_at": "2026-12-12T11:00:00+05:30",
+    "from": "b@customer.invalid",
+    "channel": "email",
+    "subject": "Receipt needed",
+    "body": "Please send the payment receipt for last month."
+  }
+]

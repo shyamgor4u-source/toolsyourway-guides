@@ -1,0 +1,26 @@
+[
+  {
+    "id": "c1",
+    "received_at": "2026-12-14T11:00:00+05:30",
+    "from": "u@x.invalid",
+    "channel": "email",
+    "subject": "Payment",
+    "body": "You charged my card twice for one payment."
+  },
+  {
+    "id": "c2",
+    "received_at": "2026-12-14T11:00:00+05:30",
+    "from": "v@x.invalid",
+    "channel": "email",
+    "subject": "Invoice copy",
+    "body": "Could you send a copy of my last invoice? I asked twice last week."
+  },
+  {
+    "id": "c3",
+    "received_at": "2026-12-14T11:00:00+05:30",
+    "from": "w@x.invalid",
+    "channel": "email",
+    "subject": "Billing",
+    "body": "I think there is a double charge on my statement."
+  }
+]

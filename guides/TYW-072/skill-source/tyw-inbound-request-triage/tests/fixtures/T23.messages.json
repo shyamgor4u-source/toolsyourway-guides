@@ -1,0 +1,10 @@
+[
+  {
+    "id": "w1",
+    "received_at": "2026-12-12T11:10:00+05:30",
+    "from": "legal@harborlaw.invalid",
+    "channel": "email",
+    "subject": "Notice on behalf of our client",
+    "body": "We act as attorney for Mr R. Shah. Please treat this as a legal notice regarding the contract dated 3 March."
+  }
+]

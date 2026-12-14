@@ -1,0 +1,224 @@
+{
+  "business_name": "Example Co (fictional)",
+  "utc_offset_minutes": 330,
+  "business_hours": {
+    "days": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "start": "09:00",
+    "end": "18:00"
+  },
+  "default_owner": "front-desk-manager",
+  "categories": [
+    {
+      "id": "billing",
+      "label": "Billing / payment question",
+      "keywords": [
+        "invoice",
+        "billing",
+        "payment",
+        "charged",
+        "receipt",
+        "statement"
+      ],
+      "owner": "accounts@example.invalid",
+      "sla_hours": 8,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "support",
+      "label": "Help / something is not working",
+      "keywords": [
+        "not working",
+        "broken",
+        "error",
+        "cannot log",
+        "can't log",
+        "help with",
+        "issue with"
+      ],
+      "owner": "support@example.invalid",
+      "sla_hours": 4,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "new_enquiry",
+      "label": "New customer enquiry",
+      "keywords": [
+        "quote",
+        "pricing",
+        "price list",
+        "interested in",
+        "demo",
+        "proposal",
+        "availability",
+        "book a"
+      ],
+      "owner": "sales@example.invalid",
+      "sla_hours": 4,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "job_application",
+      "label": "Job application or career enquiry",
+      "keywords": [
+        "job application",
+        "apply for",
+        "vacancy",
+        "resume",
+        "cv attached",
+        "career"
+      ],
+      "owner": "people@example.invalid",
+      "sla_hours": 48,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    },
+    {
+      "id": "vendor_pitch",
+      "label": "Vendor / partnership pitch",
+      "keywords": [
+        "partnership",
+        "collaborate",
+        "we offer",
+        "our services",
+        "vendor"
+      ],
+      "owner": "operations@example.invalid",
+      "sla_hours": 48,
+      "sla_clock": "business",
+      "auto_ack_allowed": false
+    },
+    {
+      "id": "complaint",
+      "label": "Complaint",
+      "keywords": [
+        "complaint",
+        "unhappy",
+        "disappointed",
+        "unacceptable",
+        "terrible"
+      ],
+      "owner": "manager@example.invalid",
+      "sla_hours": 2,
+      "sla_clock": "business",
+      "auto_ack_allowed": true
+    }
+  ],
+  "acknowledgement_may_state_response_time": false,
+  "sensitive_rules": [
+    {
+      "id": "legal_threat",
+      "label": "Legal threat or lawyer involved",
+      "keywords": [
+        "lawyer",
+        "attorney",
+        "solicitor",
+        "legal action",
+        "lawsuit",
+        "sue you",
+        "court",
+        "legal notice"
+      ],
+      "owner": "owner-or-legal",
+      "sla_hours": 1,
+      "sla_clock": "calendar",
+      "severity": "critical"
+    },
+    {
+      "id": "safety_harm",
+      "label": "Safety, injury or harm",
+      "keywords": [
+        "injured",
+        "injury",
+        "hospital",
+        "unsafe",
+        "danger",
+        "fire",
+        "poison",
+        "hurt"
+      ],
+      "owner": "owner-or-safety-lead",
+      "sla_hours": 1,
+      "sla_clock": "calendar",
+      "severity": "critical"
+    },
+    {
+      "id": "regulator_media",
+      "label": "Regulator, authority or press",
+      "keywords": [
+        "regulator",
+        "ombudsman",
+        "journalist",
+        "reporter",
+        "press enquiry",
+        "tax authority",
+        "inspector"
+      ],
+      "owner": "owner-or-legal",
+      "sla_hours": 2,
+      "sla_clock": "calendar",
+      "severity": "critical"
+    },
+    {
+      "id": "harassment_abuse",
+      "label": "Harassment, abuse or discrimination",
+      "keywords": [
+        "harass",
+        "abuse",
+        "discriminat",
+        "threatening me",
+        "bullying"
+      ],
+      "owner": "owner-or-hr-lead",
+      "sla_hours": 2,
+      "sla_clock": "calendar",
+      "severity": "critical"
+    },
+    {
+      "id": "privacy_request",
+      "label": "Privacy / data deletion or access request",
+      "keywords": [
+        "delete my data",
+        "my personal data",
+        "data protection",
+        "gdpr",
+        "right to be forgotten",
+        "data breach"
+      ],
+      "owner": "privacy-lead",
+      "sla_hours": 4,
+      "sla_clock": "calendar",
+      "severity": "high"
+    },
+    {
+      "id": "fraud_dispute",
+      "label": "Fraud or payment dispute",
+      "keywords": [
+        "fraud",
+        "chargeback",
+        "unauthorised transaction",
+        "unauthorized transaction",
+        "scam",
+        "dispute the charge",
+        "charged twice",
+        "charged me twice",
+        "double charge",
+        "double charged",
+        "duplicate charge",
+        "billed twice"
+      ],
+      "owner": "finance-desk",
+      "sla_hours": 4,
+      "sla_clock": "calendar",
+      "severity": "high"
+    }
+  ]
+}

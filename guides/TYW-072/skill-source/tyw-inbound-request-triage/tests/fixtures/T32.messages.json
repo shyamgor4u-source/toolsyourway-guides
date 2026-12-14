@@ -1,0 +1,34 @@
+[
+  {
+    "id": "h1",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "a@x.invalid",
+    "channel": "email",
+    "subject": "x",
+    "body": "A journalist wants a comment."
+  },
+  {
+    "id": "h2",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "b@x.invalid",
+    "channel": "email",
+    "subject": "x",
+    "body": "Your staff harassed me."
+  },
+  {
+    "id": "h3",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "c@x.invalid",
+    "channel": "email",
+    "subject": "x",
+    "body": "I want to dispute the charge, this looks like fraud."
+  },
+  {
+    "id": "h4",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "d@x.invalid",
+    "channel": "email",
+    "subject": "x",
+    "body": "Please delete my data."
+  }
+]

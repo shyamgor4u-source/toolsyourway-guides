@@ -1,0 +1,10 @@
+[
+  {
+    "id": "m1",
+    "received_at": "2026-12-08T10:00:00Z",
+    "from": "q@x.invalid",
+    "channel": "email",
+    "subject": "Invoice",
+    "body": "I have a question about my invoice payment."
+  }
+]
