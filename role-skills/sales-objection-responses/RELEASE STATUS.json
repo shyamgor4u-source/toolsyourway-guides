@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "version": "0.1.0",
+  "stage": "Verification",
+  "saleReady": false,
+  "scope": "One controlled fictional text conversation; observations are manual overlapping checks, not a software-test total",
+  "messages": 12,
+  "observations": {
+    "pass": 5,
+    "partial": 0,
+    "fail": 0
+  },
+  "nativeProviderAcceptance": "Not tested",
+  "firstTimeBuyer": "Not tested",
+  "repeatedReliability": "Not tested",
+  "liveIntegrations": "None configured",
+  "starterSha256": "5f385f8b4668dbb97bbfdf0f9a356d3f5dd8b97465575d6859e211e1abe7f32f"
+}

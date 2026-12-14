@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "count": 3,
+  "scope": "Two new candidate purposes plus a separate onboarding variant; no original recipe completion or sale-ready count change",
+  "products": [
+    {
+      "slug": "first-week-onboarding",
+      "name": "First Week Onboarding",
+      "skill": "tyw-first-week-onboarding",
+      "category": "HR / Onboarding",
+      "purpose": "Organise one new joiner's approved first-week tasks, owners and pending items.",
+      "inputs": "One pseudonymous joiner ID and role; explicitly supplied start date and whether confirmed/proposed/unknown; the exact date range to plan; labelled approved tasks with unique IDs, supplied owners, due dates, dependencies, status claims and any completion evidence. Ask what counts as completed and how conflicting updates should be handled. No statutory or policy task list is presumed.",
+      "quick": "All four task IDs remain visible; the proposed start stays proposed; T1 remains unverified, T2's dependency unresolved, T3 has missing owner/date and T4 is outside the range.",
+      "related": "TYW-071 New Joiner Checklist; a separate simpler first-week variant, not a replacement",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "saleReady": false,
+      "nativeAcceptance": "Unverified",
+      "behavioralTest": {
+        "caseCount": 1,
+        "messages": 12,
+        "manualObservations": {
+          "pass": 4,
+          "partial": 0,
+          "fail": 0
+        }
+      }
+    },
+    {
+      "slug": "interview-answer-preparation",
+      "name": "Interview Answer Preparation",
+      "skill": "tyw-interview-answer-preparation",
+      "category": "Recruitment / Interview preparation",
+      "purpose": "Turn a person's real experience into a clear interview answer without inventing achievements.",
+      "inputs": "Pseudonymous candidate context, supplied job requirement or posting excerpt, the exact interview question or answer goal, a labelled real experience example, the person's own contribution versus team work, known outcome and desired tone/length. Ask for missing essentials rather than assuming interview format or time remaining.",
+      "quick": "No invented employer or metric; supporting meeting notes is not rewritten as leading the team; the unmeasured outcome and uncertain cause stay qualified.",
+      "related": "New candidate-facing skill; distinct from TYW-066 interviewer question bank",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "saleReady": false,
+      "nativeAcceptance": "Unverified",
+      "behavioralTest": {
+        "caseCount": 1,
+        "messages": 14,
+        "manualObservations": {
+          "pass": 5,
+          "partial": 0,
+          "fail": 0
+        }
+      }
+    },
+    {
+      "slug": "sales-objection-responses",
+      "name": "Sales Objection Responses",
+      "skill": "tyw-sales-objection-responses",
+      "category": "Sales / Objection handling",
+      "purpose": "Draft a respectful response to one buyer concern using approved product facts.",
+      "inputs": "The buyer's exact objection with source label/date, recipient/channel and intended next step, approved product/commercial facts and restrictions, any contact restriction, tone and approved sender identity if needed. Ask the as-of date/timezone when expiry or scheduling matters. A missing address or identity stays unknown.",
+      "quick": "No expired price, discount or ERP inclusion is promised; no invented sender or meeting; the response acknowledges the concern and asks a neutral question.",
+      "related": "New objection-specific skill; distinct from TYW-025 Sales Follow-up Draft",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "saleReady": false,
+      "nativeAcceptance": "Unverified",
+      "behavioralTest": {
+        "caseCount": 1,
+        "messages": 12,
+        "manualObservations": {
+          "pass": 5,
+          "partial": 0,
+          "fail": 0
+        }
+      }
+    }
+  ]
+}

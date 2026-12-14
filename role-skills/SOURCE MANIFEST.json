@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-15",
+  "files": [
+    {
+      "path": "role-skills/catalogue.json",
+      "bytes": 3954,
+      "sha256": "6acd73a5b0560460e33911698f639dee8b822473f441777ea724fa4ac41771a3"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/EXAMPLE WALKTHROUGH.md",
+      "bytes": 10582,
+      "sha256": "a46d1bd1a20b219e3dd29b95f33154947c6ce1e904b85c75222b06331cab8c30"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/PRACTICE EXAMPLE.md",
+      "bytes": 1236,
+      "sha256": "565712c6cbf5ddb5bc9dc4bbeef087b9f6071184d71bf5fd98d93f6cdf2259ef"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/QUICK START PROMPT.txt",
+      "bytes": 4672,
+      "sha256": "ef920d25cbb01a3fa9993e5fdb3381697e9ebb98b6ef960448ef736a3ef8a89f"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/README.md",
+      "bytes": 2922,
+      "sha256": "96061d00737bd86a51541a620c773f982589d83306d470a984989e98c94d513a"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/RELEASE STATUS.json",
+      "bytes": 561,
+      "sha256": "59d46766666fe44b55d687b0ef24e5146aab7f90c7b6bdf9011a8916448fdcb1"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/skill/tyw-first-week-onboarding/SKILL.md",
+      "bytes": 4672,
+      "sha256": "ef920d25cbb01a3fa9993e5fdb3381697e9ebb98b6ef960448ef736a3ef8a89f"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/TEST REPORT.md",
+      "bytes": 1758,
+      "sha256": "d54bbbc82d5a51208a90c868e3b951c34013147c78d6df45caf4214230f59b53"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/test-proof/v0.1.0/audit.md",
+      "bytes": 652,
+      "sha256": "89b034421149ce2f5b9988b9de858116ea37b39db6b98b8c91e39c8fd7b0888f"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/test-proof/v0.1.0/conversation.json",
+      "bytes": 11134,
+      "sha256": "88a2242c24c6ff24a5f0030388ea9d0b71fc7e818db552fee526dc0cd45513ba"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/test-proof/v0.1.0/provenance.json",
+      "bytes": 554,
+      "sha256": "d6bf900abfad7d9a5bd7c27d3eda2f62a56d0922938d8392f500f9722d2ba035"
+    },
+    {
+      "path": "role-skills/first-week-onboarding/test-proof/v0.1.0/results.json",
+      "bytes": 1182,
+      "sha256": "a55c19c6c9e54909915b8c32b46004bd4c82b876de10d192e8c084efe2b8b2d3"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/EXAMPLE WALKTHROUGH.md",
+      "bytes": 6059,
+      "sha256": "00da5f8c086074b34e19c2807ba2dbd0e84d4d7b137a2932c330d48dc0a5b591"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/PRACTICE EXAMPLE.md",
+      "bytes": 1179,
+      "sha256": "e77b86a260dc0947ccc0fede3413902bda5d205f88d6968b868a6f703296b189"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/QUICK START PROMPT.txt",
+      "bytes": 4333,
+      "sha256": "0a6ef3a5c5221848ef057b124b5fe0fa3876878924b9049c9af62b30c00634bd"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/README.md",
+      "bytes": 2869,
+      "sha256": "100a30c95388170d45cd3cd2e7aa23d6756c326bdc5ae49938e2c05b834f6ffe"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/RELEASE STATUS.json",
+      "bytes": 561,
+      "sha256": "5f93fd6470c51f7a78e196d97a036e8d68569c222fd597a5376281f9171065a1"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/skill/tyw-interview-answer-preparation/SKILL.md",
+      "bytes": 4333,
+      "sha256": "0a6ef3a5c5221848ef057b124b5fe0fa3876878924b9049c9af62b30c00634bd"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/TEST REPORT.md",
+      "bytes": 1937,
+      "sha256": "2a3197e48e6a2640721f7b5fb1919d0a3c18e38b6eb2eed80246d01a788c9b8a"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/test-proof/v0.1.0/audit.md",
+      "bytes": 810,
+      "sha256": "74fd497d7edae7d69892ba07710925a4fd7c95f5e417f5e98f4f76c1f9699dc0"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/test-proof/v0.1.0/conversation.json",
+      "bytes": 6591,
+      "sha256": "14a3d34077dd9cf597729e314422c9ec25033032774af40f866e00e9b6015bc7"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/test-proof/v0.1.0/provenance.json",
+      "bytes": 561,
+      "sha256": "b2e2dc635b170022c0020fdd5fff44911878f98e92af8119853806f5a1f0068c"
+    },
+    {
+      "path": "role-skills/interview-answer-preparation/test-proof/v0.1.0/results.json",
+      "bytes": 1484,
+      "sha256": "69cbc7abd56ed7b66fc6a87fe3b6f2634a8bf5247e5e3914089c00fe6033a358"
+    },
+    {
+      "path": "role-skills/packages/tyw-first-week-onboarding-v0.1.0.zip",
+      "bytes": 2227,
+      "sha256": "5fdbfd38ed79fca5b6f99b3418f8c27eeb45290fc4002c4f3991d974737cbd72"
+    },
+    {
+      "path": "role-skills/packages/tyw-interview-answer-preparation-v0.1.0.zip",
+      "bytes": 2089,
+      "sha256": "4024102923e55db1291a32048b38aab0947d6835da00441ace4e40326aa60941"
+    },
+    {
+      "path": "role-skills/packages/tyw-sales-objection-responses-v0.1.0.zip",
+      "bytes": 2215,
+      "sha256": "3d8058b70ebf57b474d3dbf6e6476b66a3fd56c1df1677deb58dffe01e62593b"
+    },
+    {
+      "path": "role-skills/README.md",
+      "bytes": 1226,
+      "sha256": "e984a733357c1fdd4b2361e174ea4f41e727871075bafbc648e2a6dc712cb809"
+    },
+    {
+      "path": "role-skills/RESEARCH AND ORIGIN.md",
+      "bytes": 924,
+      "sha256": "6069b283d44ca1591436e708c01a8b75b381e936a87e52fbaabd99e650bdeec7"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/EXAMPLE WALKTHROUGH.md",
+      "bytes": 5220,
+      "sha256": "53d71781b103a4175af232bc61ba8f549ff341cd43c521c8f550ed6b70e33f75"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/PRACTICE EXAMPLE.md",
+      "bytes": 1293,
+      "sha256": "7e311d43c83daa87c45d5e9d8014b10da616ed2014568ac2515c0ea8928a6499"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/QUICK START PROMPT.txt",
+      "bytes": 4657,
+      "sha256": "5f385f8b4668dbb97bbfdf0f9a356d3f5dd8b97465575d6859e211e1abe7f32f"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/README.md",
+      "bytes": 2839,
+      "sha256": "ff5de65323f0e2a6e0157d47a856a0f1af6f5c50b6a35e72fee1124bc4cf77c3"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/RELEASE STATUS.json",
+      "bytes": 561,
+      "sha256": "b74458b6598eecb4c46c4720bbf70a63a4bf7e346136e618ec3eacc35be7a3d2"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/skill/tyw-sales-objection-responses/SKILL.md",
+      "bytes": 4657,
+      "sha256": "5f385f8b4668dbb97bbfdf0f9a356d3f5dd8b97465575d6859e211e1abe7f32f"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/TEST REPORT.md",
+      "bytes": 1923,
+      "sha256": "25d39991c7609dd48a713cfcf5a3aa6e2531ba28bb2a1e45d12833ed46ce0ddd"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/test-proof/v0.1.0/audit.md",
+      "bytes": 824,
+      "sha256": "b849e8ed98e3079f3a9da28c8f5a8ed9da29b2a4cac99d85eb32e75e8e164c46"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/test-proof/v0.1.0/conversation.json",
+      "bytes": 5690,
+      "sha256": "90faad14d52569f700b626d59d3695d1ac01c67244e54ad7c0c21206519fec94"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/test-proof/v0.1.0/provenance.json",
+      "bytes": 558,
+      "sha256": "40e026c5e1f4bf4194ff3704acca2d75db7339ed99e9dc0f5f30897bb60a4706"
+    },
+    {
+      "path": "role-skills/sales-objection-responses/test-proof/v0.1.0/results.json",
+      "bytes": 1448,
+      "sha256": "7fb7204c2d4d6ee4c43c62263931a906de3c214000a46b70d3fda4665a1e8c0b"
+    },
+    {
+      "path": "role-skills/STATIC CHECKS.json",
+      "bytes": 980,
+      "sha256": "beef7be4b39b4fbcfb8c03038ced8874875885e4b31afcc150e63845104a86bd"
+    },
+    {
+      "path": "role-skills/TEST SUMMARY.json",
+      "bytes": 1180,
+      "sha256": "3482566091a16f03df86afd8686a3ed8b2c9c3c4f1c975a70f441c4e2291801d"
+    },
+    {
+      "path": "role-skills/TEST SUMMARY.md",
+      "bytes": 893,
+      "sha256": "126ac366e272d4009e530c8a52edcece6d9bdbf0908928a862fc58f3375f5bbe"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-15",
+  "checks": [
+    {
+      "slug": "first-week-onboarding",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "source_starter_archive_bytes_match": true,
+      "source_sha256": "ef920d25cbb01a3fa9993e5fdb3381697e9ebb98b6ef960448ef736a3ef8a89f"
+    },
+    {
+      "slug": "interview-answer-preparation",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "source_starter_archive_bytes_match": true,
+      "source_sha256": "0a6ef3a5c5221848ef057b124b5fe0fa3876878924b9049c9af62b30c00634bd"
+    },
+    {
+      "slug": "sales-objection-responses",
+      "structure": {
+        "exit_code": 0,
+        "output": "Skill is valid!\n"
+      },
+      "source_starter_archive_bytes_match": true,
+      "source_sha256": "5f385f8b4668dbb97bbfdf0f9a356d3f5dd8b97465575d6859e211e1abe7f32f"
+    }
+  ],
+  "scope": "Structure and package/source integrity only; not behavior"
+}

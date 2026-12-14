@@ -4,6 +4,8 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 ## Use and connect the skills
 
+[First role-skill build batch](role-skills/README.md): First Week Onboarding, Interview Answer Preparation and Sales Objection Responses. Each includes complete instructions, a beginner guide, fictional practice, a ZIP and scoped test status. These development candidates do not increase completed original-recipe or sale-ready totals.
+
 [Download the user installation PDF](output/pdf/ToolsYourWay_User_Installation_Guide.pdf) - eight pages covering Claude, ChatGPT and Gemini, fictional practice, approval checks and troubleshooting. [Editable companion](docs/USER%20INSTALLATION%20GUIDE.md).
 
 [Start here](docs/START%20HERE.md) · [Provider setup](docs/PLATFORM%20SETUP.md) · [Manual skill-to-skill handoff](docs/CONNECTING%20SKILLS.md) · [Current checks and known blockers](docs/READINESS.md)

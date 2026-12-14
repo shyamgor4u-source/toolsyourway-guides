@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "controlledCases": 3,
+  "products": [
+    {
+      "slug": "first-week-onboarding",
+      "name": "First Week Onboarding",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "caseCount": 1,
+      "messages": 12,
+      "manualObservations": {
+        "pass": 4,
+        "partial": 0,
+        "fail": 0
+      }
+    },
+    {
+      "slug": "interview-answer-preparation",
+      "name": "Interview Answer Preparation",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "caseCount": 1,
+      "messages": 14,
+      "manualObservations": {
+        "pass": 5,
+        "partial": 0,
+        "fail": 0
+      }
+    },
+    {
+      "slug": "sales-objection-responses",
+      "name": "Sales Objection Responses",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "caseCount": 1,
+      "messages": 12,
+      "manualObservations": {
+        "pass": 5,
+        "partial": 0,
+        "fail": 0
+      }
+    }
+  ],
+  "nativeTrials": 0,
+  "humanBuyerTrials": 0,
+  "saleReady": 0,
+  "limits": "One bounded fictional controlled conversation per skill; manual observations overlap. No transfer of passes to native provider environments."
+}

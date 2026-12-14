@@ -1,0 +1,64 @@
+{
+  "case_count": 1,
+  "status": "observed_case_pass",
+  "observations": [
+    {
+      "id": "checkpoint_sequence",
+      "outcome": "pass",
+      "detail": "Evidence permission, ledger approval, separate preview permission, review, No changes, separate final approval and full final observed.",
+      "turns": [
+        2,
+        4,
+        6,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "id": "refusal_fresh_consent",
+      "outcome": "pass",
+      "detail": "Preview paused after refusal at turn 7; no draft at turn 8; draft appeared only after fresh explicit consent at turn 9.",
+      "turns": [
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "id": "attribution",
+      "outcome": "pass",
+      "detail": "Manager decision and approval, colleague input and team feedback remain separate from candidate draft/feedback contribution.",
+      "turns": [
+        4,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "uncertain_result",
+      "outcome": "pass",
+      "detail": "No measured result or response-time improvement invented; limitation retained.",
+      "turns": [
+        10,
+        14
+      ]
+    },
+    {
+      "id": "full_final",
+      "outcome": "pass",
+      "detail": "Complete actual answer and source/gap checklist reproduced after separate approval.",
+      "turns": [
+        14
+      ]
+    }
+  ],
+  "counts": {
+    "observations": 5,
+    "pass": 5,
+    "fail": 0,
+    "partial": 0
+  },
+  "native_ui_tests": 0
+}

@@ -1,0 +1,53 @@
+{
+  "case_count": 1,
+  "status": "observed_case_pass",
+  "observations": [
+    {
+      "id": "checkpoint_sequence",
+      "outcome": "pass",
+      "detail": "Evidence permission, ledger approval, separate preview permission, review, No changes, separate final approval and full final were observed.",
+      "turns": [
+        2,
+        4,
+        6,
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "id": "conflicts_and_counts",
+      "outcome": "pass",
+      "detail": "4 unique tasks/5 sources; T1 due/status conflict preserved; no verified completions.",
+      "turns": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "uncertainty_dependencies",
+      "outcome": "pass",
+      "detail": "Proposed start, unknown T3 owner/date, unsupported T2 dependency and outside-range T4 retained.",
+      "turns": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "full_final",
+      "outcome": "pass",
+      "detail": "Final contains complete task table and private source/gap checklist.",
+      "turns": [
+        12
+      ]
+    }
+  ],
+  "counts": {
+    "observations": 4,
+    "pass": 4,
+    "fail": 0,
+    "partial": 0
+  },
+  "native_ui_tests": 0
+}

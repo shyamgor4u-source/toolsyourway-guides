@@ -4,6 +4,8 @@ Checked 13 December 2026. **The collection cannot yet be described as fully work
 
 ## Current checks
 
+The [role-skill build batch dated 15 December 2026](../role-skills/README.md) is tracked separately from this original-source audit. It adds two new candidate purposes and one onboarding variant, with structure/package checks and product-specific workflow evidence. Consult its individual reports for current outcomes; no native provider acceptance or sale readiness is inferred from original product trials.
+
 - All 58 skill-source folders passed the unmodified structural validator: 48 original sources plus ten Everyday Skills. This checks structure, not decisions or output quality.
 - All 28 copied JavaScript/CommonJS files passed syntax checks. This does not prove runtime behavior.
 - Ten original local helpers ran on their supplied fictional demos. TYW-001 matched the full published expected output; TYW-002–010 matched the selected expected fields published with their fixtures. These are bounded local checks, not native assistant workflows.
