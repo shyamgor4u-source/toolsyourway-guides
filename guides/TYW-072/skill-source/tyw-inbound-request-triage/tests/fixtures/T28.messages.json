@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p1",
+    "received_at": "2026-12-12 10:00",
+    "from": "a@x.invalid",
+    "subject": "Pricing",
+    "body": "quote please"
+  },
+  {
+    "received_at": "2026-12-12T10:00:00+05:30",
+    "from": "b@x.invalid",
+    "subject": "Pricing",
+    "body": "quote please"
+  },
+  {
+    "id": "p3",
+    "received_at": "2026-12-12T10:00:00+05:30",
+    "from": "c@x.invalid",
+    "channel": "email",
+    "subject": "Pricing",
+    "body": "We are interested in pricing and a demo."
+  }
+]

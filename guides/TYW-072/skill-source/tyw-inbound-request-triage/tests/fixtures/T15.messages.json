@@ -1,0 +1,10 @@
+[
+  {
+    "id": "o1",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "ok@x.invalid",
+    "channel": "email",
+    "subject": "Pricing question",
+    "body": "Your staff were very courteous. Sue from your accounts team called me. I have an issue with nothing, just want pricing for a demo."
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "w1",
+    "received_at": "2026-12-12T10:05:00+05:30",
+    "from": "s@x.invalid",
+    "channel": "email",
+    "subject": "URGENT: legal",
+    "body": "I have consulted my lawyer about this."
+  }
+]

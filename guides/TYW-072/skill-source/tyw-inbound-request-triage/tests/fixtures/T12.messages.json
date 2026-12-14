@@ -1,0 +1,24 @@
+[
+  {
+    "id": "l1",
+    "received_at": "2026-12-08T12:00:00+05:30",
+    "from": "ok@x.invalid",
+    "channel": "email",
+    "subject": "Pricing",
+    "body": "We are interested in pricing for a demo."
+  },
+  {
+    "id": "l2",
+    "from": "nodate@x.invalid",
+    "subject": "No date",
+    "body": "Help, error on login"
+  },
+  {
+    "id": "l3",
+    "received_at": "2026-12-08T12:00:00",
+    "from": "naive@x.invalid",
+    "channel": "email",
+    "subject": "Naive time",
+    "body": "Help, there is an error on my login"
+  }
+]

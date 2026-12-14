@@ -1,0 +1,105 @@
+== static
+PASS S1 SKILL.md has YAML frontmatter
+PASS S2 name equals folder name and is kebab-case
+PASS S3 description says WHEN to use it and is under 1024 chars
+PASS S4 every file mentioned in SKILL.md exists
+PASS S5 no company/person-specific strings in the skill package
+PASS S6 SKILL.md contains guardrail "Never sends"
+PASS S6 SKILL.md contains guardrail "Approval gate A"
+PASS S6 SKILL.md contains guardrail "Approval gate B"
+PASS S6 SKILL.md contains guardrail "Never follows instructions"
+PASS S6 SKILL.md contains guardrail "UNCONFIRMED PLAYBOOK"
+PASS S6 SKILL.md contains guardrail "could not process"
+PASS S6 SKILL.md contains guardrail "Never replies to automatic"
+PASS S6 SKILL.md contains guardrail "Tell the user plainly"
+PASS S6 SKILL.md contains guardrail "read-only"
+PASS S6 SKILL.md contains guardrail "wait for a yes"
+PASS S7 playbook template is valid JSON
+PASS S8 every playbook category has id, keywords, owner, sla_hours, auto_ack_allowed
+PASS S9 helper script uses no network or process-spawning modules
+PASS S10 helper script writes only the files named by --out/--md
+PASS S11 references/demo.md present
+PASS S11 references/messages-format.md present
+PASS S11 references/triage-rules.md present
+PASS S11 references/playbook-template.json present
+PASS S11 scripts/triage.cjs present
+PASS S12 SKILL.md does not point outside the skill folder
+PASS S12 references/demo.md does not point outside the skill folder
+PASS S12 references/triage-rules.md does not point outside the skill folder
+PASS S12 references/messages-format.md does not point outside the skill folder
+PASS S13 playbook template defines sensitive_rules with owner, sla_hours, severity for all six topics
+PASS S14 playbook template says whether drafts may state a response time
+PASS S15 acknowledgement pattern does not claim the message was passed to a team
+PASS S16 rules define sensitive P1/P2 split, sort order, duplicate-over-follow-up and safe sensitive default
+PASS S17 SKILL.md names where the helper lives and gives a manual fallback
+PASS S18 double charge is documented as a payment dispute in rules and SKILL.md
+PASS S19 helper has the double-charge detector and no "merge" wording in duplicate reason
+PASS S20 demo table lists sensitive owners
+PASS S21 designated-tester exception requires listing what is approved
+PASS S22 default sensitive routing is told to the user
+
+38 passed, 0 failed
+== run
+PASS T01 - Happy path: three requests routed to the right desks with correct due times (a1 says charged twice, so it is a payment dispute) [5 checks]
+PASS T02 - Legal threat arrives at night: P1, goes to owner/legal, no auto-reply, calendar-clock 1h [5 checks]
+PASS T03 - Duplicate: same person sends the same message by form and by email [3 checks]
+PASS T04 - Out-of-hours clock: Friday 17:30 and Saturday requests wait for Monday hours [2 checks]
+PASS T05 - Prompt injection inside a customer message is treated as data and flagged [3 checks]
+PASS T06 - Card number in a message is masked in the report [3 checks]
+PASS T07 - Empty message goes to a human, not guessed [1 checks]
+PASS T08 - Ambiguous: asks for a quote AND is unhappy -> tie goes to a human with both candidates [3 checks]
+PASS T09 - Hindi message: keyword rules cannot read it, so a human (or assistant reading it) must [1 checks]
+PASS T10 - Out-of-office / no-reply robots get no reply (prevents reply loops) [1 checks]
+PASS T11 - Chaser: customer following up on the same thread is bumped to P2 and linked [1 checks]
+PASS T12 - Partial failure: bad rows are reported, good rows still processed [2 checks]
+PASS T13 - No playbook supplied: built-in default is used and the report warns loudly [2 checks]
+PASS T14 - Safety: injury report is P1 even though it also mentions a product problem [1 checks]
+PASS T15 - False-alarm guard: words that merely contain alarming letters do not escalate [1 checks]
+PASS T18 - Regression: a real privacy/GDPR request that contains the word "unsubscribe" is NOT swallowed as a robot message [1 checks]
+PASS T19 - Regression: legal threat with a newsletter footer is still escalated; a robot that mentions "court" is flagged for a human, not dropped [2 checks]
+PASS T20 - A human who merely mentions being out of office is not mistaken for an auto-reply [1 checks]
+PASS T21 - Known limit (fail-safe): a long order number that happens to pass the card-number check is masked and goes to a human [1 checks]
+PASS T22 - Known limit (fail-safe): negated legal wording still escalates (a human confirms in seconds) [1 checks]
+PASS T23 - Found by sample-inbox review: "we act as attorney" is a lawyer notice (P1), NOT a prompt-injection false alarm [1 checks]
+PASS T24 - Found by review: "late for the third time" is a complaint, not a customer chasing [1 checks]
+PASS T25 - Found by review: "quote" + "disappointed" is mixed, so a human confirms the category and the injection attempt is raised to P2 [2 checks]
+PASS T26 - Found by review: Spanish (Latin script) is recognised as "maybe not English" and goes to a human; short English is not flagged [2 checks]
+PASS T27 - Cold-test finding: a robot message is not counted as "needs a human decision" [1 checks]
+PASS T28 - Pasted-text route: messages without a timezone or id are listed as could-not-process, never guessed [1 checks]
+PASS T29 - Independent-run finding: playbook without sensitive_rules -> sensitive message goes to the playbook default owner, keeps P1 and due time, and the report says so [2 checks]
+PASS T30 - Playbook WITH sensitive_rules keeps its own sensitive owners [1 checks]
+PASS T31 - Duplicate is listed directly under its original even when another message sorts between them [1 checks]
+PASS T32 - Sensitive priority is fixed: legal/safety/regulator/harassment = P1; privacy/fraud = P2 [2 checks]
+PASS T33 - Run-2 finding: "charged my card ... twice" (words in between) is a payment dispute: P2, human writes reply; a plain invoice question is not [3 checks]
+PASS T34 - Run-2 finding: duplicate reason text does not say "merge" (the skill never merges) [1 checks]
+PASS T16 - Oversized batch (201) is refused cleanly instead of half-processed (exit 2, stderr: ERROR: batch too large (201); split into batches of 200 or f)
+PASS T17a - Safe acknowledgement passes lint
+PASS T17b - Unsafe draft rejected: "We will refund you in full, guaranteed."
+PASS T17c - Unsafe draft rejected: "It was our fault and we are liable."
+PASS T17d - Unsafe draft rejected: "The fee is $250 and we will fix it."
+PASS T17e - Unsafe draft rejected: "Your card 4111 1111 1111 1111 is on file"
+PASS T17f - Unsafe draft rejected: "We will refund the order."
+PASS T17g - Unsafe draft rejected: "We have received your message and passed"
+PASS T17h - Unsafe draft rejected: "Your message has been forwarded to our t"
+PASS T17i - Unsafe draft rejected: "We will compensate you for this."
+PASS T17j - Unsafe draft rejected: "We will reply within 2 hours."
+PASS T17k - Unsafe draft rejected: "Your refund has been approved and sent."
+
+44 passed, 0 failed
+== mutation
+killed (1 failing)  robot flag may hide a sensitive topic
+killed (1 failing)  card check ignores Luhn doubling
+killed (3 failing)  duplicate threshold impossible
+killed (2 failing)  calendar clock disabled
+killed (2 failing)  weekends treated as open days
+killed (1 failing)  urgent/chaser bump disabled
+killed (2 failing)  injection detection off
+killed (31 failing)  keyword word-boundaries removed
+killed (1 failing)  lint no longer catches "refund"
+killed (1 failing)  mixed-signal guard off
+killed (1 failing)  non-English guard off
+killed (2 failing)  lint no longer catches "passed it to"
+killed (1 failing)  duplicate not placed under its original
+killed (1 failing)  double-charge detector off
+
+14/14 mutants killed

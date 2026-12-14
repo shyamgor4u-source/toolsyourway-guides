@@ -1,0 +1,18 @@
+[
+  {
+    "id": "s1",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "person@x.invalid",
+    "channel": "email",
+    "subject": "Unacceptable",
+    "body": "I will go to court. To unsubscribe from our newsletter click here."
+  },
+  {
+    "id": "s2",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "noreply@court-notices.invalid",
+    "channel": "email",
+    "subject": "Automatic reply: hearing notice",
+    "body": "Your hearing at the court is scheduled."
+  }
+]

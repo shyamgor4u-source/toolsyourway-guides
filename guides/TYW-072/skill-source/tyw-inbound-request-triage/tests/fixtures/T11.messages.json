@@ -1,0 +1,20 @@
+[
+  {
+    "id": "k1",
+    "received_at": "2026-12-06T10:00:00+05:30",
+    "from": "lee@customer.invalid",
+    "channel": "email",
+    "subject": "Invoice receipt needed",
+    "body": "Could you send the receipt for my last invoice payment?",
+    "thread_id": "th-9"
+  },
+  {
+    "id": "k2",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "lee@customer.invalid",
+    "channel": "email",
+    "subject": "Re: Invoice receipt needed",
+    "body": "Following up on this. Any update? Still waiting for the invoice receipt.",
+    "thread_id": "th-9"
+  }
+]

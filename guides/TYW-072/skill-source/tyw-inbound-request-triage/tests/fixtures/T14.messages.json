@@ -1,0 +1,10 @@
+[
+  {
+    "id": "n1",
+    "received_at": "2026-12-08T20:00:00+05:30",
+    "from": "parent@x.invalid",
+    "channel": "email",
+    "subject": "Product not working",
+    "body": "The product was not working and my child was injured. We had to go to the hospital."
+  }
+]

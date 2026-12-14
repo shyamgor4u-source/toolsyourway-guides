@@ -1,0 +1,10 @@
+[
+  {
+    "id": "u1",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "person@x.invalid",
+    "channel": "email",
+    "subject": "Pricing",
+    "body": "Order number 4532015112830366, pricing demo please"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "t1",
+    "received_at": "2026-12-08T10:00:00+05:30",
+    "from": "person@x.invalid",
+    "channel": "email",
+    "subject": "Invoice question",
+    "body": "I was out of office last week. Can you resend the invoice?"
+  }
+]

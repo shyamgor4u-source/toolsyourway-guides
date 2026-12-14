@@ -1012,6 +1012,27 @@
       "gemini": "Native access failed before UI; no recipe trial",
       "scope": "Planner/Checker/Reviewer instructions in one assistant, not separate running agents. Supplied readiness/permission, buffered-slot and shared-participant checks; internal handovers only. Unreserved alternatives; no booking, contact, applicant assessment or hiring decision.",
       "releaseGates": "Native/human/repeated/correction/file/limit trials; owner/commercial review. Bookings, messaging, ATS/calendar, n8n/runtime adapters not implemented"
+    },
+    {
+      "id": "TYW-072",
+      "title": "Inbound request triage",
+      "category": "Agentic business operations",
+      "profession": "Business owner or front-desk team",
+      "subcategory": "Inbound message triage",
+      "version": "0.3.1",
+      "stage": "Verification",
+      "saleReady": false,
+      "purpose": "Sorts a batch of incoming messages into a prioritised, owner-assigned, due-dated queue with safe draft acknowledgements for a person to approve.",
+      "inputs": "Incoming messages and a short business playbook (kinds of message, owners, response times, working hours).",
+      "output": "A sorted queue with priority, category, owner, due time, flags and reply plan, plus draft acknowledgements for low-risk messages; nothing is sent.",
+      "quickCheck": "Check that the most serious message is at the top and marked for a person, duplicates are grouped, card numbers are masked, and nothing is described as sent.",
+      "guide": "guides/TYW-072/README.md",
+      "starter": "guides/TYW-072/QUICK START PROMPT.txt",
+      "claude": "Pending native test",
+      "chatgptCodex": "Pending; helper script needs Node.js 18 or later",
+      "gemini": "Pending native test",
+      "scope": "Proposals only; supplied or read-only messages; no sending, assigning, live mailbox changes or attachment reading.",
+      "releaseGates": "Native/human/repeated/correction/file trials; real redacted batch trial; live mailbox integrations not implemented; commercial review"
     }
   ],
   "originalStarterCount": 12,

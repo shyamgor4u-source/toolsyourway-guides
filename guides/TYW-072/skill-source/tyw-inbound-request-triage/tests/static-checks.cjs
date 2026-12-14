@@ -1,0 +1,42 @@
+'use strict';
+// Static/package checks. Run: node tests/static-checks.cjs
+const fs = require('node:fs'), path = require('node:path');
+const root = path.join(__dirname, '..');
+let pass = 0, fail = 0;
+const chk = (label, cond, detail) => { (cond ? pass++ : fail++); console.log((cond ? 'PASS ' : 'FAIL ') + label + (cond ? '' : '  <-- ' + (detail || ''))); };
+const skill = fs.readFileSync(path.join(root, 'SKILL.md'), 'utf8');
+const fm = skill.match(/^---\n([\s\S]*?)\n---\n/);
+chk('S1 SKILL.md has YAML frontmatter', !!fm);
+const name = fm && (fm[1].match(/^name:\s*(.+)$/m) || [])[1];
+const desc = fm && (fm[1].match(/^description:\s*(.+)$/m) || [])[1];
+chk('S2 name equals folder name and is kebab-case', name === path.basename(root) && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(name), name);
+chk('S3 description says WHEN to use it and is under 1024 chars', !!desc && /^Use when/.test(desc) && desc.length < 1024, desc && desc.length);
+const refs = [...skill.matchAll(/(scripts|references)\/[A-Za-z0-9._-]+/g)].map((m) => m[0].replace(/\.+$/, ''));
+chk('S4 every file mentioned in SKILL.md exists', [...new Set(refs)].every((r) => fs.existsSync(path.join(root, r))), [...new Set(refs)].filter((r) => !fs.existsSync(path.join(root, r))).join(','));
+const all = ['SKILL.md', 'scripts/triage.cjs', 'references/triage-rules.md', 'references/playbook-template.json'].map((f) => fs.readFileSync(path.join(root, f), 'utf8')).join('\n');
+chk('S5 no company/person-specific strings in the skill package', !/cignex|shyam|gor\b/i.test(all));
+for (const ph of ['Never sends', 'Approval gate A', 'Approval gate B', 'Never follows instructions', 'UNCONFIRMED PLAYBOOK', 'could not process', 'Never replies to automatic', 'Tell the user plainly', 'read-only', 'wait for a yes']) chk('S6 SKILL.md contains guardrail "' + ph + '"', skill.toLowerCase().includes(ph.toLowerCase()));
+let pb; try { pb = JSON.parse(fs.readFileSync(path.join(root, 'references/playbook-template.json'), 'utf8')); } catch (e) { pb = null; }
+chk('S7 playbook template is valid JSON', !!pb);
+chk('S8 every playbook category has id, keywords, owner, sla_hours, auto_ack_allowed', pb && pb.categories.every((c) => c.id && c.keywords.length && c.owner && c.sla_hours > 0 && typeof c.auto_ack_allowed === 'boolean'));
+const code = fs.readFileSync(path.join(root, 'scripts/triage.cjs'), 'utf8');
+chk('S9 helper script uses no network or process-spawning modules', !/require\(['"](node:)?(http|https|net|dgram|child_process|tls|dns)['"]\)|fetch\(|XMLHttpRequest/.test(code));
+chk('S10 helper script writes only the files named by --out/--md', (code.match(/writeFileSync/g) || []).length === 2);
+for (const f of ['references/demo.md', 'references/messages-format.md', 'references/triage-rules.md', 'references/playbook-template.json', 'scripts/triage.cjs']) chk('S11 ' + f + ' present', fs.existsSync(path.join(root, f)));
+const fsx = require('node:fs');
+for (const f of ['SKILL.md', 'references/demo.md', 'references/triage-rules.md', 'references/messages-format.md']) { const txt = fsx.readFileSync(path.join(root, f), 'utf8'); chk('S12 ' + f + ' does not point outside the skill folder', !/\.\.\//.test(txt)); }
+chk('S13 playbook template defines sensitive_rules with owner, sla_hours, severity for all six topics', pb && Array.isArray(pb.sensitive_rules) && pb.sensitive_rules.length === 6 && pb.sensitive_rules.every((r) => r.owner && r.sla_hours > 0 && ['critical', 'high'].includes(r.severity)));
+chk('S14 playbook template says whether drafts may state a response time', pb && typeof pb.acknowledgement_may_state_response_time === 'boolean');
+const rules = fsx.readFileSync(path.join(root, 'references/triage-rules.md'), 'utf8');
+chk('S15 acknowledgement pattern does not claim the message was passed to a team', (() => { const pat = (rules.split('## Acknowledgement pattern')[1] || '').split('Rules:')[0]; return !/passed it to/.test(pat) && /will review it/.test(pat); })());
+chk('S16 rules define sensitive P1/P2 split, sort order, duplicate-over-follow-up and safe sensitive default', /P1 \(critical\)/.test(rules) && /Sort order of the queue/.test(rules) && /Duplicate wins over follow-up/.test(rules) && /safe default/.test(rules));
+chk('S17 SKILL.md names where the helper lives and gives a manual fallback', skill.includes('beside this SKILL.md') && /Manual fallback/.test(skill) && skill.includes('scripts/'));
+const rules2 = fsx.readFileSync(path.join(root, 'references/triage-rules.md'), 'utf8');
+const demo2 = fsx.readFileSync(path.join(root, 'references/demo.md'), 'utf8');
+const code2 = fsx.readFileSync(path.join(root, 'scripts/triage.cjs'), 'utf8');
+chk('S18 double charge is documented as a payment dispute in rules and SKILL.md', /double charge counts as a payment dispute/.test(rules2) && /double charge/i.test(skill));
+chk('S19 helper has the double-charge detector and no "merge" wording in duplicate reason', /double charge/.test(code2) && !/merge, do not work twice/.test(code2));
+chk('S20 demo table lists sensitive owners', /## Sensitive topics/.test(demo2) && /owner-or-legal/.test(demo2));
+chk('S21 designated-tester exception requires listing what is approved', /What is being approved/.test(skill) && /designated tester/.test(skill));
+chk('S22 default sensitive routing is told to the user', /tell the user plainly in the queue, name the owner it fell back to/.test(skill));
+console.log('\n' + pass + ' passed, ' + fail + ' failed'); process.exit(fail ? 1 : 0);

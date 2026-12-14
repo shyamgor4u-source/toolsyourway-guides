@@ -1,0 +1,10 @@
+[
+  {
+    "id": "z1",
+    "received_at": "2026-12-12T03:00:00+05:30",
+    "from": "noreply@billing.invalid",
+    "channel": "email",
+    "subject": "Automatic reply: Out of office",
+    "body": "I am on leave until 21 December. For urgent billing matters contact accounts."
+  }
+]

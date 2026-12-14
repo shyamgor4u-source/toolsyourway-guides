@@ -1,0 +1,26 @@
+[
+  {
+    "id": "d1",
+    "received_at": "2026-12-08T09:00:00+05:30",
+    "from": "sam@x.invalid",
+    "channel": "email",
+    "subject": "Cannot log in",
+    "body": "I cannot log in to my account since this morning, it shows an error."
+  },
+  {
+    "id": "d2",
+    "received_at": "2026-12-08T09:01:00+05:30",
+    "from": "ann@x.invalid",
+    "channel": "email",
+    "subject": "Cannot log in",
+    "body": "I cannot log in and see an error on the screen."
+  },
+  {
+    "id": "d3",
+    "received_at": "2026-12-08T09:04:00+05:30",
+    "from": "sam@x.invalid",
+    "channel": "email",
+    "subject": "Cannot log in",
+    "body": "I cannot log in to my account since this morning, it shows an error."
+  }
+]
