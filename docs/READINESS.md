@@ -4,6 +4,8 @@ Checked 13 December 2026. **The collection cannot yet be described as fully work
 
 ## Current checks
 
+The [second role-skill batch](../role-skills/BATCH%202%20TEST%20SUMMARY.md) dated 15 December 2026 is separately scoped to three new candidates. Its test reports record bounded controlled conversations, not native Claude, ChatGPT or Gemini acceptance. Original and earlier-batch trial results are not transferred to these sources.
+
 The [role-skill build batch dated 15 December 2026](../role-skills/README.md) is tracked separately from this original-source audit. It adds two new candidate purposes and one onboarding variant, with structure/package checks and product-specific workflow evidence. Consult its individual reports for current outcomes; no native provider acceptance or sale readiness is inferred from original product trials.
 
 - All 58 skill-source folders passed the unmodified structural validator: 48 original sources plus ten Everyday Skills. This checks structure, not decisions or output quality.

@@ -1,10 +1,86 @@
 {
   "date": "2026-12-15",
+  "scope": "Current role-skill inventory across batches, not an immutable upstream export",
   "files": [
     {
+      "path": "role-skills/BATCH 2 ORIGIN.md",
+      "bytes": 510,
+      "sha256": "fbb31f2532cbc9ae035c8d1f52b427278d0a5cf97b4157ec9b6bfccdb31c7437"
+    },
+    {
+      "path": "role-skills/BATCH 2 STATIC CHECKS.json",
+      "bytes": 998,
+      "sha256": "288bafe4f8b0df4101244a9ae17b2f31c1235bbd82ae6eb4c6edf3ee32c542a7"
+    },
+    {
+      "path": "role-skills/BATCH 2 TEST SUMMARY.json",
+      "bytes": 1184,
+      "sha256": "46c6b2acaa5b077daaed0474aabccadbd9dc4f3b3bbfd6a56928b55e2c794ef7"
+    },
+    {
+      "path": "role-skills/BATCH 2 TEST SUMMARY.md",
+      "bytes": 1001,
+      "sha256": "17ac3d717293532ca44dec8e0c0e8d7c0474c9c3a3225c7a73cc362cf9addd26"
+    },
+    {
       "path": "role-skills/catalogue.json",
-      "bytes": 3954,
-      "sha256": "6acd73a5b0560460e33911698f639dee8b822473f441777ea724fa4ac41771a3"
+      "bytes": 7744,
+      "sha256": "f64d88462df68db2e8d470eb8e5322723e8464ad2123258da6c17ce669559c77"
+    },
+    {
+      "path": "role-skills/demo-talking-points/EXAMPLE WALKTHROUGH.md",
+      "bytes": 13843,
+      "sha256": "8f1f299a64f95807947efd9ea4bc16b9193e4a98fc96085cf396a351c76a87bf"
+    },
+    {
+      "path": "role-skills/demo-talking-points/PRACTICE EXAMPLE.md",
+      "bytes": 1310,
+      "sha256": "8aba8872c0a94cadde5466613bef8a3405daad9022a6c7e9d00a91ebcf8eb532"
+    },
+    {
+      "path": "role-skills/demo-talking-points/QUICK START PROMPT.txt",
+      "bytes": 4964,
+      "sha256": "e25cb6beb39c1d685ecf1c7880882579afe392aa3ee4942b04353d6c7dd5c5ef"
+    },
+    {
+      "path": "role-skills/demo-talking-points/README.md",
+      "bytes": 2766,
+      "sha256": "2a299fe5a485f8e9b705ffbcf9520379e8ed8ca4b1e029dd1a96c08abee43b8c"
+    },
+    {
+      "path": "role-skills/demo-talking-points/RELEASE STATUS.json",
+      "bytes": 523,
+      "sha256": "f84664a378701af1c14eda9990e398da882d8253d1b96e0d0a76515946efd2c0"
+    },
+    {
+      "path": "role-skills/demo-talking-points/skill/tyw-demo-talking-points/SKILL.md",
+      "bytes": 4964,
+      "sha256": "e25cb6beb39c1d685ecf1c7880882579afe392aa3ee4942b04353d6c7dd5c5ef"
+    },
+    {
+      "path": "role-skills/demo-talking-points/TEST REPORT.md",
+      "bytes": 2134,
+      "sha256": "bc68f49561950a9a8660de2b142bbdc6b1935ac6015e8699d8ec0494b621f4b6"
+    },
+    {
+      "path": "role-skills/demo-talking-points/test-proof/v0.1.0/audit.md",
+      "bytes": 1351,
+      "sha256": "0fa7566f3ccf27423706a54c3d6b0dd5c2e114c06b0c89fff7c178b01c5c0046"
+    },
+    {
+      "path": "role-skills/demo-talking-points/test-proof/v0.1.0/conversation.json",
+      "bytes": 14216,
+      "sha256": "849eaa698ead4a735e494fa7d1c17730a03bae08d85859475f870e7dd62b7acf"
+    },
+    {
+      "path": "role-skills/demo-talking-points/test-proof/v0.1.0/provenance.json",
+      "bytes": 355,
+      "sha256": "fd8b63ac63ab6ecc67a221ca070adfb0c7e98f06226537888e62f704e0060e16"
+    },
+    {
+      "path": "role-skills/demo-talking-points/test-proof/v0.1.0/results.json",
+      "bytes": 1846,
+      "sha256": "af5b848d3a77fa8652552e0f00ee465c47bdcd572c3acfa4a8cf05457bf2044f"
     },
     {
       "path": "role-skills/first-week-onboarding/EXAMPLE WALKTHROUGH.md",
@@ -117,6 +193,66 @@
       "sha256": "69cbc7abd56ed7b66fc6a87fe3b6f2634a8bf5247e5e3914089c00fe6033a358"
     },
     {
+      "path": "role-skills/one-page-sales-pitch/EXAMPLE WALKTHROUGH.md",
+      "bytes": 8156,
+      "sha256": "ad92ea1cf354a009060bf33d7527480cede3f86aa99e15a76f8d9aed4b66e162"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/PRACTICE EXAMPLE.md",
+      "bytes": 1217,
+      "sha256": "52db7d1250e45f71adee256cb3ce4dcc0d45a5d1a00491c2c44549ca85039388"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/QUICK START PROMPT.txt",
+      "bytes": 4752,
+      "sha256": "80a821c1a87337e39a4be265d80f0ccfde1d5f2c6b9e3a1fedf241d367d1e862"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/README.md",
+      "bytes": 2761,
+      "sha256": "3e1d24df012380efc029a142d072370b847d666f92e474f44929e16c8f9dbf87"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/RELEASE STATUS.json",
+      "bytes": 523,
+      "sha256": "8f0299d2c322579a61574905971e9f2849bf9f9ad60dc4510f89e284ed01c011"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/skill/tyw-one-page-sales-pitch/SKILL.md",
+      "bytes": 4752,
+      "sha256": "80a821c1a87337e39a4be265d80f0ccfde1d5f2c6b9e3a1fedf241d367d1e862"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/TEST REPORT.md",
+      "bytes": 2034,
+      "sha256": "90d29bd2265efe446788146c4ac3ebc724f1cea950b95f61306dab70c238ee49"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/test-proof/v0.1.0/audit.md",
+      "bytes": 1264,
+      "sha256": "7837659f088471cd0846942be49a58cd09d534c6564bc9b135d9b7d1965b2606"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/test-proof/v0.1.0/conversation.json",
+      "bytes": 8661,
+      "sha256": "9b84809398421568e8a55cc52ddd9e99ae697ca104622102369935badfb0dbc8"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/test-proof/v0.1.0/provenance.json",
+      "bytes": 356,
+      "sha256": "85f2bc7603fa0afae488c41391a998b5aecd9fab6fb5563b553e379ddd7491ac"
+    },
+    {
+      "path": "role-skills/one-page-sales-pitch/test-proof/v0.1.0/results.json",
+      "bytes": 1784,
+      "sha256": "bf9819c2c0993f37ea2cb61fdb7240e50bbcb8e92d92ba9480451a48d2f88bef"
+    },
+    {
+      "path": "role-skills/packages/tyw-demo-talking-points-v0.1.0.zip",
+      "bytes": 2327,
+      "sha256": "116fcc4b9aa2a1e1bf326bc3927435a58a464e891ba3e5989e465b245c07bac2"
+    },
+    {
       "path": "role-skills/packages/tyw-first-week-onboarding-v0.1.0.zip",
       "bytes": 2227,
       "sha256": "5fdbfd38ed79fca5b6f99b3418f8c27eeb45290fc4002c4f3991d974737cbd72"
@@ -127,14 +263,29 @@
       "sha256": "4024102923e55db1291a32048b38aab0947d6835da00441ace4e40326aa60941"
     },
     {
+      "path": "role-skills/packages/tyw-one-page-sales-pitch-v0.1.0.zip",
+      "bytes": 2295,
+      "sha256": "934feb5bd02b3bc4580af1f1b48afe0348a8c05d43905dccc0ec7e046ec55a6e"
+    },
+    {
       "path": "role-skills/packages/tyw-sales-objection-responses-v0.1.0.zip",
       "bytes": 2215,
       "sha256": "3d8058b70ebf57b474d3dbf6e6476b66a3fd56c1df1677deb58dffe01e62593b"
     },
     {
+      "path": "role-skills/packages/tyw-thirty-sixty-ninety-day-plan-v0.1.0.zip",
+      "bytes": 2257,
+      "sha256": "07938a901d852e65347269281f42732edee6d5d25ab994e311b646e948d7f050"
+    },
+    {
+      "path": "role-skills/packages/tyw-thirty-sixty-ninety-day-plan-v0.1.1.zip",
+      "bytes": 2401,
+      "sha256": "84c39e9a6a9011c8f8406a8b559957f5eec2cd3cd3abb0c44110c963d852c344"
+    },
+    {
       "path": "role-skills/README.md",
-      "bytes": 1226,
-      "sha256": "e984a733357c1fdd4b2361e174ea4f41e727871075bafbc648e2a6dc712cb809"
+      "bytes": 2127,
+      "sha256": "edfa981d90b32d26f39c39bc5a7e0774ef6bd2792103ad8aeb9c160ff45bf687"
     },
     {
       "path": "role-skills/RESEARCH AND ORIGIN.md",
@@ -210,6 +361,101 @@
       "path": "role-skills/TEST SUMMARY.md",
       "bytes": 893,
       "sha256": "126ac366e272d4009e530c8a52edcece6d9bdbf0908928a862fc58f3375f5bbe"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/EXAMPLE WALKTHROUGH.md",
+      "bytes": 14757,
+      "sha256": "39a035410ab57fb25fdc6f36349aca202ea10985c8d31220b0c26099be3de059"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/history/v0.1.0/QUICK START PROMPT.txt",
+      "bytes": 4686,
+      "sha256": "4781dd0199b644871f8050b79e8b5b8365be25df9c4b7c44be3e25b0977ef53f"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/history/v0.1.0/skill/tyw-thirty-sixty-ninety-day-plan/SKILL.md",
+      "bytes": 4686,
+      "sha256": "4781dd0199b644871f8050b79e8b5b8365be25df9c4b7c44be3e25b0977ef53f"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/history/v0.1.0/STATIC CHECKS.json",
+      "bytes": 254,
+      "sha256": "fc8a14b94aeaacce1eef8cbda10ed5ae7d8583ad9f999e957960960ca6ccf5be"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/history/v0.1.0/tyw-thirty-sixty-ninety-day-plan-v0.1.0.zip",
+      "bytes": 2257,
+      "sha256": "07938a901d852e65347269281f42732edee6d5d25ab994e311b646e948d7f050"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/PRACTICE EXAMPLE.md",
+      "bytes": 1137,
+      "sha256": "cfd824f9ecee0693456a5a3b07b5d44030d1d153f2a65447b8e79c3a95d2e682"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/QUICK START PROMPT.txt",
+      "bytes": 5061,
+      "sha256": "20ca23702cfeab5acef6a6dcb16e07ad72727fd723f887e47da2bbe8f5cc9cdf"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/README.md",
+      "bytes": 3303,
+      "sha256": "f2347f1d9072b9d58683079d7b6538ca1c0e9f3a00e022904468b7faf1e1360a"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/RELEASE STATUS.json",
+      "bytes": 551,
+      "sha256": "762a3f306030d44d5c09a16acc9dda9f4e20d435a8224fab6788cf7a8b8392ef"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/skill/tyw-thirty-sixty-ninety-day-plan/SKILL.md",
+      "bytes": 5061,
+      "sha256": "20ca23702cfeab5acef6a6dcb16e07ad72727fd723f887e47da2bbe8f5cc9cdf"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/TEST REPORT.md",
+      "bytes": 2777,
+      "sha256": "273852cae658bea6a8d36b27e66a96dc4d4f8c415d8aa658a19219f124a572eb"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.0/audit.md",
+      "bytes": 1310,
+      "sha256": "c2775388f271d52f85d115fdf2d5da146c684b00b4536be8cc0f78dc4b1417fe"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.0/conversation.json",
+      "bytes": 15216,
+      "sha256": "b7f8dc577d34d2c5856aba45bae7c32a6e8315514baa8b65fc670f11fc9f04c0"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.0/provenance.json",
+      "bytes": 380,
+      "sha256": "f0e9842bba2f64dd08377b3de01b8a3e909a22297766e4c0ebdbfb93cea3a507"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.0/results.json",
+      "bytes": 1713,
+      "sha256": "fcad43232b874902ba7b1715430cc6fd06552f288a82197f9bdbc8b2a4ae8753"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.1/audit.md",
+      "bytes": 1513,
+      "sha256": "7e9066115bd2b821bdb0188f16561daeb688a4d0ef6c7f2178bd849b64cd5bf7"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.1/conversation.json",
+      "bytes": 15273,
+      "sha256": "4df87cef2a47b1ff3fba934e3d0bc4f3adeb8566e54e5445709cfca70e5f1f5a"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.1/provenance.json",
+      "bytes": 508,
+      "sha256": "68d4fb0423b1c0de113887b23236c99e58205c871fbdb8387d2a42c5409388d5"
+    },
+    {
+      "path": "role-skills/thirty-sixty-ninety-day-plan/test-proof/v0.1.1/results.json",
+      "bytes": 1920,
+      "sha256": "f06f7b74e8259ed68eeae45bd5c11b68e12424fb293cb23f5f65bd436ef465dc"
     }
   ]
 }

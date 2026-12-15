@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-15",
+  "currentRoleInventoryFingerprints": 91,
+  "currentStarterHashes": "3 match actual tested source",
+  "actualCurrentFinals": 3,
+  "retainedEarlierPlanCases": 1,
+  "relativeGuideLinks": "passed",
+  "limits": "Integrity checks are not native provider acceptance or behavioral reliability tests."
+}

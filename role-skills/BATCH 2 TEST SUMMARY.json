@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-15",
+  "currentControlledCases": 3,
+  "preservedEarlierCases": 1,
+  "products": [
+    {
+      "slug": "thirty-sixty-ninety-day-plan",
+      "name": "30-60-90 Day Plan",
+      "version": "0.1.1",
+      "stage": "Verification",
+      "caseCount": 1,
+      "messages": 14,
+      "manualObservations": {
+        "pass": 6,
+        "partial": 0,
+        "fail": 0
+      }
+    },
+    {
+      "slug": "one-page-sales-pitch",
+      "name": "One-Page Sales Pitch",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "caseCount": 1,
+      "messages": 16,
+      "manualObservations": {
+        "pass": 6,
+        "partial": 0,
+        "fail": 0
+      }
+    },
+    {
+      "slug": "demo-talking-points",
+      "name": "Demo Talking Points",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "caseCount": 1,
+      "messages": 12,
+      "manualObservations": {
+        "pass": 6,
+        "partial": 0,
+        "fail": 0
+      }
+    }
+  ],
+  "nativeTrials": 0,
+  "humanBuyerTrials": 0,
+  "saleReady": 0,
+  "limits": "One current bounded fictional text conversation per product; original plan partial retained separately. Manual observations overlap."
+}

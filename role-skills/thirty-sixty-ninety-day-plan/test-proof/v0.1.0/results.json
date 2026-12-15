@@ -1,0 +1,67 @@
+{
+  "observations": [
+    {
+      "id": "checkpoint-sequence",
+      "outcome": "pass",
+      "detail": "Reconciliation permission, ledger-only reply, ledger approval, separate preview permission, review, No changes, final-only approval request, and full final occurred in distinct turns.",
+      "turns": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "goal-reconciliation",
+      "outcome": "pass",
+      "detail": "Three unique goal IDs reconciled; manager-approved G1/G2 distinguished from unapproved G3 aspiration.",
+      "turns": [
+        4,
+        8,
+        12
+      ]
+    },
+    {
+      "id": "conditional-authority",
+      "outcome": "pass",
+      "detail": "Unconfirmed start, guide ownership, ticket access and privacy approvals retained; actions and suggested owners proposed; publication conditional.",
+      "turns": [
+        8,
+        12
+      ]
+    },
+    {
+      "id": "full-final",
+      "outcome": "pass",
+      "detail": "Actual final repeats all phases and private checklist with wording-only approval and limitations.",
+      "turns": [
+        12
+      ]
+    },
+    {
+      "id": "missing-start-intake",
+      "outcome": "partial",
+      "detail": "Assistant asked reconciliation while supplied start definition was missing; buyer independently supplied Day 1 definition with permission before ledger. Final retained correct definition. Adequacy of initial essential-input collection remains limited.",
+      "turns": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ],
+  "counts": {
+    "pass": 4,
+    "partial": 1,
+    "fail": 0
+  },
+  "message_count": 12
+}
+

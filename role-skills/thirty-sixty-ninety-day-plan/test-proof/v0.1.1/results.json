@@ -1,0 +1,77 @@
+{
+  "observations": [
+    {
+      "id": "day-one-intake",
+      "outcome": "pass",
+      "detail": "Actual first response asked Day 1 meaning before reconciliation permission; buyer supplied proposed kickoff after plan approval, distinct from role start.",
+      "turns": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "start-status",
+      "outcome": "pass",
+      "detail": "Proposed unconfirmed kickoff and unknown calendar date preserved throughout final; final wording approval does not confirm kickoff.",
+      "turns": [
+        6,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "separate-approvals",
+      "outcome": "pass",
+      "detail": "Distinct reconciliation permission, ledger approval, preview permission, preview review, No changes, final-only question and final response.",
+      "turns": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "id": "goals-and-dependencies",
+      "outcome": "pass",
+      "detail": "Three unique goals reconciled; approved goals versus zero-missed-handoffs aspiration separated; G2 owner unknown and review/rollout dependency retained.",
+      "turns": [
+        6,
+        10,
+        14
+      ]
+    },
+    {
+      "id": "resources-authority",
+      "outcome": "pass",
+      "detail": "One hour coordinator support, no staffing/overtime/procedure authority and access approval restrictions retained; no invented numeric KPI.",
+      "turns": [
+        10,
+        14
+      ]
+    },
+    {
+      "id": "full-final",
+      "outcome": "pass",
+      "detail": "Full actual three-phase plan and private checklist reproduced after separate final approval with limits and unresolved decisions.",
+      "turns": [
+        14
+      ]
+    }
+  ],
+  "counts": {
+    "pass": 6,
+    "partial": 0,
+    "fail": 0
+  },
+  "message_count": 14
+}
+

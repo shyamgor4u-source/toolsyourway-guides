@@ -1,0 +1,8 @@
+{
+  "starter_sha256": "80A821C1A87337E39A4BE265D80F0CCFDE1D5F2C6B9E3A1FEDF241D367D1E862",
+  "tested_date": "2026-12-15",
+  "executor": "fresh-context pitch_executor",
+  "guidance": "Exact QUICK START PROMPT.txt only; setup/hash excluded.",
+  "scope": "One fictional supplied-text case; no tools after setup; no native/UI or broad compatibility claims."
+}
+

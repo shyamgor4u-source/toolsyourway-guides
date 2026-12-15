@@ -1,7 +1,7 @@
 {
   "date": "2026-12-15",
-  "count": 3,
-  "scope": "Two new candidate purposes plus a separate onboarding variant; no original recipe completion or sale-ready count change",
+  "count": 6,
+  "scope": "Role-skill development candidates and variants; no original recipe completion or sale-ready count change",
   "products": [
     {
       "slug": "first-week-onboarding",
@@ -71,6 +71,78 @@
           "fail": 0
         }
       }
+    },
+    {
+      "slug": "thirty-sixty-ninety-day-plan",
+      "name": "30-60-90 Day Plan",
+      "skill": "tyw-thirty-sixty-ninety-day-plan",
+      "category": "HR / Employee development",
+      "purpose": "Turn approved role goals into a proposed 30-60-90 day plan with owners, dependencies and review gaps.",
+      "inputs": "One pseudonymous employee and role; the supplied goals and source labels; what day 1 means and whether the start is confirmed, proposed or unknown; intended audience; approved constraints, responsibilities, available resources, measures/baselines/targets and review owners. Ask for missing scope essentials; individual unknowns remain gaps.",
+      "quick": "Every goal remains traceable, the unknown start stays unknown, G2 remains conditional and no invented numerical target or commitment appears.",
+      "related": "A distinct longer-horizon planning variant; First Week Onboarding and TYW-071 remain separate",
+      "version": "0.1.1",
+      "stage": "Verification",
+      "saleReady": false,
+      "nativeAcceptance": "Unverified",
+      "behavioralTest": {
+        "caseCount": 1,
+        "messages": 14,
+        "manualObservations": {
+          "pass": 6,
+          "partial": 0,
+          "fail": 0
+        }
+      },
+      "batch": 2
+    },
+    {
+      "slug": "one-page-sales-pitch",
+      "name": "One-Page Sales Pitch",
+      "skill": "tyw-one-page-sales-pitch",
+      "category": "Sales / Sales collateral",
+      "purpose": "Turn approved product facts into a concise buyer-specific sales pitch for human review.",
+      "inputs": "Product/service name, intended buyer and their supplied needs, purpose/channel, labelled approved facts and claim limitations, approved offer/pricing facts if included, tone and desired call to action. Ask what sender/company identity is explicitly approved and whether any recipient-facing contact restrictions apply. Ask as-of date/timezone if expiry matters.",
+      "quick": "Pitch uses only notes/tag filtering, excludes 50% savings and CRM claims, has a proposed CTA and never claims a PDF or actual page count was produced.",
+      "related": "New collateral skill; distinct from Sales Objection Responses and TYW-025 follow-up drafts",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "saleReady": false,
+      "nativeAcceptance": "Unverified",
+      "behavioralTest": {
+        "caseCount": 1,
+        "messages": 16,
+        "manualObservations": {
+          "pass": 6,
+          "partial": 0,
+          "fail": 0
+        }
+      },
+      "batch": 2
+    },
+    {
+      "slug": "demo-talking-points",
+      "name": "Demo Talking Points",
+      "skill": "tyw-demo-talking-points",
+      "category": "Sales / Product demonstrations",
+      "purpose": "Prepare a demo talk track from buyer needs and capabilities that are actually approved to show.",
+      "inputs": "One product, intended audience, supplied buyer needs, desired outcome and duration if relevant, approved demo capabilities and limitations, environment status with supporting evidence, any supplied sequence/dependencies, approved next step and tone. Ask which features are verified available versus proposed, simulated, unknown or unavailable.",
+      "quick": "CRM sync is never shown/promised, offline sample is not called live production, environment readiness remains unverified and pacing stays an estimate.",
+      "related": "New demo-preparation skill; no media generation or live demo execution",
+      "version": "0.1.0",
+      "stage": "Verification",
+      "saleReady": false,
+      "nativeAcceptance": "Unverified",
+      "behavioralTest": {
+        "caseCount": 1,
+        "messages": 12,
+        "manualObservations": {
+          "pass": 6,
+          "partial": 0,
+          "fail": 0
+        }
+      },
+      "batch": 2
     }
   ]
 }

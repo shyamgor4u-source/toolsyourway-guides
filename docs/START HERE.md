@@ -1,5 +1,7 @@
 # Start here — one skill at a time
 
+The [second role-skill batch](../role-skills/README.md#batch-2---15-december-2026) adds phased role planning, a text sales pitch and demo preparation. Open a product guide first; each has its own complete starter, practice and test evidence.
+
 For the first Recruitment/HR/Sales build batch, open [the role-skill guides](../role-skills/README.md). Follow their extra evidence-ledger approval and separate preview-permission steps. Their test reports distinguish controlled text behavior from native installation.
 
 Prefer a printable guide? [Open the installation PDF](../output/pdf/ToolsYourWay_User_Installation_Guide.pdf) for Claude, ChatGPT and Gemini. It includes practice examples and clearly separates documented setup from observed product testing.

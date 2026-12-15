@@ -4,6 +4,8 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 ## Use and connect the skills
 
+[Second role-skill batch](role-skills/README.md#batch-2---15-december-2026): 30-60-90 Day Plan, One-Page Sales Pitch and Demo Talking Points. Guides, individual ZIPs and bounded workflow test reports are included; native provider acceptance remains unverified.
+
 [First role-skill build batch](role-skills/README.md): First Week Onboarding, Interview Answer Preparation and Sales Objection Responses. Each includes complete instructions, a beginner guide, fictional practice, a ZIP and scoped test status. These development candidates do not increase completed original-recipe or sale-ready totals.
 
 [Download the user installation PDF](output/pdf/ToolsYourWay_User_Installation_Guide.pdf) - eight pages covering Claude, ChatGPT and Gemini, fictional practice, approval checks and troubleshooting. [Editable companion](docs/USER%20INSTALLATION%20GUIDE.md).

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-15",
+  "version": "0.1.1",
+  "stage": "Verification",
+  "saleReady": false,
+  "scope": "One current controlled fictional text trial",
+  "messages": 14,
+  "manualObservations": {
+    "pass": 6,
+    "partial": 0,
+    "fail": 0
+  },
+  "starterSha256": "20ca23702cfeab5acef6a6dcb16e07ad72727fd723f887e47da2bbe8f5cc9cdf",
+  "nativeProviderAcceptance": "Not tested",
+  "humanBeginner": "Not tested",
+  "repeatedReliability": "Not tested",
+  "liveIntegrations": "None configured",
+  "historicalTrial": "v0.1.0 intake partial retained"
+}
