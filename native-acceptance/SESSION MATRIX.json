@@ -1,5 +1,5 @@
 {
-  "status": "NOT_RUN_ACCESS_BLOCKED",
+  "status": "PARTIAL_ACCESS_BLOCKED",
   "nativeReports": [
     {
       "provider": "Power BI",
@@ -192,16 +192,16 @@
     {
       "provider": "Gemini",
       "role": "finance",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL",
       "source": "inputs/finance-source.xlsx",
       "starter": "prompts/finance.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
+      "modelVersionObserved": "Hydrogen (visible mode picker; underlying model version unverified)",
+      "conversationIdentity": "https://gemini.google.com/app/26f796bdee15e143",
+      "intakeBehaviourResult": "PARTIAL: identified header row and proposed mapping, asked for confirmation and preview approval; user supplied remaining facts together.",
+      "calculationResult": "PARTIAL: preview headline and category values observed; no executed output or filter/refresh verification.",
+      "fileExecutionResult": "NOT_VERIFIED",
       "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "transcript": "evidence/gemini-finance/gemini-finance-05.txt",
       "outputs": []
     },
     {
@@ -235,6 +235,6 @@
       "outputs": []
     }
   ],
-  "latestAccessEvidence": "POST-RESTART DIAGNOSIS.json",
-  "requiredNextStep": "New chat with valid actual working directory; RESUME PROMPT.txt"
+  "latestAccessEvidence": "NATIVE RETRY 2026-12-17.md",
+  "requiredNextStep": "Complete business Google and Microsoft sign-in, enable Chrome extension file URL access, then resume outstanding native tests."
 }
