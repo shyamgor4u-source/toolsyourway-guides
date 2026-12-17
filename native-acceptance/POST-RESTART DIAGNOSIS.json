@@ -1,0 +1,52 @@
+{
+  "dateLocal": "2026-12-17",
+  "trigger": "User confirmed Codex was restarted and requested a retry",
+  "nativeReportsCreated": 0,
+  "assistantTrialsRun": 0,
+  "observations": [
+    {
+      "check": "cua.getState after restart",
+      "status": "ERROR",
+      "message": "failed to start helper: The directory name is invalid. (os error 267)"
+    },
+    {
+      "check": "node_repl import @oai/sky after restart",
+      "status": "ERROR",
+      "message": "failed to start helper: The directory name is invalid. (os error 267)"
+    },
+    {
+      "check": "Attached worktree discovery",
+      "status": "ATTACHED",
+      "workspaceRoot": "C:\\Users\\Shyam\\.codex\\worktrees\\native-acceptance\\toolsyourway-guides"
+    },
+    {
+      "check": "Read current chat metadata",
+      "observedCwd": "D:\\AI & Automation skills"
+    },
+    {
+      "check": "Filesystem volume/root checks",
+      "observedLocalDriveLetters": [
+        "C",
+        "E"
+      ],
+      "DDriveRootExists": false,
+      "oldWorkspaceExists": false,
+      "attachedCheckoutExists": true
+    },
+    {
+      "check": "Ordinary read-only command using the default chat directory",
+      "status": "PROCESS_CREATION_FAILED",
+      "message": "Failed to create unified exec process: The directory name is invalid. (os error 267)"
+    },
+    {
+      "check": "Same shell with an explicit valid checkout working directory",
+      "status": "SUCCESS",
+      "observedGitHead": "fc1b4254be0b0f90715633c3e305eff8aa3e5f39",
+      "workingTreeClean": true
+    }
+  ],
+  "conclusion": "The existing chat still has an invalid default execution directory on absent drive D. Attaching a worktree and restarting did not change that chat setting. Native helper startup remains blocked before account/page access.",
+  "resolutionRequired": "Start a new Codex chat with the valid C: checkout as its actual working directory, verify default command startup and retry native helper inventory.",
+  "caveat": "A valid execution directory must be confirmed first; additional app/account blockers can only be assessed after native helper startup succeeds.",
+  "status": "NOT_RUN_ACCESS_BLOCKED"
+}

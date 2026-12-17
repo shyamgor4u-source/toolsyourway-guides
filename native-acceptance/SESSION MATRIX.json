@@ -234,5 +234,7 @@
       "transcript": null,
       "outputs": []
     }
-  ]
+  ],
+  "latestAccessEvidence": "POST-RESTART DIAGNOSIS.json",
+  "requiredNextStep": "New chat with valid actual working directory; RESUME PROMPT.txt"
 }

@@ -1,0 +1,7 @@
+Continue the existing ToolsYourWay native acceptance task in this checkout: C:\Users\Shyam\.codex\worktrees\native-acceptance\toolsyourway-guides
+
+Read native-acceptance/README.md, native-acceptance/POST-RESTART DIAGNOSIS.json and native-acceptance/SESSION MATRIX.json. Confirm this NEW chat's actual working directory is this C: checkout, not the absent D: project folder, and retry supported local browser/app access.
+
+Build private native Power BI and Looker Studio reports for finance, marketing and sales using the approved ivory/navy designs and the fictional inputs, measures and guides already in this repository. Test the skill in actual Claude, ChatGPT and Gemini sessions, preserving real outputs/transcripts, and upload guides and observed test reports to https://github.com/shyamgor4u-source/toolsyourway-guides.
+
+The current six Excel dashboards already have bounded local calculation tests. They are not evidence of native BI or assistant acceptance. No native report or assistant trial has been completed. Keep failures and untested steps explicit. Read the visible account/workspace before native writes, use the existing ToolsYourWay Google-account preference where it matches, and ask only for genuinely missing account/destination decisions. Do not publish publicly or upload real buyer data.

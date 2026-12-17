@@ -2,7 +2,7 @@
 
 ## Restore access first
 
-Restart Codex and resume this chat with the attached checkout. Run a fresh supported local browser/app inventory. If helper startup still fails before inventory, stop native actions and record the exact error. Do not substitute a cloud browser, extract sessions/credentials, or represent offline files as saved native reports.
+Start a new Codex chat with the valid C: checkout as its actual working folder; use RESUME PROMPT.txt. Confirm the task default directory is valid before running a fresh supported local browser/app inventory. Attaching a worktree did not change the old chat execution directory. If helper startup still fails before inventory, stop native actions and record the exact error. Do not substitute a cloud browser, extract sessions/credentials, or represent offline files as saved native reports.
 
 ## Observe the destination
 
