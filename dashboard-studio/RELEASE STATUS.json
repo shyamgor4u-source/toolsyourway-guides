@@ -1,0 +1,17 @@
+{
+  "version": "0.1.0-design-review",
+  "date": "2026-12-17",
+  "stage": "Awaiting user design approval",
+  "saleReady": false,
+  "customConcepts": 30,
+  "publishedExamples": 30,
+  "platforms": [
+    "Power BI",
+    "Looker Studio",
+    "Excel"
+  ],
+  "powerPointRoute": "Follows approved design system; no native output built",
+  "nativeDashboardsBuilt": 0,
+  "browserGalleryTests": "15 passed",
+  "assistantIntakeBehavior": "Untested"
+}

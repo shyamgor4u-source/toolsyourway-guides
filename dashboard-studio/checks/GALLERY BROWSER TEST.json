@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "scope": "Isolated headless Chromium testing of locally authored gallery only, not BI provider acceptance",
+  "checks": [
+    {
+      "name": "30 concept cards initially rendered",
+      "passed": true
+    },
+    {
+      "name": "Power BI filter shows 10",
+      "passed": true
+    },
+    {
+      "name": "Looker Studio filter shows 10",
+      "passed": true
+    },
+    {
+      "name": "Excel filter shows 10",
+      "passed": true
+    },
+    {
+      "name": "Dark search returns control concepts",
+      "passed": true
+    },
+    {
+      "name": "Company preview changes SVG text",
+      "passed": true
+    },
+    {
+      "name": "Inspect concept opens modal",
+      "passed": true
+    },
+    {
+      "name": "Escape closes modal",
+      "passed": true
+    },
+    {
+      "name": "Shortlisted filter shows one selected concept",
+      "passed": true
+    },
+    {
+      "name": "Export contains selection and does not imply approval",
+      "passed": true
+    },
+    {
+      "name": "Reset clears selection and restores all cards",
+      "passed": true
+    },
+    {
+      "name": "Local PNG logo appears in SVG preview",
+      "passed": true
+    },
+    {
+      "name": "Remove logo restores placeholder",
+      "passed": true
+    },
+    {
+      "name": "Mobile gallery avoids body horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "No browser JavaScript errors",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "passed": true,
+  "nativeProviderTests": 0
+}

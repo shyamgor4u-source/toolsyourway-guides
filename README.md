@@ -4,6 +4,8 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 ## Use and connect the skills
 
+[Excel Dashboard Studio - separate design-review release](dashboard-studio/README.md): 30 original concepts, 30 published references, a brand-preview gallery and a guided brief for Excel, Power BI, Looker Studio and PowerPoint. Awaiting design approval; native dashboard generation is pending.
+
 [Second role-skill batch](role-skills/README.md#batch-2---15-december-2026): 30-60-90 Day Plan, One-Page Sales Pitch and Demo Talking Points. Guides, individual ZIPs and bounded workflow test reports are included; native provider acceptance remains unverified.
 
 [First role-skill build batch](role-skills/README.md): First Week Onboarding, Interview Answer Preparation and Sales Objection Responses. Each includes complete instructions, a beginner guide, fictional practice, a ZIP and scoped test status. These development candidates do not increase completed original-recipe or sale-ready totals.

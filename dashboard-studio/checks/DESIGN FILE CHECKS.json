@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-17",
+  "concepts": 30,
+  "platformCounts": {
+    "Power BI": 10,
+    "Looker Studio": 10,
+    "Excel": 10
+  },
+  "realExamples": 30,
+  "pdfs": [
+    {
+      "platform": "Power BI",
+      "pages": 10,
+      "file": "output\\pdf\\PB-10-UI-Concepts.pdf",
+      "sha256": "2d7b0b74b820cb8f45ddf97eac481bdf8ef2a1ca9ae4c24b63e9cdb2b16e7f6a"
+    },
+    {
+      "platform": "Looker Studio",
+      "pages": 10,
+      "file": "output\\pdf\\LS-10-UI-Concepts.pdf",
+      "sha256": "95f920cfbbefa106e1f94e44b92327bb3031f90e43a61da9ec0c2bb9f889b3dd"
+    },
+    {
+      "platform": "Excel",
+      "pages": 10,
+      "file": "output\\pdf\\XL-10-UI-Concepts.pdf",
+      "sha256": "d3c3b370e8209476ecfcbd9240c7c6757e36bd7b05a556c0d204f813129ae101"
+    }
+  ],
+  "nativeReportsCreated": 0,
+  "nativeScreenshots": 0,
+  "visualReview": "All design contact sheets inspected; corrected header/matrix defects; representative full pages and desktop/mobile gallery renders inspected.",
+  "approval": "Pending user choice"
+}

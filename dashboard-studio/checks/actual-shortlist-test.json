@@ -1,0 +1,15 @@
+{
+  "product": "ToolsYourWay Excel Dashboard Studio",
+  "version": "0.1.0-design-review",
+  "companyName": "Tools Your Way",
+  "logoFileName": null,
+  "approvalStatus": "Shortlist only; no implementation or publication approval",
+  "selected": [
+    {
+      "id": "PB-01",
+      "platform": "Power BI",
+      "name": "Executive Cobalt",
+      "referenceUrl": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-customer-profitability"
+    }
+  ]
+}
