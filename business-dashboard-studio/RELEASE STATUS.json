@@ -1,0 +1,45 @@
+{
+  "product": "Business Dashboard Studio",
+  "version": "0.1.0-candidate",
+  "date": "2026-12-17",
+  "roles": [
+    "finance",
+    "marketing",
+    "sales"
+  ],
+  "designs": [
+    "ivory",
+    "navy"
+  ],
+  "excelDashboardsBuilt": 6,
+  "sourceFixtures": 43,
+  "validSourceFilesBuiltIntoDashboards": 22,
+  "customRebuilds": 1,
+  "savedDashboardFilesTested": 29,
+  "engine": "@oai/artifact-tool, independent Python/openpyxl source calculations",
+  "nativeExcelTested": false,
+  "nativePowerBIReportCreated": false,
+  "nativeLookerStudioReportCreated": false,
+  "nativeAssistantTrials": {
+    "Claude": false,
+    "ChatGPT": false,
+    "Gemini": false
+  },
+  "saleReady": false,
+  "nativeBlocker": "cua.getState failed: directory name is invalid (os error 267)",
+  "limits": {
+    "rows": 500,
+    "categories": 5,
+    "months": 12,
+    "categoryDisplayCharacters": 24,
+    "templateSampleCategoryCount": 3,
+    "templateSampleMonthWindow": 3
+  },
+  "refresh": "Manual replacement; rebuild for changed layout/categories/calendar span",
+  "remaining": [
+    "Native Excel open, chart interaction, print and logo acceptance",
+    "Create/save/reopen native Power BI report and test measures/filters/refresh",
+    "Create/save/reopen native Looker report and test fields/controls/refresh",
+    "Claude/ChatGPT/Gemini conversation trials and beginner buyer acceptance"
+  ]
+}

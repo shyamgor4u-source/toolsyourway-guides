@@ -1,0 +1,360 @@
+{
+  "role": "finance",
+  "rows": [
+    {
+      "Date": "2026-01-01",
+      "Account": "Services",
+      "Revenue": 10100,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-01-01",
+      "Account": "Services",
+      "Revenue": 10100,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-01-01",
+      "Account": "Services",
+      "Revenue": 10100,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-02-01",
+      "Account": "Services",
+      "Revenue": 10200,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-02-01",
+      "Account": "Services",
+      "Revenue": 10200,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-02-01",
+      "Account": "Services",
+      "Revenue": 10200,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-03-01",
+      "Account": "Services",
+      "Revenue": 10300,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-03-01",
+      "Account": "Services",
+      "Revenue": 10300,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-03-01",
+      "Account": "Services",
+      "Revenue": 10300,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-04-01",
+      "Account": "Services",
+      "Revenue": 10400,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-04-01",
+      "Account": "Services",
+      "Revenue": 10400,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-04-01",
+      "Account": "Services",
+      "Revenue": 10400,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-05-01",
+      "Account": "Services",
+      "Revenue": 10500,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-05-01",
+      "Account": "Services",
+      "Revenue": 10500,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-05-01",
+      "Account": "Services",
+      "Revenue": 10500,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-06-01",
+      "Account": "Services",
+      "Revenue": 10600,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-06-01",
+      "Account": "Services",
+      "Revenue": 10600,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-06-01",
+      "Account": "Services",
+      "Revenue": 10600,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-07-01",
+      "Account": "Services",
+      "Revenue": 10700,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-07-01",
+      "Account": "Services",
+      "Revenue": 10700,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-07-01",
+      "Account": "Services",
+      "Revenue": 10700,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-08-01",
+      "Account": "Services",
+      "Revenue": 10800,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-08-01",
+      "Account": "Services",
+      "Revenue": 10800,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-08-01",
+      "Account": "Services",
+      "Revenue": 10800,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-09-01",
+      "Account": "Services",
+      "Revenue": 10900,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-09-01",
+      "Account": "Services",
+      "Revenue": 10900,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-09-01",
+      "Account": "Services",
+      "Revenue": 10900,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-10-01",
+      "Account": "Services",
+      "Revenue": 11000,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-10-01",
+      "Account": "Services",
+      "Revenue": 11000,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-10-01",
+      "Account": "Services",
+      "Revenue": 11000,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-11-01",
+      "Account": "Services",
+      "Revenue": 11100,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-11-01",
+      "Account": "Services",
+      "Revenue": 11100,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-11-01",
+      "Account": "Services",
+      "Revenue": 11100,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    },
+    {
+      "Date": "2026-12-01",
+      "Account": "Services",
+      "Revenue": 11200,
+      "Expense": 6000,
+      "Budget": 7000,
+      "Department": "Operations"
+    },
+    {
+      "Date": "2026-12-01",
+      "Account": "Services",
+      "Revenue": 11200,
+      "Expense": 6100,
+      "Budget": 7000,
+      "Department": "Sales"
+    },
+    {
+      "Date": "2026-12-01",
+      "Account": "Services",
+      "Revenue": 11200,
+      "Expense": 6200,
+      "Budget": 7000,
+      "Department": "Support"
+    }
+  ],
+  "fields": [
+    "Date",
+    "Account",
+    "Revenue",
+    "Expense",
+    "Budget",
+    "Department"
+  ],
+  "dimension": "Department",
+  "config": {
+    "company": "Northstar (fictional sample)",
+    "currency": "USD",
+    "start": "2026-01-01",
+    "end": "2026-12-31",
+    "group": "All"
+  },
+  "source": {
+    "file": "finance-twelve-months.xlsx",
+    "sheet": "Data",
+    "headerRow": 1,
+    "records": 36,
+    "fictional": true
+  },
+  "expected": {
+    "records": 36,
+    "values": [
+      383400,
+      219600,
+      163800,
+      252000,
+      32400,
+      0.4272300469483568,
+      0.8714285714285714,
+      0.12857142857142856
+    ]
+  },
+  "filterExpectations": {
+    "group": {
+      "selection": "Operations",
+      "records": 12,
+      "values": [
+        127800,
+        72000,
+        55800,
+        84000,
+        12000,
+        0.43661971830985913,
+        0.8571428571428571,
+        0.14285714285714285
+      ]
+    },
+    "period": {
+      "start": "2026-06-01",
+      "end": "2026-06-30",
+      "records": 3,
+      "values": [
+        31800,
+        18300,
+        13500,
+        21000,
+        2700,
+        0.42452830188679247,
+        0.8714285714285714,
+        0.12857142857142856
+      ]
+    }
+  }
+}

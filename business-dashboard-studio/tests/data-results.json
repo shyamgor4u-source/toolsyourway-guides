@@ -1,0 +1,410 @@
+{
+  "scope": "Typed source normalization, domain validation and independent Python arithmetic",
+  "checks": [
+    {
+      "role": "finance",
+      "variant": "base",
+      "file": "finance-base.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "renamed",
+      "file": "finance-renamed.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "aliases",
+      "file": "finance-aliases.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "reversed",
+      "file": "finance-reversed.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "extra-notes",
+      "file": "finance-extra-notes.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "changed-values",
+      "file": "finance-changed-values.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "duplicate-key",
+      "file": "finance-duplicate-key.xlsx",
+      "valid": false,
+      "observed": "Duplicate business key; confirm grain instead of deduplicating",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "missing-number",
+      "file": "finance-missing-number.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "ambiguous-date",
+      "file": "finance-ambiguous-date.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "negative-number",
+      "file": "finance-negative-number.xlsx",
+      "valid": false,
+      "observed": "Row 1: Revenue must be a nonnegative typed number, not blank/text",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "formula-source",
+      "file": "finance-formula-source.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "mixed-currency",
+      "file": "finance-mixed-currency.xlsx",
+      "valid": false,
+      "observed": "Confirm currency mapping; mixed, missing or conflicting source currencies are not combined",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "single-currency",
+      "file": "finance-single-currency.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "variant": "twelve-months",
+      "file": "finance-twelve-months.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "base",
+      "file": "marketing-base.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "renamed",
+      "file": "marketing-renamed.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "aliases",
+      "file": "marketing-aliases.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "reversed",
+      "file": "marketing-reversed.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "extra-notes",
+      "file": "marketing-extra-notes.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "changed-values",
+      "file": "marketing-changed-values.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "duplicate-key",
+      "file": "marketing-duplicate-key.xlsx",
+      "valid": false,
+      "observed": "Duplicate business key; confirm grain instead of deduplicating",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "missing-number",
+      "file": "marketing-missing-number.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "ambiguous-date",
+      "file": "marketing-ambiguous-date.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "negative-number",
+      "file": "marketing-negative-number.xlsx",
+      "valid": false,
+      "observed": "Row 1: Spend must be a nonnegative typed number, not blank/text",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "formula-source",
+      "file": "marketing-formula-source.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "mixed-currency",
+      "file": "marketing-mixed-currency.xlsx",
+      "valid": false,
+      "observed": "Confirm currency mapping; mixed, missing or conflicting source currencies are not combined",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "five-groups-500-rows",
+      "file": "marketing-five-groups-500-rows.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "variant": "over-capacity",
+      "file": "marketing-over-capacity.xlsx",
+      "valid": false,
+      "observed": "This template supports 500 input rows; expand and retest before larger use",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "base",
+      "file": "sales-base.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "renamed",
+      "file": "sales-renamed.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "aliases",
+      "file": "sales-aliases.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "reversed",
+      "file": "sales-reversed.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "extra-notes",
+      "file": "sales-extra-notes.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "changed-values",
+      "file": "sales-changed-values.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "duplicate-key",
+      "file": "sales-duplicate-key.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "missing-number",
+      "file": "sales-missing-number.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "ambiguous-date",
+      "file": "sales-ambiguous-date.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "negative-number",
+      "file": "sales-negative-number.xlsx",
+      "valid": false,
+      "observed": "Row 1: Amount must be a nonnegative typed number, not blank/text",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "formula-source",
+      "file": "sales-formula-source.xlsx",
+      "valid": false,
+      "observed": "Mapping needs questions: Ask questions before building",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "mixed-currency",
+      "file": "sales-mixed-currency.xlsx",
+      "valid": false,
+      "observed": "Confirm currency mapping; mixed, missing or conflicting source currencies are not combined",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "unmapped-stage",
+      "file": "sales-unmapped-stage.xlsx",
+      "valid": false,
+      "observed": "Confirm stage mapping to Open/Won/Lost; no automatic stage guesses",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "five-groups-500-rows",
+      "file": "sales-five-groups-500-rows.xlsx",
+      "valid": true,
+      "observed": "Normalized and independently calculated",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "variant": "over-capacity",
+      "file": "sales-over-capacity.xlsx",
+      "valid": false,
+      "observed": "This template supports 500 input rows; expand and retest before larger use",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "case": "Zero denominator remains unavailable",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "case": "Category filtering reduces record count",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "case": "Empty period is unavailable",
+      "passed": true
+    },
+    {
+      "role": "finance",
+      "case": "Duplicate rejected by value validator",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "case": "Zero denominator remains unavailable",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "case": "Category filtering reduces record count",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "case": "Empty period is unavailable",
+      "passed": true
+    },
+    {
+      "role": "marketing",
+      "case": "Duplicate rejected by value validator",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "case": "Zero denominator remains unavailable",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "case": "Category filtering reduces record count",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "case": "Empty period is unavailable",
+      "passed": true
+    },
+    {
+      "role": "sales",
+      "case": "Duplicate rejected by value validator",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

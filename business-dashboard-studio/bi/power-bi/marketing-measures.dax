@@ -1,0 +1,18 @@
+// Import the FactMarketing table. Create ONE measure at a time.
+Spend = SUM(FactMarketing[Spend])
+
+Impressions = SUM(FactMarketing[Impressions])
+
+Clicks = SUM(FactMarketing[Clicks])
+
+Leads = SUM(FactMarketing[Leads])
+
+Attributed revenue = SUM(FactMarketing[Revenue])
+
+CTR = DIVIDE([Clicks], [Impressions])
+
+CPC = DIVIDE([Spend], [Clicks])
+
+CPL = DIVIDE([Spend], [Leads])
+
+Attributed ROAS = DIVIDE([Attributed revenue], [Spend])

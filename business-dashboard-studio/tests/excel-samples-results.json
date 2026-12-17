@@ -1,0 +1,823 @@
+{
+  "engine": "@oai/artifact-tool",
+  "nativeAppsTested": false,
+  "checks": [
+    {
+      "name": "finance/ivory/finance-base.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance filter records",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "finance source mutation changes primary",
+      "actual": 261100,
+      "expected": 261100,
+      "passed": true
+    },
+    {
+      "name": "finance duplicate blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance empty period unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance missing input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance zero revenue margin unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/navy/finance-base.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance filter records",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "finance source mutation changes primary",
+      "actual": 261100,
+      "expected": 261100,
+      "passed": true
+    },
+    {
+      "name": "finance duplicate blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance empty period unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance missing input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance zero revenue margin unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance baseline restored Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing filter records",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "marketing source mutation changes primary",
+      "actual": 11800,
+      "expected": 11800,
+      "passed": true
+    },
+    {
+      "name": "marketing duplicate blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing empty period unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing missing input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing zero impressions rate unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-base.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing filter records",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "marketing source mutation changes primary",
+      "actual": 11800,
+      "expected": 11800,
+      "passed": true
+    },
+    {
+      "name": "marketing duplicate blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing empty period unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing missing input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing zero impressions rate unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing baseline restored Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales filter records",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales source mutation changes primary",
+      "actual": 65800,
+      "expected": 65800,
+      "passed": true
+    },
+    {
+      "name": "sales duplicate blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales empty period unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales missing input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales no closed deals rate unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/navy/sales-base.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales filter records",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales source mutation changes primary",
+      "actual": 65800,
+      "expected": 65800,
+      "passed": true
+    },
+    {
+      "name": "sales duplicate blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales empty period unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales missing input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales no closed deals rate unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales baseline restored Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

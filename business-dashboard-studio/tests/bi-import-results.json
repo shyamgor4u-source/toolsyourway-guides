@@ -1,0 +1,26 @@
+{
+  "scope": "Typed input workbook/CSV creation, not provider execution",
+  "files": [
+    {
+      "role": "finance",
+      "file": "finance-Import.xlsx",
+      "rows": 18,
+      "columns": 6,
+      "nativeReportCreated": false
+    },
+    {
+      "role": "marketing",
+      "file": "marketing-Import.xlsx",
+      "rows": 9,
+      "columns": 8,
+      "nativeReportCreated": false
+    },
+    {
+      "role": "sales",
+      "file": "sales-Import.xlsx",
+      "rows": 27,
+      "columns": 6,
+      "nativeReportCreated": false
+    }
+  ]
+}

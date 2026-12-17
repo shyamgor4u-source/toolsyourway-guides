@@ -1,0 +1,16 @@
+// Import the FactFinance table. Create ONE measure at a time.
+Revenue = SUM(FactFinance[Revenue])
+
+Expenses = SUM(FactFinance[Expense])
+
+Profit = [Revenue] - [Expenses]
+
+Expense budget = SUM(FactFinance[Budget])
+
+Budget variance = [Expense budget] - [Expenses]
+
+Profit margin = DIVIDE([Profit], [Revenue])
+
+Budget used = DIVIDE([Expenses], [Expense budget])
+
+Budget variance percent = DIVIDE([Budget variance], [Expense budget])

@@ -1,0 +1,3277 @@
+{
+  "scope": "Import and recalculate saved XLSX files in @oai/artifact-tool, not native Excel",
+  "files": 29,
+  "checks": [
+    {
+      "name": "finance-ivory.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved filter recalculates",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 0",
+      "actual": 81000,
+      "expected": 81000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 1",
+      "actual": 27600,
+      "expected": 27600,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 2",
+      "actual": 53400,
+      "expected": 53400,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 3",
+      "actual": 39600,
+      "expected": 39600,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 4",
+      "actual": 12000,
+      "expected": 12000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 5",
+      "actual": 0.6592592592592592,
+      "expected": 0.6592592592592592,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 6",
+      "actual": 0.696969696969697,
+      "expected": 0.696969696969697,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx filtered metric 7",
+      "actual": 0.30303030303030304,
+      "expected": 0.30303030303030304,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 0",
+      "actual": 87000,
+      "expected": 87000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 1",
+      "actual": 30600,
+      "expected": 30600,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 2",
+      "actual": 56400,
+      "expected": 56400,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 3",
+      "actual": 42600,
+      "expected": 42600,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 4",
+      "actual": 12000,
+      "expected": 12000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx period-filter metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved input change recalculates",
+      "actual": 261100,
+      "expected": 261100,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx unknown group blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx invalid date input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx appended row counted",
+      "actual": 19,
+      "expected": 19,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx appended row changes primary",
+      "actual": 271000,
+      "expected": 271000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx zero budget utilisation unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx loss retained with correct sign",
+      "actual": -99000,
+      "expected": -99000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved baseline restored",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved filter recalculates",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 0",
+      "actual": 81000,
+      "expected": 81000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 1",
+      "actual": 27600,
+      "expected": 27600,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 2",
+      "actual": 53400,
+      "expected": 53400,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 3",
+      "actual": 39600,
+      "expected": 39600,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 4",
+      "actual": 12000,
+      "expected": 12000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 5",
+      "actual": 0.6592592592592592,
+      "expected": 0.6592592592592592,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 6",
+      "actual": 0.696969696969697,
+      "expected": 0.696969696969697,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx filtered metric 7",
+      "actual": 0.30303030303030304,
+      "expected": 0.30303030303030304,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 0",
+      "actual": 87000,
+      "expected": 87000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 1",
+      "actual": 30600,
+      "expected": 30600,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 2",
+      "actual": 56400,
+      "expected": 56400,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 3",
+      "actual": 42600,
+      "expected": 42600,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 4",
+      "actual": 12000,
+      "expected": 12000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx period-filter metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved input change recalculates",
+      "actual": 261100,
+      "expected": 261100,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx unknown group blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx invalid date input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx appended row counted",
+      "actual": 19,
+      "expected": 19,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx appended row changes primary",
+      "actual": 271000,
+      "expected": 271000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx zero budget utilisation unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx loss retained with correct sign",
+      "actual": -99000,
+      "expected": -99000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved baseline restored",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved filter recalculates",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 0",
+      "actual": 4800,
+      "expected": 4800,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 1",
+      "actual": 54000,
+      "expected": 54000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 2",
+      "actual": 2100,
+      "expected": 2100,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 3",
+      "actual": 105,
+      "expected": 105,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 4",
+      "actual": 18000,
+      "expected": 18000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 5",
+      "actual": 0.03888888888888889,
+      "expected": 0.03888888888888889,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 6",
+      "actual": 2.2857142857142856,
+      "expected": 2.2857142857142856,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 7",
+      "actual": 45.714285714285715,
+      "expected": 45.714285714285715,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx filtered metric 8",
+      "actual": 3.75,
+      "expected": 3.75,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 0",
+      "actual": 3900,
+      "expected": 3900,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 1",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 2",
+      "actual": 1800,
+      "expected": 1800,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 3",
+      "actual": 90,
+      "expected": 90,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 4",
+      "actual": 15000,
+      "expected": 15000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx period-filter metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved input change recalculates",
+      "actual": 11800,
+      "expected": 11800,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx unknown group blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx invalid date input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx appended row counted",
+      "actual": 10,
+      "expected": 10,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx appended row changes primary",
+      "actual": 12700,
+      "expected": 12700,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx zero denominator 17",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx zero denominator 18",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx zero denominator 19",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved baseline restored",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved filter recalculates",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 0",
+      "actual": 4800,
+      "expected": 4800,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 1",
+      "actual": 54000,
+      "expected": 54000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 2",
+      "actual": 2100,
+      "expected": 2100,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 3",
+      "actual": 105,
+      "expected": 105,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 4",
+      "actual": 18000,
+      "expected": 18000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 5",
+      "actual": 0.03888888888888889,
+      "expected": 0.03888888888888889,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 6",
+      "actual": 2.2857142857142856,
+      "expected": 2.2857142857142856,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 7",
+      "actual": 45.714285714285715,
+      "expected": 45.714285714285715,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx filtered metric 8",
+      "actual": 3.75,
+      "expected": 3.75,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 0",
+      "actual": 3900,
+      "expected": 3900,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 1",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 2",
+      "actual": 1800,
+      "expected": 1800,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 3",
+      "actual": 90,
+      "expected": 90,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 4",
+      "actual": 15000,
+      "expected": 15000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx period-filter metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved input change recalculates",
+      "actual": 11800,
+      "expected": 11800,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx unknown group blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx invalid date input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx appended row counted",
+      "actual": 10,
+      "expected": 10,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx appended row changes primary",
+      "actual": 12700,
+      "expected": 12700,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx zero denominator 17",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx zero denominator 18",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx zero denominator 19",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved baseline restored",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved filter recalculates",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 0",
+      "actual": 18000,
+      "expected": 18000,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 1",
+      "actual": 18300,
+      "expected": 18300,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 2",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 3",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 5",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 6",
+      "actual": 6100,
+      "expected": 6100,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx filtered metric 7",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 0",
+      "actual": 21900,
+      "expected": 21900,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 1",
+      "actual": 22200,
+      "expected": 22200,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 2",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 3",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 5",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx period-filter metric 7",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved input change recalculates",
+      "actual": 65800,
+      "expected": 65800,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx unknown group blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx invalid date input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx appended row counted",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx appended row changes primary",
+      "actual": 70800,
+      "expected": 70800,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx real zero won deals",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx real zero win rate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx no won deals average unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved baseline restored",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved filter recalculates",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 0",
+      "actual": 18000,
+      "expected": 18000,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 1",
+      "actual": 18300,
+      "expected": 18300,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 2",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 3",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 5",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 6",
+      "actual": 6100,
+      "expected": 6100,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx filtered metric 7",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 0",
+      "actual": 21900,
+      "expected": 21900,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 1",
+      "actual": 22200,
+      "expected": 22200,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 2",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 3",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 5",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx period-filter metric 7",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved input change recalculates",
+      "actual": 65800,
+      "expected": 65800,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx unknown group blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx invalid date input blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx appended row counted",
+      "actual": 28,
+      "expected": 28,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx appended row changes primary",
+      "actual": 70800,
+      "expected": 70800,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx real zero won deals",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx real zero win rate",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx no won deals average unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved baseline restored",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 0",
+      "actual": 271000,
+      "expected": 271000,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 2",
+      "actual": 179200,
+      "expected": 179200,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 5",
+      "actual": 0.6612546125461255,
+      "expected": 0.6612546125461255,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx monthly chart first measure reconciles",
+      "actual": 271000,
+      "expected": 271000,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx monthly chart first measure reconciles",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 0",
+      "actual": 383400,
+      "expected": 383400,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 1",
+      "actual": 219600,
+      "expected": 219600,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 2",
+      "actual": 163800,
+      "expected": 163800,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 3",
+      "actual": 252000,
+      "expected": 252000,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 4",
+      "actual": 32400,
+      "expected": 32400,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 5",
+      "actual": 0.4272300469483568,
+      "expected": 0.4272300469483568,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 6",
+      "actual": 0.8714285714285714,
+      "expected": 0.8714285714285714,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx metric 7",
+      "actual": 0.12857142857142856,
+      "expected": 0.12857142857142856,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx monthly chart first measure reconciles",
+      "actual": 383400,
+      "expected": 383400,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 0",
+      "actual": 12700,
+      "expected": 12700,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 6",
+      "actual": 2.3518518518518516,
+      "expected": 2.3518518518518516,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 7",
+      "actual": 47.03703703703704,
+      "expected": 47.03703703703704,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx metric 8",
+      "actual": 3.543307086614173,
+      "expected": 3.543307086614173,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx monthly chart first measure reconciles",
+      "actual": 12700,
+      "expected": 12700,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 0",
+      "actual": 100000,
+      "expected": 100000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 1",
+      "actual": 624750,
+      "expected": 624750,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 2",
+      "actual": 25000,
+      "expected": 25000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 3",
+      "actual": 5000,
+      "expected": 5000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 4",
+      "actual": 300000,
+      "expected": 300000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 5",
+      "actual": 0.040016006402561026,
+      "expected": 0.040016006402561026,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 6",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 7",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx metric 8",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx monthly chart first measure reconciles",
+      "actual": 100000,
+      "expected": 100000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 0",
+      "actual": 70800,
+      "expected": 70800,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 6",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx monthly chart first measure reconciles",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 0",
+      "actual": 876583,
+      "expected": 876583,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 1",
+      "actual": 876750,
+      "expected": 876750,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 2",
+      "actual": 167,
+      "expected": 167,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 3",
+      "actual": 167,
+      "expected": 167,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 4",
+      "actual": 0.5015015015015015,
+      "expected": 0.5015015015015015,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 5",
+      "actual": 333,
+      "expected": 333,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 6",
+      "actual": 5250,
+      "expected": 5250,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx metric 7",
+      "actual": 166,
+      "expected": 166,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx company name retained",
+      "actual": "Northstar (fictional sample)",
+      "expected": "Northstar (fictional sample)",
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx monthly chart first measure reconciles",
+      "actual": 876750,
+      "expected": 876750,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx dashboard link",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx company name retained",
+      "actual": "Example Commerce (fictional)",
+      "expected": "Example Commerce (fictional)",
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx currency label retained",
+      "actual": "USD",
+      "expected": "USD",
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx monthly chart first measure reconciles",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx final formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

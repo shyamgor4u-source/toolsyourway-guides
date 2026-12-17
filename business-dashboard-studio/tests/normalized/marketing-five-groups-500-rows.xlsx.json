@@ -1,0 +1,5077 @@
+{
+  "role": "marketing",
+  "rows": [
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 0",
+      "Channel": "Search",
+      "Impressions": 1000,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 1",
+      "Channel": "Social",
+      "Impressions": 1001,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 2",
+      "Channel": "Email",
+      "Impressions": 1002,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 3",
+      "Channel": "Display",
+      "Impressions": 1003,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 4",
+      "Channel": "Partners",
+      "Impressions": 1004,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 5",
+      "Channel": "Search",
+      "Impressions": 1005,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 6",
+      "Channel": "Social",
+      "Impressions": 1006,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 7",
+      "Channel": "Email",
+      "Impressions": 1007,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 8",
+      "Channel": "Display",
+      "Impressions": 1008,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 9",
+      "Channel": "Partners",
+      "Impressions": 1009,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 10",
+      "Channel": "Search",
+      "Impressions": 1010,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 11",
+      "Channel": "Social",
+      "Impressions": 1011,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 12",
+      "Channel": "Email",
+      "Impressions": 1012,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 13",
+      "Channel": "Display",
+      "Impressions": 1013,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 14",
+      "Channel": "Partners",
+      "Impressions": 1014,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 15",
+      "Channel": "Search",
+      "Impressions": 1015,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 16",
+      "Channel": "Social",
+      "Impressions": 1016,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 17",
+      "Channel": "Email",
+      "Impressions": 1017,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 18",
+      "Channel": "Display",
+      "Impressions": 1018,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 19",
+      "Channel": "Partners",
+      "Impressions": 1019,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 20",
+      "Channel": "Search",
+      "Impressions": 1020,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 21",
+      "Channel": "Social",
+      "Impressions": 1021,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 22",
+      "Channel": "Email",
+      "Impressions": 1022,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 23",
+      "Channel": "Display",
+      "Impressions": 1023,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 24",
+      "Channel": "Partners",
+      "Impressions": 1024,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 25",
+      "Channel": "Search",
+      "Impressions": 1025,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 26",
+      "Channel": "Social",
+      "Impressions": 1026,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 27",
+      "Channel": "Email",
+      "Impressions": 1027,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 28",
+      "Channel": "Display",
+      "Impressions": 1028,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 29",
+      "Channel": "Partners",
+      "Impressions": 1029,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 30",
+      "Channel": "Search",
+      "Impressions": 1030,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 31",
+      "Channel": "Social",
+      "Impressions": 1031,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 32",
+      "Channel": "Email",
+      "Impressions": 1032,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 33",
+      "Channel": "Display",
+      "Impressions": 1033,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 34",
+      "Channel": "Partners",
+      "Impressions": 1034,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 35",
+      "Channel": "Search",
+      "Impressions": 1035,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 36",
+      "Channel": "Social",
+      "Impressions": 1036,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 37",
+      "Channel": "Email",
+      "Impressions": 1037,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 38",
+      "Channel": "Display",
+      "Impressions": 1038,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 39",
+      "Channel": "Partners",
+      "Impressions": 1039,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 40",
+      "Channel": "Search",
+      "Impressions": 1040,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 41",
+      "Channel": "Social",
+      "Impressions": 1041,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 42",
+      "Channel": "Email",
+      "Impressions": 1042,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 43",
+      "Channel": "Display",
+      "Impressions": 1043,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 44",
+      "Channel": "Partners",
+      "Impressions": 1044,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 45",
+      "Channel": "Search",
+      "Impressions": 1045,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 46",
+      "Channel": "Social",
+      "Impressions": 1046,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 47",
+      "Channel": "Email",
+      "Impressions": 1047,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 48",
+      "Channel": "Display",
+      "Impressions": 1048,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 49",
+      "Channel": "Partners",
+      "Impressions": 1049,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 50",
+      "Channel": "Search",
+      "Impressions": 1050,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 51",
+      "Channel": "Social",
+      "Impressions": 1051,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 52",
+      "Channel": "Email",
+      "Impressions": 1052,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 53",
+      "Channel": "Display",
+      "Impressions": 1053,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 54",
+      "Channel": "Partners",
+      "Impressions": 1054,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 55",
+      "Channel": "Search",
+      "Impressions": 1055,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 56",
+      "Channel": "Social",
+      "Impressions": 1056,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 57",
+      "Channel": "Email",
+      "Impressions": 1057,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 58",
+      "Channel": "Display",
+      "Impressions": 1058,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 59",
+      "Channel": "Partners",
+      "Impressions": 1059,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 60",
+      "Channel": "Search",
+      "Impressions": 1060,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 61",
+      "Channel": "Social",
+      "Impressions": 1061,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 62",
+      "Channel": "Email",
+      "Impressions": 1062,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 63",
+      "Channel": "Display",
+      "Impressions": 1063,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 64",
+      "Channel": "Partners",
+      "Impressions": 1064,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 65",
+      "Channel": "Search",
+      "Impressions": 1065,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 66",
+      "Channel": "Social",
+      "Impressions": 1066,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 67",
+      "Channel": "Email",
+      "Impressions": 1067,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 68",
+      "Channel": "Display",
+      "Impressions": 1068,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 69",
+      "Channel": "Partners",
+      "Impressions": 1069,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 70",
+      "Channel": "Search",
+      "Impressions": 1070,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 71",
+      "Channel": "Social",
+      "Impressions": 1071,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 72",
+      "Channel": "Email",
+      "Impressions": 1072,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 73",
+      "Channel": "Display",
+      "Impressions": 1073,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 74",
+      "Channel": "Partners",
+      "Impressions": 1074,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 75",
+      "Channel": "Search",
+      "Impressions": 1075,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 76",
+      "Channel": "Social",
+      "Impressions": 1076,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 77",
+      "Channel": "Email",
+      "Impressions": 1077,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 78",
+      "Channel": "Display",
+      "Impressions": 1078,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 79",
+      "Channel": "Partners",
+      "Impressions": 1079,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 80",
+      "Channel": "Search",
+      "Impressions": 1080,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 81",
+      "Channel": "Social",
+      "Impressions": 1081,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 82",
+      "Channel": "Email",
+      "Impressions": 1082,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 83",
+      "Channel": "Display",
+      "Impressions": 1083,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 84",
+      "Channel": "Partners",
+      "Impressions": 1084,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 85",
+      "Channel": "Search",
+      "Impressions": 1085,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 86",
+      "Channel": "Social",
+      "Impressions": 1086,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 87",
+      "Channel": "Email",
+      "Impressions": 1087,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 88",
+      "Channel": "Display",
+      "Impressions": 1088,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 89",
+      "Channel": "Partners",
+      "Impressions": 1089,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 90",
+      "Channel": "Search",
+      "Impressions": 1090,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 91",
+      "Channel": "Social",
+      "Impressions": 1091,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 92",
+      "Channel": "Email",
+      "Impressions": 1092,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 93",
+      "Channel": "Display",
+      "Impressions": 1093,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 94",
+      "Channel": "Partners",
+      "Impressions": 1094,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 95",
+      "Channel": "Search",
+      "Impressions": 1095,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 96",
+      "Channel": "Social",
+      "Impressions": 1096,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 97",
+      "Channel": "Email",
+      "Impressions": 1097,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 98",
+      "Channel": "Display",
+      "Impressions": 1098,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 99",
+      "Channel": "Partners",
+      "Impressions": 1099,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 100",
+      "Channel": "Search",
+      "Impressions": 1100,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 101",
+      "Channel": "Social",
+      "Impressions": 1101,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 102",
+      "Channel": "Email",
+      "Impressions": 1102,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 103",
+      "Channel": "Display",
+      "Impressions": 1103,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 104",
+      "Channel": "Partners",
+      "Impressions": 1104,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 105",
+      "Channel": "Search",
+      "Impressions": 1105,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 106",
+      "Channel": "Social",
+      "Impressions": 1106,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 107",
+      "Channel": "Email",
+      "Impressions": 1107,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 108",
+      "Channel": "Display",
+      "Impressions": 1108,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 109",
+      "Channel": "Partners",
+      "Impressions": 1109,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 110",
+      "Channel": "Search",
+      "Impressions": 1110,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 111",
+      "Channel": "Social",
+      "Impressions": 1111,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 112",
+      "Channel": "Email",
+      "Impressions": 1112,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 113",
+      "Channel": "Display",
+      "Impressions": 1113,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 114",
+      "Channel": "Partners",
+      "Impressions": 1114,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 115",
+      "Channel": "Search",
+      "Impressions": 1115,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 116",
+      "Channel": "Social",
+      "Impressions": 1116,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 117",
+      "Channel": "Email",
+      "Impressions": 1117,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 118",
+      "Channel": "Display",
+      "Impressions": 1118,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 119",
+      "Channel": "Partners",
+      "Impressions": 1119,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 120",
+      "Channel": "Search",
+      "Impressions": 1120,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 121",
+      "Channel": "Social",
+      "Impressions": 1121,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 122",
+      "Channel": "Email",
+      "Impressions": 1122,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 123",
+      "Channel": "Display",
+      "Impressions": 1123,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 124",
+      "Channel": "Partners",
+      "Impressions": 1124,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 125",
+      "Channel": "Search",
+      "Impressions": 1125,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 126",
+      "Channel": "Social",
+      "Impressions": 1126,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 127",
+      "Channel": "Email",
+      "Impressions": 1127,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 128",
+      "Channel": "Display",
+      "Impressions": 1128,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 129",
+      "Channel": "Partners",
+      "Impressions": 1129,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 130",
+      "Channel": "Search",
+      "Impressions": 1130,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 131",
+      "Channel": "Social",
+      "Impressions": 1131,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 132",
+      "Channel": "Email",
+      "Impressions": 1132,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 133",
+      "Channel": "Display",
+      "Impressions": 1133,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 134",
+      "Channel": "Partners",
+      "Impressions": 1134,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 135",
+      "Channel": "Search",
+      "Impressions": 1135,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 136",
+      "Channel": "Social",
+      "Impressions": 1136,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 137",
+      "Channel": "Email",
+      "Impressions": 1137,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 138",
+      "Channel": "Display",
+      "Impressions": 1138,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 139",
+      "Channel": "Partners",
+      "Impressions": 1139,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 140",
+      "Channel": "Search",
+      "Impressions": 1140,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 141",
+      "Channel": "Social",
+      "Impressions": 1141,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 142",
+      "Channel": "Email",
+      "Impressions": 1142,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 143",
+      "Channel": "Display",
+      "Impressions": 1143,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 144",
+      "Channel": "Partners",
+      "Impressions": 1144,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 145",
+      "Channel": "Search",
+      "Impressions": 1145,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 146",
+      "Channel": "Social",
+      "Impressions": 1146,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 147",
+      "Channel": "Email",
+      "Impressions": 1147,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 148",
+      "Channel": "Display",
+      "Impressions": 1148,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 149",
+      "Channel": "Partners",
+      "Impressions": 1149,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 150",
+      "Channel": "Search",
+      "Impressions": 1150,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 151",
+      "Channel": "Social",
+      "Impressions": 1151,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 152",
+      "Channel": "Email",
+      "Impressions": 1152,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 153",
+      "Channel": "Display",
+      "Impressions": 1153,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 154",
+      "Channel": "Partners",
+      "Impressions": 1154,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 155",
+      "Channel": "Search",
+      "Impressions": 1155,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 156",
+      "Channel": "Social",
+      "Impressions": 1156,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 157",
+      "Channel": "Email",
+      "Impressions": 1157,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 158",
+      "Channel": "Display",
+      "Impressions": 1158,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 159",
+      "Channel": "Partners",
+      "Impressions": 1159,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 160",
+      "Channel": "Search",
+      "Impressions": 1160,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 161",
+      "Channel": "Social",
+      "Impressions": 1161,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 162",
+      "Channel": "Email",
+      "Impressions": 1162,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 163",
+      "Channel": "Display",
+      "Impressions": 1163,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 164",
+      "Channel": "Partners",
+      "Impressions": 1164,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 165",
+      "Channel": "Search",
+      "Impressions": 1165,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 166",
+      "Channel": "Social",
+      "Impressions": 1166,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 167",
+      "Channel": "Email",
+      "Impressions": 1167,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 168",
+      "Channel": "Display",
+      "Impressions": 1168,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 169",
+      "Channel": "Partners",
+      "Impressions": 1169,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 170",
+      "Channel": "Search",
+      "Impressions": 1170,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 171",
+      "Channel": "Social",
+      "Impressions": 1171,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 172",
+      "Channel": "Email",
+      "Impressions": 1172,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 173",
+      "Channel": "Display",
+      "Impressions": 1173,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 174",
+      "Channel": "Partners",
+      "Impressions": 1174,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 175",
+      "Channel": "Search",
+      "Impressions": 1175,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 176",
+      "Channel": "Social",
+      "Impressions": 1176,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 177",
+      "Channel": "Email",
+      "Impressions": 1177,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 178",
+      "Channel": "Display",
+      "Impressions": 1178,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 179",
+      "Channel": "Partners",
+      "Impressions": 1179,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 180",
+      "Channel": "Search",
+      "Impressions": 1180,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 181",
+      "Channel": "Social",
+      "Impressions": 1181,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 182",
+      "Channel": "Email",
+      "Impressions": 1182,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 183",
+      "Channel": "Display",
+      "Impressions": 1183,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 184",
+      "Channel": "Partners",
+      "Impressions": 1184,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 185",
+      "Channel": "Search",
+      "Impressions": 1185,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 186",
+      "Channel": "Social",
+      "Impressions": 1186,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 187",
+      "Channel": "Email",
+      "Impressions": 1187,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 188",
+      "Channel": "Display",
+      "Impressions": 1188,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 189",
+      "Channel": "Partners",
+      "Impressions": 1189,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 190",
+      "Channel": "Search",
+      "Impressions": 1190,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 191",
+      "Channel": "Social",
+      "Impressions": 1191,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 192",
+      "Channel": "Email",
+      "Impressions": 1192,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 193",
+      "Channel": "Display",
+      "Impressions": 1193,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 194",
+      "Channel": "Partners",
+      "Impressions": 1194,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 195",
+      "Channel": "Search",
+      "Impressions": 1195,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 196",
+      "Channel": "Social",
+      "Impressions": 1196,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 197",
+      "Channel": "Email",
+      "Impressions": 1197,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 198",
+      "Channel": "Display",
+      "Impressions": 1198,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 199",
+      "Channel": "Partners",
+      "Impressions": 1199,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 200",
+      "Channel": "Search",
+      "Impressions": 1200,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 201",
+      "Channel": "Social",
+      "Impressions": 1201,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 202",
+      "Channel": "Email",
+      "Impressions": 1202,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 203",
+      "Channel": "Display",
+      "Impressions": 1203,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 204",
+      "Channel": "Partners",
+      "Impressions": 1204,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 205",
+      "Channel": "Search",
+      "Impressions": 1205,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 206",
+      "Channel": "Social",
+      "Impressions": 1206,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 207",
+      "Channel": "Email",
+      "Impressions": 1207,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 208",
+      "Channel": "Display",
+      "Impressions": 1208,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 209",
+      "Channel": "Partners",
+      "Impressions": 1209,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 210",
+      "Channel": "Search",
+      "Impressions": 1210,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 211",
+      "Channel": "Social",
+      "Impressions": 1211,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 212",
+      "Channel": "Email",
+      "Impressions": 1212,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 213",
+      "Channel": "Display",
+      "Impressions": 1213,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 214",
+      "Channel": "Partners",
+      "Impressions": 1214,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 215",
+      "Channel": "Search",
+      "Impressions": 1215,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 216",
+      "Channel": "Social",
+      "Impressions": 1216,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 217",
+      "Channel": "Email",
+      "Impressions": 1217,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 218",
+      "Channel": "Display",
+      "Impressions": 1218,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 219",
+      "Channel": "Partners",
+      "Impressions": 1219,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 220",
+      "Channel": "Search",
+      "Impressions": 1220,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 221",
+      "Channel": "Social",
+      "Impressions": 1221,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 222",
+      "Channel": "Email",
+      "Impressions": 1222,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 223",
+      "Channel": "Display",
+      "Impressions": 1223,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 224",
+      "Channel": "Partners",
+      "Impressions": 1224,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 225",
+      "Channel": "Search",
+      "Impressions": 1225,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 226",
+      "Channel": "Social",
+      "Impressions": 1226,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 227",
+      "Channel": "Email",
+      "Impressions": 1227,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 228",
+      "Channel": "Display",
+      "Impressions": 1228,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 229",
+      "Channel": "Partners",
+      "Impressions": 1229,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 230",
+      "Channel": "Search",
+      "Impressions": 1230,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 231",
+      "Channel": "Social",
+      "Impressions": 1231,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 232",
+      "Channel": "Email",
+      "Impressions": 1232,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 233",
+      "Channel": "Display",
+      "Impressions": 1233,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 234",
+      "Channel": "Partners",
+      "Impressions": 1234,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 235",
+      "Channel": "Search",
+      "Impressions": 1235,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 236",
+      "Channel": "Social",
+      "Impressions": 1236,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 237",
+      "Channel": "Email",
+      "Impressions": 1237,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 238",
+      "Channel": "Display",
+      "Impressions": 1238,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 239",
+      "Channel": "Partners",
+      "Impressions": 1239,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 240",
+      "Channel": "Search",
+      "Impressions": 1240,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 241",
+      "Channel": "Social",
+      "Impressions": 1241,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 242",
+      "Channel": "Email",
+      "Impressions": 1242,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 243",
+      "Channel": "Display",
+      "Impressions": 1243,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 244",
+      "Channel": "Partners",
+      "Impressions": 1244,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 245",
+      "Channel": "Search",
+      "Impressions": 1245,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 246",
+      "Channel": "Social",
+      "Impressions": 1246,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 247",
+      "Channel": "Email",
+      "Impressions": 1247,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 248",
+      "Channel": "Display",
+      "Impressions": 1248,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 249",
+      "Channel": "Partners",
+      "Impressions": 1249,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 250",
+      "Channel": "Search",
+      "Impressions": 1250,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 251",
+      "Channel": "Social",
+      "Impressions": 1251,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 252",
+      "Channel": "Email",
+      "Impressions": 1252,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 253",
+      "Channel": "Display",
+      "Impressions": 1253,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 254",
+      "Channel": "Partners",
+      "Impressions": 1254,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 255",
+      "Channel": "Search",
+      "Impressions": 1255,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 256",
+      "Channel": "Social",
+      "Impressions": 1256,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 257",
+      "Channel": "Email",
+      "Impressions": 1257,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 258",
+      "Channel": "Display",
+      "Impressions": 1258,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 259",
+      "Channel": "Partners",
+      "Impressions": 1259,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 260",
+      "Channel": "Search",
+      "Impressions": 1260,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 261",
+      "Channel": "Social",
+      "Impressions": 1261,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 262",
+      "Channel": "Email",
+      "Impressions": 1262,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 263",
+      "Channel": "Display",
+      "Impressions": 1263,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 264",
+      "Channel": "Partners",
+      "Impressions": 1264,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 265",
+      "Channel": "Search",
+      "Impressions": 1265,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 266",
+      "Channel": "Social",
+      "Impressions": 1266,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 267",
+      "Channel": "Email",
+      "Impressions": 1267,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 268",
+      "Channel": "Display",
+      "Impressions": 1268,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 269",
+      "Channel": "Partners",
+      "Impressions": 1269,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 270",
+      "Channel": "Search",
+      "Impressions": 1270,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 271",
+      "Channel": "Social",
+      "Impressions": 1271,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 272",
+      "Channel": "Email",
+      "Impressions": 1272,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 273",
+      "Channel": "Display",
+      "Impressions": 1273,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 274",
+      "Channel": "Partners",
+      "Impressions": 1274,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 275",
+      "Channel": "Search",
+      "Impressions": 1275,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 276",
+      "Channel": "Social",
+      "Impressions": 1276,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 277",
+      "Channel": "Email",
+      "Impressions": 1277,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 278",
+      "Channel": "Display",
+      "Impressions": 1278,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 279",
+      "Channel": "Partners",
+      "Impressions": 1279,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 280",
+      "Channel": "Search",
+      "Impressions": 1280,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 281",
+      "Channel": "Social",
+      "Impressions": 1281,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 282",
+      "Channel": "Email",
+      "Impressions": 1282,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 283",
+      "Channel": "Display",
+      "Impressions": 1283,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 284",
+      "Channel": "Partners",
+      "Impressions": 1284,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 285",
+      "Channel": "Search",
+      "Impressions": 1285,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 286",
+      "Channel": "Social",
+      "Impressions": 1286,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 287",
+      "Channel": "Email",
+      "Impressions": 1287,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 288",
+      "Channel": "Display",
+      "Impressions": 1288,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 289",
+      "Channel": "Partners",
+      "Impressions": 1289,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 290",
+      "Channel": "Search",
+      "Impressions": 1290,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 291",
+      "Channel": "Social",
+      "Impressions": 1291,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 292",
+      "Channel": "Email",
+      "Impressions": 1292,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 293",
+      "Channel": "Display",
+      "Impressions": 1293,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 294",
+      "Channel": "Partners",
+      "Impressions": 1294,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 295",
+      "Channel": "Search",
+      "Impressions": 1295,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 296",
+      "Channel": "Social",
+      "Impressions": 1296,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 297",
+      "Channel": "Email",
+      "Impressions": 1297,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 298",
+      "Channel": "Display",
+      "Impressions": 1298,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 299",
+      "Channel": "Partners",
+      "Impressions": 1299,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 300",
+      "Channel": "Search",
+      "Impressions": 1300,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 301",
+      "Channel": "Social",
+      "Impressions": 1301,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 302",
+      "Channel": "Email",
+      "Impressions": 1302,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 303",
+      "Channel": "Display",
+      "Impressions": 1303,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 304",
+      "Channel": "Partners",
+      "Impressions": 1304,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 305",
+      "Channel": "Search",
+      "Impressions": 1305,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 306",
+      "Channel": "Social",
+      "Impressions": 1306,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 307",
+      "Channel": "Email",
+      "Impressions": 1307,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 308",
+      "Channel": "Display",
+      "Impressions": 1308,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 309",
+      "Channel": "Partners",
+      "Impressions": 1309,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 310",
+      "Channel": "Search",
+      "Impressions": 1310,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 311",
+      "Channel": "Social",
+      "Impressions": 1311,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 312",
+      "Channel": "Email",
+      "Impressions": 1312,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 313",
+      "Channel": "Display",
+      "Impressions": 1313,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 314",
+      "Channel": "Partners",
+      "Impressions": 1314,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 315",
+      "Channel": "Search",
+      "Impressions": 1315,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 316",
+      "Channel": "Social",
+      "Impressions": 1316,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 317",
+      "Channel": "Email",
+      "Impressions": 1317,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 318",
+      "Channel": "Display",
+      "Impressions": 1318,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 319",
+      "Channel": "Partners",
+      "Impressions": 1319,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 320",
+      "Channel": "Search",
+      "Impressions": 1320,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 321",
+      "Channel": "Social",
+      "Impressions": 1321,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 322",
+      "Channel": "Email",
+      "Impressions": 1322,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 323",
+      "Channel": "Display",
+      "Impressions": 1323,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 324",
+      "Channel": "Partners",
+      "Impressions": 1324,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 325",
+      "Channel": "Search",
+      "Impressions": 1325,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 326",
+      "Channel": "Social",
+      "Impressions": 1326,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 327",
+      "Channel": "Email",
+      "Impressions": 1327,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 328",
+      "Channel": "Display",
+      "Impressions": 1328,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 329",
+      "Channel": "Partners",
+      "Impressions": 1329,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 330",
+      "Channel": "Search",
+      "Impressions": 1330,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 331",
+      "Channel": "Social",
+      "Impressions": 1331,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 332",
+      "Channel": "Email",
+      "Impressions": 1332,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 333",
+      "Channel": "Display",
+      "Impressions": 1333,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 334",
+      "Channel": "Partners",
+      "Impressions": 1334,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 335",
+      "Channel": "Search",
+      "Impressions": 1335,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 336",
+      "Channel": "Social",
+      "Impressions": 1336,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 337",
+      "Channel": "Email",
+      "Impressions": 1337,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 338",
+      "Channel": "Display",
+      "Impressions": 1338,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 339",
+      "Channel": "Partners",
+      "Impressions": 1339,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 340",
+      "Channel": "Search",
+      "Impressions": 1340,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 341",
+      "Channel": "Social",
+      "Impressions": 1341,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 342",
+      "Channel": "Email",
+      "Impressions": 1342,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 343",
+      "Channel": "Display",
+      "Impressions": 1343,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 344",
+      "Channel": "Partners",
+      "Impressions": 1344,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 345",
+      "Channel": "Search",
+      "Impressions": 1345,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 346",
+      "Channel": "Social",
+      "Impressions": 1346,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 347",
+      "Channel": "Email",
+      "Impressions": 1347,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 348",
+      "Channel": "Display",
+      "Impressions": 1348,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 349",
+      "Channel": "Partners",
+      "Impressions": 1349,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 350",
+      "Channel": "Search",
+      "Impressions": 1350,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 351",
+      "Channel": "Social",
+      "Impressions": 1351,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 352",
+      "Channel": "Email",
+      "Impressions": 1352,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 353",
+      "Channel": "Display",
+      "Impressions": 1353,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 354",
+      "Channel": "Partners",
+      "Impressions": 1354,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 355",
+      "Channel": "Search",
+      "Impressions": 1355,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 356",
+      "Channel": "Social",
+      "Impressions": 1356,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 357",
+      "Channel": "Email",
+      "Impressions": 1357,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 358",
+      "Channel": "Display",
+      "Impressions": 1358,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 359",
+      "Channel": "Partners",
+      "Impressions": 1359,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 360",
+      "Channel": "Search",
+      "Impressions": 1360,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 361",
+      "Channel": "Social",
+      "Impressions": 1361,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 362",
+      "Channel": "Email",
+      "Impressions": 1362,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 363",
+      "Channel": "Display",
+      "Impressions": 1363,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 364",
+      "Channel": "Partners",
+      "Impressions": 1364,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 365",
+      "Channel": "Search",
+      "Impressions": 1365,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 366",
+      "Channel": "Social",
+      "Impressions": 1366,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 367",
+      "Channel": "Email",
+      "Impressions": 1367,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 368",
+      "Channel": "Display",
+      "Impressions": 1368,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 369",
+      "Channel": "Partners",
+      "Impressions": 1369,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 370",
+      "Channel": "Search",
+      "Impressions": 1370,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 371",
+      "Channel": "Social",
+      "Impressions": 1371,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 372",
+      "Channel": "Email",
+      "Impressions": 1372,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 373",
+      "Channel": "Display",
+      "Impressions": 1373,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 374",
+      "Channel": "Partners",
+      "Impressions": 1374,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 375",
+      "Channel": "Search",
+      "Impressions": 1375,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 376",
+      "Channel": "Social",
+      "Impressions": 1376,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 377",
+      "Channel": "Email",
+      "Impressions": 1377,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 378",
+      "Channel": "Display",
+      "Impressions": 1378,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 379",
+      "Channel": "Partners",
+      "Impressions": 1379,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 380",
+      "Channel": "Search",
+      "Impressions": 1380,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 381",
+      "Channel": "Social",
+      "Impressions": 1381,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 382",
+      "Channel": "Email",
+      "Impressions": 1382,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 383",
+      "Channel": "Display",
+      "Impressions": 1383,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 384",
+      "Channel": "Partners",
+      "Impressions": 1384,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 385",
+      "Channel": "Search",
+      "Impressions": 1385,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 386",
+      "Channel": "Social",
+      "Impressions": 1386,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 387",
+      "Channel": "Email",
+      "Impressions": 1387,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 388",
+      "Channel": "Display",
+      "Impressions": 1388,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 389",
+      "Channel": "Partners",
+      "Impressions": 1389,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 390",
+      "Channel": "Search",
+      "Impressions": 1390,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 391",
+      "Channel": "Social",
+      "Impressions": 1391,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 392",
+      "Channel": "Email",
+      "Impressions": 1392,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 393",
+      "Channel": "Display",
+      "Impressions": 1393,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 394",
+      "Channel": "Partners",
+      "Impressions": 1394,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 395",
+      "Channel": "Search",
+      "Impressions": 1395,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 396",
+      "Channel": "Social",
+      "Impressions": 1396,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 397",
+      "Channel": "Email",
+      "Impressions": 1397,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 398",
+      "Channel": "Display",
+      "Impressions": 1398,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 399",
+      "Channel": "Partners",
+      "Impressions": 1399,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 400",
+      "Channel": "Search",
+      "Impressions": 1400,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 401",
+      "Channel": "Social",
+      "Impressions": 1401,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 402",
+      "Channel": "Email",
+      "Impressions": 1402,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 403",
+      "Channel": "Display",
+      "Impressions": 1403,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 404",
+      "Channel": "Partners",
+      "Impressions": 1404,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 405",
+      "Channel": "Search",
+      "Impressions": 1405,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 406",
+      "Channel": "Social",
+      "Impressions": 1406,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 407",
+      "Channel": "Email",
+      "Impressions": 1407,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 408",
+      "Channel": "Display",
+      "Impressions": 1408,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 409",
+      "Channel": "Partners",
+      "Impressions": 1409,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 410",
+      "Channel": "Search",
+      "Impressions": 1410,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 411",
+      "Channel": "Social",
+      "Impressions": 1411,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 412",
+      "Channel": "Email",
+      "Impressions": 1412,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 413",
+      "Channel": "Display",
+      "Impressions": 1413,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 414",
+      "Channel": "Partners",
+      "Impressions": 1414,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 415",
+      "Channel": "Search",
+      "Impressions": 1415,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 416",
+      "Channel": "Social",
+      "Impressions": 1416,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 417",
+      "Channel": "Email",
+      "Impressions": 1417,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 418",
+      "Channel": "Display",
+      "Impressions": 1418,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 419",
+      "Channel": "Partners",
+      "Impressions": 1419,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 420",
+      "Channel": "Search",
+      "Impressions": 1420,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 421",
+      "Channel": "Social",
+      "Impressions": 1421,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 422",
+      "Channel": "Email",
+      "Impressions": 1422,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 423",
+      "Channel": "Display",
+      "Impressions": 1423,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 424",
+      "Channel": "Partners",
+      "Impressions": 1424,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 425",
+      "Channel": "Search",
+      "Impressions": 1425,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 426",
+      "Channel": "Social",
+      "Impressions": 1426,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 427",
+      "Channel": "Email",
+      "Impressions": 1427,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 428",
+      "Channel": "Display",
+      "Impressions": 1428,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 429",
+      "Channel": "Partners",
+      "Impressions": 1429,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 430",
+      "Channel": "Search",
+      "Impressions": 1430,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 431",
+      "Channel": "Social",
+      "Impressions": 1431,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 432",
+      "Channel": "Email",
+      "Impressions": 1432,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 433",
+      "Channel": "Display",
+      "Impressions": 1433,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 434",
+      "Channel": "Partners",
+      "Impressions": 1434,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 435",
+      "Channel": "Search",
+      "Impressions": 1435,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 436",
+      "Channel": "Social",
+      "Impressions": 1436,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 437",
+      "Channel": "Email",
+      "Impressions": 1437,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 438",
+      "Channel": "Display",
+      "Impressions": 1438,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 439",
+      "Channel": "Partners",
+      "Impressions": 1439,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 440",
+      "Channel": "Search",
+      "Impressions": 1440,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 441",
+      "Channel": "Social",
+      "Impressions": 1441,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 442",
+      "Channel": "Email",
+      "Impressions": 1442,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 443",
+      "Channel": "Display",
+      "Impressions": 1443,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 444",
+      "Channel": "Partners",
+      "Impressions": 1444,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 445",
+      "Channel": "Search",
+      "Impressions": 1445,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 446",
+      "Channel": "Social",
+      "Impressions": 1446,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 447",
+      "Channel": "Email",
+      "Impressions": 1447,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 448",
+      "Channel": "Display",
+      "Impressions": 1448,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 449",
+      "Channel": "Partners",
+      "Impressions": 1449,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 450",
+      "Channel": "Search",
+      "Impressions": 1450,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 451",
+      "Channel": "Social",
+      "Impressions": 1451,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 452",
+      "Channel": "Email",
+      "Impressions": 1452,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 453",
+      "Channel": "Display",
+      "Impressions": 1453,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 454",
+      "Channel": "Partners",
+      "Impressions": 1454,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 455",
+      "Channel": "Search",
+      "Impressions": 1455,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 456",
+      "Channel": "Social",
+      "Impressions": 1456,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 457",
+      "Channel": "Email",
+      "Impressions": 1457,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 458",
+      "Channel": "Display",
+      "Impressions": 1458,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 459",
+      "Channel": "Partners",
+      "Impressions": 1459,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 460",
+      "Channel": "Search",
+      "Impressions": 1460,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 461",
+      "Channel": "Social",
+      "Impressions": 1461,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 462",
+      "Channel": "Email",
+      "Impressions": 1462,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 463",
+      "Channel": "Display",
+      "Impressions": 1463,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 464",
+      "Channel": "Partners",
+      "Impressions": 1464,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 465",
+      "Channel": "Search",
+      "Impressions": 1465,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 466",
+      "Channel": "Social",
+      "Impressions": 1466,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 467",
+      "Channel": "Email",
+      "Impressions": 1467,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 468",
+      "Channel": "Display",
+      "Impressions": 1468,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 469",
+      "Channel": "Partners",
+      "Impressions": 1469,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 470",
+      "Channel": "Search",
+      "Impressions": 1470,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 471",
+      "Channel": "Social",
+      "Impressions": 1471,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 472",
+      "Channel": "Email",
+      "Impressions": 1472,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 473",
+      "Channel": "Display",
+      "Impressions": 1473,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 474",
+      "Channel": "Partners",
+      "Impressions": 1474,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 475",
+      "Channel": "Search",
+      "Impressions": 1475,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 476",
+      "Channel": "Social",
+      "Impressions": 1476,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 477",
+      "Channel": "Email",
+      "Impressions": 1477,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 478",
+      "Channel": "Display",
+      "Impressions": 1478,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 479",
+      "Channel": "Partners",
+      "Impressions": 1479,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 480",
+      "Channel": "Search",
+      "Impressions": 1480,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 481",
+      "Channel": "Social",
+      "Impressions": 1481,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 482",
+      "Channel": "Email",
+      "Impressions": 1482,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 483",
+      "Channel": "Display",
+      "Impressions": 1483,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 484",
+      "Channel": "Partners",
+      "Impressions": 1484,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 485",
+      "Channel": "Search",
+      "Impressions": 1485,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 486",
+      "Channel": "Social",
+      "Impressions": 1486,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 487",
+      "Channel": "Email",
+      "Impressions": 1487,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 488",
+      "Channel": "Display",
+      "Impressions": 1488,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 489",
+      "Channel": "Partners",
+      "Impressions": 1489,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 490",
+      "Channel": "Search",
+      "Impressions": 1490,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 491",
+      "Channel": "Social",
+      "Impressions": 1491,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 492",
+      "Channel": "Email",
+      "Impressions": 1492,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 493",
+      "Channel": "Display",
+      "Impressions": 1493,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 494",
+      "Channel": "Partners",
+      "Impressions": 1494,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 495",
+      "Channel": "Search",
+      "Impressions": 1495,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 496",
+      "Channel": "Social",
+      "Impressions": 1496,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Campaign 497",
+      "Channel": "Email",
+      "Impressions": 1497,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Campaign 498",
+      "Channel": "Display",
+      "Impressions": 1498,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Campaign 499",
+      "Channel": "Partners",
+      "Impressions": 1499,
+      "Clicks": 50,
+      "Spend": 200,
+      "Leads": 10,
+      "Revenue": 600
+    }
+  ],
+  "fields": [
+    "Date",
+    "Campaign",
+    "Channel",
+    "Impressions",
+    "Clicks",
+    "Spend",
+    "Leads",
+    "Revenue"
+  ],
+  "dimension": "Channel",
+  "config": {
+    "company": "Northstar (fictional sample)",
+    "currency": "USD",
+    "start": "2026-10-15",
+    "end": "2026-12-31",
+    "group": "All"
+  },
+  "source": {
+    "file": "marketing-five-groups-500-rows.xlsx",
+    "sheet": "Data",
+    "headerRow": 1,
+    "records": 500,
+    "fictional": true
+  },
+  "expected": {
+    "records": 500,
+    "values": [
+      100000,
+      624750,
+      25000,
+      5000,
+      300000,
+      0.040016006402561026,
+      4.0,
+      20.0,
+      3.0
+    ]
+  },
+  "filterExpectations": {
+    "group": {
+      "selection": "Display",
+      "records": 100,
+      "values": [
+        20000,
+        125050,
+        5000,
+        1000,
+        60000,
+        0.03998400639744103,
+        4.0,
+        20.0,
+        3.0
+      ]
+    },
+    "period": {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "records": 167,
+      "values": [
+        33400,
+        208750,
+        8350,
+        1670,
+        100200,
+        0.04,
+        4.0,
+        20.0,
+        3.0
+      ]
+    }
+  }
+}

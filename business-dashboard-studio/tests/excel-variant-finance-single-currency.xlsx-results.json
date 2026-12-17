@@ -1,0 +1,55 @@
+{
+  "engine": "@oai/artifact-tool",
+  "nativeAppsTested": false,
+  "checks": [
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-single-currency.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

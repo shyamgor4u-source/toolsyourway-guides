@@ -1,0 +1,61 @@
+{
+  "engine": "@oai/artifact-tool",
+  "nativeAppsTested": false,
+  "checks": [
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/navy/marketing-reversed.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

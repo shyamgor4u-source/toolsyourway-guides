@@ -1,0 +1,167 @@
+{
+  "role": "marketing",
+  "rows": [
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Launch",
+      "Channel": "Search",
+      "Impressions": 10000,
+      "Clicks": 500,
+      "Spend": 1000,
+      "Leads": 25,
+      "Revenue": 4000
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Always on",
+      "Channel": "Social",
+      "Impressions": 13000,
+      "Clicks": 600,
+      "Spend": 1300,
+      "Leads": 30,
+      "Revenue": 5000
+    },
+    {
+      "Date": "2026-10-15",
+      "Campaign": "Retargeting",
+      "Channel": "Email",
+      "Impressions": 16000,
+      "Clicks": 700,
+      "Spend": 1600,
+      "Leads": 35,
+      "Revenue": 6000
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Launch",
+      "Channel": "Search",
+      "Impressions": 12000,
+      "Clicks": 500,
+      "Spend": 1000,
+      "Leads": 25,
+      "Revenue": 4000
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Always on",
+      "Channel": "Social",
+      "Impressions": 15000,
+      "Clicks": 600,
+      "Spend": 1300,
+      "Leads": 30,
+      "Revenue": 5000
+    },
+    {
+      "Date": "2026-11-15",
+      "Campaign": "Retargeting",
+      "Channel": "Email",
+      "Impressions": 18000,
+      "Clicks": 700,
+      "Spend": 1600,
+      "Leads": 35,
+      "Revenue": 6000
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Launch",
+      "Channel": "Search",
+      "Impressions": 14000,
+      "Clicks": 500,
+      "Spend": 1000,
+      "Leads": 25,
+      "Revenue": 4000
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Always on",
+      "Channel": "Social",
+      "Impressions": 17000,
+      "Clicks": 600,
+      "Spend": 1300,
+      "Leads": 30,
+      "Revenue": 5000
+    },
+    {
+      "Date": "2026-12-15",
+      "Campaign": "Retargeting",
+      "Channel": "Email",
+      "Impressions": 20000,
+      "Clicks": 700,
+      "Spend": 1600,
+      "Leads": 35,
+      "Revenue": 6000
+    }
+  ],
+  "fields": [
+    "Date",
+    "Campaign",
+    "Channel",
+    "Impressions",
+    "Clicks",
+    "Spend",
+    "Leads",
+    "Revenue"
+  ],
+  "dimension": "Channel",
+  "config": {
+    "company": "Northstar (fictional sample)",
+    "currency": "USD",
+    "start": "2026-10-15",
+    "end": "2026-12-31",
+    "group": "All"
+  },
+  "source": {
+    "file": "marketing-renamed.xlsx",
+    "sheet": "Unrelated report title",
+    "headerRow": 1,
+    "records": 9,
+    "fictional": true
+  },
+  "expected": {
+    "records": 9,
+    "values": [
+      11700,
+      135000,
+      5400,
+      270,
+      45000,
+      0.04,
+      2.1666666666666665,
+      43.333333333333336,
+      3.8461538461538463
+    ]
+  },
+  "filterExpectations": {
+    "group": {
+      "selection": "Email",
+      "records": 3,
+      "values": [
+        4800,
+        54000,
+        2100,
+        105,
+        18000,
+        0.03888888888888889,
+        2.2857142857142856,
+        45.714285714285715,
+        3.75
+      ]
+    },
+    "period": {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "records": 3,
+      "values": [
+        3900,
+        45000,
+        1800,
+        90,
+        15000,
+        0.04,
+        2.1666666666666665,
+        43.333333333333336,
+        3.8461538461538463
+      ]
+    }
+  }
+}

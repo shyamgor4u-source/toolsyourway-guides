@@ -1,0 +1,1057 @@
+{
+  "engine": "@oai/artifact-tool",
+  "nativeAppsTested": false,
+  "checks": [
+    {
+      "name": "finance/ivory/finance-base.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-base.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-renamed.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-aliases.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-reversed.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Revenue",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Profit",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Profit margin",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-extra-notes.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Revenue",
+      "actual": 271000,
+      "expected": 271000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Expenses",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Profit",
+      "actual": 179200,
+      "expected": 179200,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Expense budget",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Budget variance",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Profit margin",
+      "actual": 0.6612546125461255,
+      "expected": 0.6612546125461255,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Budget used",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-changed-values.xlsx Budget variance %",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Revenue",
+      "actual": 383400,
+      "expected": 383400,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Expenses",
+      "actual": 219600,
+      "expected": 219600,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Profit",
+      "actual": 163800,
+      "expected": 163800,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Expense budget",
+      "actual": 252000,
+      "expected": 252000,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Budget variance",
+      "actual": 32400,
+      "expected": 32400,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Profit margin",
+      "actual": 0.4272300469483568,
+      "expected": 0.4272300469483568,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Budget used",
+      "actual": 0.8714285714285714,
+      "expected": 0.8714285714285714,
+      "passed": true
+    },
+    {
+      "name": "finance/ivory/finance-twelve-months.xlsx Budget variance %",
+      "actual": 0.12857142857142856,
+      "expected": 0.12857142857142856,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-base.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-renamed.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-aliases.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-reversed.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Spend",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Cost per click",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Cost per lead",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-extra-notes.xlsx Attributed ROAS",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Spend",
+      "actual": 12700,
+      "expected": 12700,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Impressions",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Clicks",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Leads",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Attributed revenue",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Click-through rate",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Cost per click",
+      "actual": 2.3518518518518516,
+      "expected": 2.3518518518518516,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Cost per lead",
+      "actual": 47.03703703703704,
+      "expected": 47.03703703703704,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-changed-values.xlsx Attributed ROAS",
+      "actual": 3.543307086614173,
+      "expected": 3.543307086614173,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Spend",
+      "actual": 100000,
+      "expected": 100000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Impressions",
+      "actual": 624750,
+      "expected": 624750,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Clicks",
+      "actual": 25000,
+      "expected": 25000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Leads",
+      "actual": 5000,
+      "expected": 5000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Attributed revenue",
+      "actual": 300000,
+      "expected": 300000,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Click-through rate",
+      "actual": 0.040016006402561026,
+      "expected": 0.040016006402561026,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Cost per click",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Cost per lead",
+      "actual": 20,
+      "expected": 20,
+      "passed": true
+    },
+    {
+      "name": "marketing/ivory/marketing-five-groups-500-rows.xlsx Attributed ROAS",
+      "actual": 3,
+      "expected": 3,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-base.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-renamed.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-aliases.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-reversed.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Open pipeline value",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-extra-notes.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Open pipeline value",
+      "actual": 70800,
+      "expected": 70800,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Won deal value",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Open deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Won deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Closed-deal win rate",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Closed deals",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Average won deal",
+      "actual": 7400,
+      "expected": 7400,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-changed-values.xlsx Lost deals",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Open pipeline value",
+      "actual": 876583,
+      "expected": 876583,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Won deal value",
+      "actual": 876750,
+      "expected": 876750,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Open deals",
+      "actual": 167,
+      "expected": 167,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Won deals",
+      "actual": 167,
+      "expected": 167,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Closed-deal win rate",
+      "actual": 0.5015015015015015,
+      "expected": 0.5015015015015015,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Closed deals",
+      "actual": 333,
+      "expected": 333,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Average won deal",
+      "actual": 5250,
+      "expected": 5250,
+      "passed": true
+    },
+    {
+      "name": "sales/ivory/sales-five-groups-500-rows.xlsx Lost deals",
+      "actual": 166,
+      "expected": 166,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

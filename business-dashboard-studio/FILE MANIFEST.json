@@ -1,0 +1,778 @@
+{
+  ".gitignore": {
+    "bytes": 36,
+    "sha256": "f26e256e34675221eae866c9e559713dcfa010c787da183ae9ebeeccc45d7427"
+  },
+  "bi/looker-studio/finance-fields.md": {
+    "bytes": 1248,
+    "sha256": "4434982adcc27d2ed0757d9ec65d566131a86ec69f1bee24ad105caba24be701"
+  },
+  "bi/looker-studio/marketing-fields.md": {
+    "bytes": 1249,
+    "sha256": "bc5ddaf20a73ba7033c69f735e72d23635e55ba10d9b4e145ec9b7939c5595f9"
+  },
+  "bi/looker-studio/sales-fields.md": {
+    "bytes": 1661,
+    "sha256": "62385bbb363062ef820bee5b919a846e5af37fa47a2125cfdc18bb5afdf0519f"
+  },
+  "bi/power-bi/finance-measures.dax": {
+    "bytes": 430,
+    "sha256": "55cd19443442222f8c641aa7ed411a897e813d0a12bd377bdba2ab602db33c39"
+  },
+  "bi/power-bi/ivory-theme.json": {
+    "bytes": 222,
+    "sha256": "f783414eb4375f74e373ecb5d1365da077befa235015d0095875fa47d6aeef75"
+  },
+  "bi/power-bi/marketing-measures.dax": {
+    "bytes": 429,
+    "sha256": "21b3d6ee6bdd5eba5b4d08abe202a3622121c74ed0a24ed9a0d83d4eb2e911cb"
+  },
+  "bi/power-bi/navy-theme.json": {
+    "bytes": 221,
+    "sha256": "6b3f9c11ef429c59fe7af521657973b9722ed8d9a04b62825a21f508781d6478"
+  },
+  "bi/power-bi/sales-measures.dax": {
+    "bytes": 869,
+    "sha256": "d092e5a48270f245834a78cfd02569d5115edfd1be008c9c1e3fb9a5cfb6062a"
+  },
+  "guides/FINANCE.md": {
+    "bytes": 3091,
+    "sha256": "f57c9745ca236789fee6c08d64352774d2a560ab87472b9a46dfdc3d381e4042"
+  },
+  "guides/LOOKER-STUDIO.md": {
+    "bytes": 4108,
+    "sha256": "89ebedf1a4e14859214b8cd9565619d19a08717f6a3801c46290294acf8ba589"
+  },
+  "guides/MARKETING.md": {
+    "bytes": 2690,
+    "sha256": "e76a61c5e4df8b7cfbafd3cce987458e86884eec6a7f0ae97e53aa48d18a6823"
+  },
+  "guides/POWER-BI.md": {
+    "bytes": 5295,
+    "sha256": "4070e8c328ca29f153ce285d276ee26ea9ede88cdb7382ed117372c106914f74"
+  },
+  "guides/REBUILD.md": {
+    "bytes": 3376,
+    "sha256": "b6e2b31982ba753d8c485d3e3fc7a6636a9de180fdab82b023df8af0d1409f42"
+  },
+  "guides/REFRESH.md": {
+    "bytes": 3373,
+    "sha256": "7d760f6534c466de092ed44d8efa2e45f853054dc24ffc96282cfe917d2faf02"
+  },
+  "guides/SALES.md": {
+    "bytes": 2641,
+    "sha256": "78ce9f0144f696a502a22ebb271a75a7ff5e39f420665c784e7e4d50a9850ece"
+  },
+  "guides/START-HERE.md": {
+    "bytes": 3914,
+    "sha256": "0fb71d222d19e105df741bdf3b7650779e773508f56f4417753cc1a2e91a2f10"
+  },
+  "outputs/release-010/finance-Import.csv": {
+    "bytes": 890,
+    "sha256": "07a38724ec9dd3d74d9b5b87da3b5daa622d41cf3d58874566a6be4aa6e256f8"
+  },
+  "outputs/release-010/finance-Import.png": {
+    "bytes": 18054,
+    "sha256": "6abb101748e774d5640d6a0433fcb104183d7adc7645c4dae079ce9081194ffb"
+  },
+  "outputs/release-010/finance-Import.xlsx": {
+    "bytes": 5369,
+    "sha256": "43102e05ed52d6d9d9c8e3fce87c4ecac6be15fef13be7bc87b7cb41d554f94c"
+  },
+  "outputs/release-010/finance-ivory-Dashboard.png": {
+    "bytes": 75403,
+    "sha256": "06150da226cf301945fb243cd964a3876d5fe6d24f2646b36908b4e7bacc0b3b"
+  },
+  "outputs/release-010/finance-ivory-Model.png": {
+    "bytes": 44302,
+    "sha256": "1c399811653832e923f4b47904ce23ba3ee201b9436c80eb146c3a2084f4d6c7"
+  },
+  "outputs/release-010/finance-ivory-Source.png": {
+    "bytes": 30042,
+    "sha256": "5c9c022ac7d1c48dbbb78f2722095f69d961ef09816fa57c53555c5abec4f7fa"
+  },
+  "outputs/release-010/finance-ivory-START-HERE.png": {
+    "bytes": 45978,
+    "sha256": "9be5e8275d78f5862150e06f2f79a91598494192afb493e9146ca6dac38ec597"
+  },
+  "outputs/release-010/finance-ivory.xlsx": {
+    "bytes": 52010,
+    "sha256": "94f9cfffd88c079552ab05a2b130850371b04ca8edd22b52d91f43c343180fbc"
+  },
+  "outputs/release-010/finance-navy-Dashboard.png": {
+    "bytes": 75591,
+    "sha256": "5c754a0c0c5caa8ce5c4ce5ce2ae818cb34648298764889027f198bd1c6f053d"
+  },
+  "outputs/release-010/finance-navy-Model.png": {
+    "bytes": 43874,
+    "sha256": "744ac2e6403a3cb23139dbc5f52f518f831315fb374fb283bd5692f9abcffc39"
+  },
+  "outputs/release-010/finance-navy-Source.png": {
+    "bytes": 30101,
+    "sha256": "1931362eed6e8b5c16094053161729f16ef213c021e02c5d78661c79497a89ff"
+  },
+  "outputs/release-010/finance-navy-START-HERE.png": {
+    "bytes": 45989,
+    "sha256": "76f8e571e103bee82d27bf627c06f6bbb6a1f6535680001549017645cd4c887a"
+  },
+  "outputs/release-010/finance-navy.xlsx": {
+    "bytes": 52028,
+    "sha256": "6a5f9b5cfb62a8f3efdbf77d3932ab0428c6349e94e4157938197696174c63c0"
+  },
+  "outputs/release-010/marketing-Import.csv": {
+    "bytes": 514,
+    "sha256": "3f70c3862091f883b446362b39bb8b2317c12019f2d58366776b141aacb846f8"
+  },
+  "outputs/release-010/marketing-Import.png": {
+    "bytes": 19466,
+    "sha256": "4cf689eee79221cd2317a73d73c906dff0028a2c94f0bc11154817252d54ba31"
+  },
+  "outputs/release-010/marketing-Import.xlsx": {
+    "bytes": 5228,
+    "sha256": "e07476587cb9b27c1ad51c71653a0b2abf5aa37dc4770d835e8b96f9571b7183"
+  },
+  "outputs/release-010/marketing-ivory-Dashboard.png": {
+    "bytes": 69847,
+    "sha256": "b8e829204674866fa3bd16cf85818ebe23459c5eaa828ac46cfd05dafe82d62d"
+  },
+  "outputs/release-010/marketing-ivory-Model.png": {
+    "bytes": 43278,
+    "sha256": "a106b36995fca97dd8f32891e030949c3406ef3ba77921895b52d49e7a4860f8"
+  },
+  "outputs/release-010/marketing-ivory-Source.png": {
+    "bytes": 30325,
+    "sha256": "4249c9c464245305dc1f75177d0dbca95ddda169c9dba93e95cd9eb94a0f1043"
+  },
+  "outputs/release-010/marketing-ivory-START-HERE.png": {
+    "bytes": 45588,
+    "sha256": "227c1cd75beb7ac6d01f92019b157d452fa79ca90d5dc3b5d6415104281bc4f4"
+  },
+  "outputs/release-010/marketing-ivory.xlsx": {
+    "bytes": 61873,
+    "sha256": "469929c4a5e8036b73a7629285aa2cc51707b185027040ab74011034b78121d6"
+  },
+  "outputs/release-010/marketing-navy-Dashboard.png": {
+    "bytes": 70023,
+    "sha256": "64b890d523930f2e083f9582be51fa441d83fa68b31fa43ffd052218d93f8651"
+  },
+  "outputs/release-010/marketing-navy-Model.png": {
+    "bytes": 43306,
+    "sha256": "16f70cb5e95ab37f19b941d27dcf47ce2a7e78a4776cb8115cf0e1a227d78174"
+  },
+  "outputs/release-010/marketing-navy-Source.png": {
+    "bytes": 30384,
+    "sha256": "0d4dbf5b5e12fef53c50bb017a3f4ac3c127ff50ef4629b9594d3d4ac27f10c0"
+  },
+  "outputs/release-010/marketing-navy-START-HERE.png": {
+    "bytes": 45598,
+    "sha256": "845f9d1e5aab6b6025f1627a0f65236cf73e9c1b20968a6d7003ba4e18bc5557"
+  },
+  "outputs/release-010/marketing-navy.xlsx": {
+    "bytes": 61897,
+    "sha256": "4c521d486b16b278cee465f585539e5df17d47e773d5c3b78df6a435e607605f"
+  },
+  "outputs/release-010/sales-Import.csv": {
+    "bytes": 1328,
+    "sha256": "6b305615701510ed34241ca512b2cf7d500a7b350111ec8ea08e2a3ac02cee0a"
+  },
+  "outputs/release-010/sales-Import.png": {
+    "bytes": 17820,
+    "sha256": "9bb0d8b8b727a7f88f1123a5f6dc399f05a7d747e809bd2707047c98b1a0533c"
+  },
+  "outputs/release-010/sales-Import.xlsx": {
+    "bytes": 5665,
+    "sha256": "4b16c30b999106ced20d7f71496a63dff968f546c8149c2e64af716af7ef3395"
+  },
+  "outputs/release-010/sales-ivory-Dashboard.png": {
+    "bytes": 77971,
+    "sha256": "c5b0c49216f38b0b664c10aab1359f3ac0be2b692681cef1e8b82ef87fe3be6d"
+  },
+  "outputs/release-010/sales-ivory-Model.png": {
+    "bytes": 41819,
+    "sha256": "48cd55e650813aeb3e91157cd6bbc55148ff95534ead11b56fb2b4fb0da0fd4b"
+  },
+  "outputs/release-010/sales-ivory-Source.png": {
+    "bytes": 30545,
+    "sha256": "8b3668f00afc14bc5fa474e2925577e7d177140e45bdd6aa2074f77cdb176c0c"
+  },
+  "outputs/release-010/sales-ivory-START-HERE.png": {
+    "bytes": 45725,
+    "sha256": "bec9b0042ea2951791fb1e5cf8c966a4f8f227d44c31401a0489d69a457c3a87"
+  },
+  "outputs/release-010/sales-ivory.xlsx": {
+    "bytes": 52804,
+    "sha256": "5782076bfaae26e76dfb268b010ad986c03544563ed4a36398ea6500cf485fab"
+  },
+  "outputs/release-010/sales-navy-Dashboard.png": {
+    "bytes": 78335,
+    "sha256": "2c2e2b5cdf4cf9d6c8abbc45269fe2d048a135e7ab1bd292d85fb7c179f07a55"
+  },
+  "outputs/release-010/sales-navy-Model.png": {
+    "bytes": 41845,
+    "sha256": "115422dbd30aab7d88209561b86a97b8d846943e8d1cdb6c33729ece3d79ad6f"
+  },
+  "outputs/release-010/sales-navy-Source.png": {
+    "bytes": 30631,
+    "sha256": "1ed632ba86b762cee9b22abb5be935af551fb5fb50abbff2b04afee47b101f48"
+  },
+  "outputs/release-010/sales-navy-START-HERE.png": {
+    "bytes": 45736,
+    "sha256": "1808870b73efdc44d9c9741ca3345cabbc2785dffbf7cf84d4256def95148156"
+  },
+  "outputs/release-010/sales-navy.xlsx": {
+    "bytes": 52840,
+    "sha256": "abb0a006dec20abc7f22f794b02177f12c0d77ad7c176f0799c59dab3ae306b4"
+  },
+  "README.md": {
+    "bytes": 2572,
+    "sha256": "3e107dea7adef7c7279ed26763a77d67687d262e6b550878eba435777db266eb"
+  },
+  "RELEASE STATUS.json": {
+    "bytes": 1368,
+    "sha256": "e8fbab0fae9e5b0faac1f330182f71ea4eaf1b594693f2d4ef5168675129b6a8"
+  },
+  "sample/finance.json": {
+    "bytes": 4343,
+    "sha256": "44bf5583401fbd4d1f4b06bc5eeed9f51608b9c9964316a625b39c754328c5fb"
+  },
+  "sample/marketing.json": {
+    "bytes": 3181,
+    "sha256": "d32b61d2ae83d216dbf8a64446b0a42be0dfe93c506e58d6d6301bca603cef43"
+  },
+  "sample/sales.json": {
+    "bytes": 5667,
+    "sha256": "a963d83d56e2c710858ce144a83dd350c87660b9eda0ade79162e4845abe01e8"
+  },
+  "scripts/build_bi_imports.mjs": {
+    "bytes": 2096,
+    "sha256": "641c5d5e8baf437ae27e60eb80d25166abeb4e0f9afdc27c29e96ace7294bcff"
+  },
+  "scripts/build_dashboards.mjs": {
+    "bytes": 21007,
+    "sha256": "382629cc573847967bf40ff8657dd2d5ff3899f0b7f19af5153dbc0a0e262ab5"
+  },
+  "scripts/create_bi_kits.py": {
+    "bytes": 5767,
+    "sha256": "8616ab72fa7d08d93e4dbf2cf967b0f4c474e143797277eadf978323aabc1b7b"
+  },
+  "scripts/data_pipeline.py": {
+    "bytes": 8881,
+    "sha256": "dad755c06de087dc97bd4ea3d8d32d371a7bf3bc186dfe33d84d65cde09c20e3"
+  },
+  "scripts/finish_files.py": {
+    "bytes": 2742,
+    "sha256": "75ebddd6e01d2d6d9d97510e4d1a30e2114851adf49a7e73376609520c24541a"
+  },
+  "scripts/package_release.py": {
+    "bytes": 6749,
+    "sha256": "4244d26b65e7518b0fce3359b18d6b6ddaddbdb72b83328d1e9d9757e715cd58"
+  },
+  "scripts/schema_inspector.py": {
+    "bytes": 7556,
+    "sha256": "100f009427eb03465445ba7272945c594d41acdb59f6d42fec45b4e40eced525"
+  },
+  "skill/tyw-business-dashboard-studio/SKILL.md": {
+    "bytes": 6304,
+    "sha256": "abb01e8bddc42593685d2855a34850d6c1c65999d752dc0af6d6cdd782c833a2"
+  },
+  "tests/bi-import-results.json": {
+    "bytes": 534,
+    "sha256": "3f8ba4a2fe1c2922d72b748bedcb1fa8cfe02ac06c3ebffa7e41e2f8c7e72758"
+  },
+  "tests/create_fixtures.mjs": {
+    "bytes": 5468,
+    "sha256": "bc8ad2811ddef9bb94771eeefa9dc93042329985fcbbea00db7653fe52fd11fa"
+  },
+  "tests/custom-payload.json": {
+    "bytes": 3188,
+    "sha256": "58009b90c52443960bf14030887067087284fda4d8f50f3434693a235e4f043c"
+  },
+  "tests/data-results.json": {
+    "bytes": 11336,
+    "sha256": "fc91b9a1f80fcbbc00399af263c000e0211378bc16abbb20b5c9e0494de93d24"
+  },
+  "tests/excel-custom-results.json": {
+    "bytes": 1529,
+    "sha256": "3859b8d02558b87fabd02c61fba628970945d4f7b0b65d0fbccb7d746da8f403"
+  },
+  "tests/excel-custom.log": {
+    "bytes": 257,
+    "sha256": "962535d278b8761da610941daad9ea45cb55ed57c3ca3ca2e5d4005ad6336b18"
+  },
+  "tests/excel-finance-refresh.log": {
+    "bytes": 478,
+    "sha256": "55efd6ca6e44c742d8486c4291efe5ad5d12f1b93fdd18e1cf0b3816ef5ac759"
+  },
+  "tests/excel-samples-finance-results.json": {
+    "bytes": 6529,
+    "sha256": "0a9c2c93e62988e8aed584fd4d88a0ef533292d9e51e4e06ccdbb4a362376acd"
+  },
+  "tests/excel-samples-results.json": {
+    "bytes": 19498,
+    "sha256": "1a47a7eb71bdee935952a421f58614f7ac6d90655a632756582e63ca1373f23e"
+  },
+  "tests/excel-samples.log": {
+    "bytes": 1345,
+    "sha256": "d762e6cc2157cd5537d334c593c7f84ab03213c81dce225b128fb709a7f9cf97"
+  },
+  "tests/excel-single-currency.log": {
+    "bytes": 266,
+    "sha256": "fc7bdb8ccfb8e64d2dd92a5df9fb62ae51a1089354afae85b4d8e6344854f82b"
+  },
+  "tests/excel-variant-finance-single-currency.xlsx-results.json": {
+    "bytes": 1422,
+    "sha256": "d550dd77f6bc35eb4cfa6a6d402b2a7954b1a1a47272848395290e4e265c5591"
+  },
+  "tests/excel-variants-results.json": {
+    "bytes": 27230,
+    "sha256": "9def6d061b216f1ca50ba8452a21923cdd51719e5fd6cba7196fb0b7450caf93"
+  },
+  "tests/excel-variants.log": {
+    "bytes": 4579,
+    "sha256": "daa57b774825b11d4c9c6a016c35c99c050aaa7b228c96f6d1c32cf00a9a69b8"
+  },
+  "tests/export-values-results.json": {
+    "bytes": 38871,
+    "sha256": "7b2ca140aa4019ed5f117bf300dda2c2241cc77d70ed5b8faba62e24ffd1cca1"
+  },
+  "tests/file-checks.json": {
+    "bytes": 25782,
+    "sha256": "ac84e7583ee3903356c7aea4b8e7f8af7355c4e9de2f969934cbdfdea1c27667"
+  },
+  "tests/finance-ivory-style-check.json": {
+    "bytes": 2987,
+    "sha256": "2df8a4dc8a5b6b74d06ba8898a67d0ecc6cc634aa7570c18fb5446f64d7367a2"
+  },
+  "tests/finance-navy-style-check.json": {
+    "bytes": 2986,
+    "sha256": "5f9b175715e3fc3bec43927d5dffce30885098f9f37cb279eb40d5d7aaf83053"
+  },
+  "tests/fixture-build.log": {
+    "bytes": 9442,
+    "sha256": "90626412020885d26e7ebdca49a54d0c8be829a70de05959adf91e778d660d37"
+  },
+  "tests/fixtures/cases.json": {
+    "bytes": 5259,
+    "sha256": "0a9dee7ca9641f099a2fd0dde719a5bdd6eb936171ee59934d213fa487c95e4a"
+  },
+  "tests/fixtures/finance-aliases.xlsx": {
+    "bytes": 4082,
+    "sha256": "a017b7ba78a8bb7cdca989db8a5eb83719d1cbf482c193c8f22e18b037fcb450"
+  },
+  "tests/fixtures/finance-ambiguous-date.xlsx": {
+    "bytes": 4005,
+    "sha256": "3c62df0fe4ff32b0b2abbb060706dd9f33c2e3f2d8b5ec11471f9c45509e4610"
+  },
+  "tests/fixtures/finance-base.xlsx": {
+    "bytes": 3996,
+    "sha256": "d514ccf28101253d9c01edb1c5efe33d07c2d270d274d4ff7d2a9da4ffce8e77"
+  },
+  "tests/fixtures/finance-changed-values.xlsx": {
+    "bytes": 3995,
+    "sha256": "cc96909fcb8c1e7724d485657c88d84f9674382b740daba205e71f0314d788c5"
+  },
+  "tests/fixtures/finance-duplicate-key.xlsx": {
+    "bytes": 4025,
+    "sha256": "cca09deefb44c4bf64a91939e167c997589a347ec42a5b65e7fb7cf280547767"
+  },
+  "tests/fixtures/finance-extra-notes.xlsx": {
+    "bytes": 4196,
+    "sha256": "403f373d92231e768e76fea739de6285979063b7dff93c59d5928190d63e53c3"
+  },
+  "tests/fixtures/finance-formula-source.xlsx": {
+    "bytes": 4013,
+    "sha256": "1d80087ab7d96f374fcaca20db26a4a64c8e4d0f25106c77c23854c8be71cadf"
+  },
+  "tests/fixtures/finance-missing-number.xlsx": {
+    "bytes": 4000,
+    "sha256": "7f0d48675db9ffc381b1925379ba6de871172f9d83ff13d9e6bdec2d2d9d37ce"
+  },
+  "tests/fixtures/finance-mixed-currency.xlsx": {
+    "bytes": 4076,
+    "sha256": "5f4a2570d75630837d89025c6f2e6e4042b8f3f669f806bfe7c56bbde4debe66"
+  },
+  "tests/fixtures/finance-negative-number.xlsx": {
+    "bytes": 4002,
+    "sha256": "cc991e4a5828d8e21a494189b10e692e4e81f4fe286ce2b21f10bd02ec9f183a"
+  },
+  "tests/fixtures/finance-renamed.xlsx": {
+    "bytes": 4009,
+    "sha256": "84008b42918621021183455942e94384afb8ff9f7639fadc7510e23285d36b1b"
+  },
+  "tests/fixtures/finance-reversed.xlsx": {
+    "bytes": 4071,
+    "sha256": "c87145aa6fc85c634b76e7e4da28efa01259abdc43dba670fed799fafc0b471c"
+  },
+  "tests/fixtures/finance-single-currency.xlsx": {
+    "bytes": 4066,
+    "sha256": "1b1806c87f49bbf453494bc86254b6d260f8884ddbec621ba6701fdda56f5b94"
+  },
+  "tests/fixtures/finance-twelve-months.xlsx": {
+    "bytes": 4370,
+    "sha256": "6d9aee6fd58d0a384fd8ee590e19a523e8e4d46143857e5fea590569a4110364"
+  },
+  "tests/fixtures/marketing-aliases.xlsx": {
+    "bytes": 3940,
+    "sha256": "1311c7144dfa6f09bc55aaefaa1b68e9198cd5dc3bbb4eb58a129b84f0d91b48"
+  },
+  "tests/fixtures/marketing-ambiguous-date.xlsx": {
+    "bytes": 3835,
+    "sha256": "0dd5d29b3be5bdb95e6ab13df70bf88709676ff66c1187eafd520f2ac689053b"
+  },
+  "tests/fixtures/marketing-base.xlsx": {
+    "bytes": 3831,
+    "sha256": "7d4e841e09cd12837b09302f0f956421ade812e6dc0805910534c7c56b4575aa"
+  },
+  "tests/fixtures/marketing-changed-values.xlsx": {
+    "bytes": 3836,
+    "sha256": "2d0af2a55a64414e285f4fa66c5ec7784e1f580bf52915782d26a5db74a6cbde"
+  },
+  "tests/fixtures/marketing-duplicate-key.xlsx": {
+    "bytes": 3871,
+    "sha256": "e79c69266d082b0bd1f5ddc4f922e5fdd381f2b21393e70fb4ee91d37479f7cc"
+  },
+  "tests/fixtures/marketing-extra-notes.xlsx": {
+    "bytes": 3988,
+    "sha256": "cf05746430a1314c8f1c35df328a48c2996823b226ce981b0cb16867b1ab7db8"
+  },
+  "tests/fixtures/marketing-five-groups-500-rows.xlsx": {
+    "bytes": 20162,
+    "sha256": "67a6ba68e5ab9e8c87d7aba113a31ef5fa00bed2e0571fb766ab75cf15c895e0"
+  },
+  "tests/fixtures/marketing-formula-source.xlsx": {
+    "bytes": 3849,
+    "sha256": "611ea7b9f488e7212e00942f40c4b2da3d12649e25d341be91e80ff002232f15"
+  },
+  "tests/fixtures/marketing-missing-number.xlsx": {
+    "bytes": 3838,
+    "sha256": "9a08ca10c3581a1c300f6380177556276155873612c3481de8125347a90538f6"
+  },
+  "tests/fixtures/marketing-mixed-currency.xlsx": {
+    "bytes": 3889,
+    "sha256": "4f702fd242b2dedf3ca4225aa7c86962f307cf3a3e08e6c155d4b0cf2c958983"
+  },
+  "tests/fixtures/marketing-negative-number.xlsx": {
+    "bytes": 3835,
+    "sha256": "a3bfb2f6524e632469afc74c4939b1b880e33cee48bad02e1141743d7addaaa5"
+  },
+  "tests/fixtures/marketing-over-capacity.xlsx": {
+    "bytes": 20201,
+    "sha256": "bd7a944546a55ec70a51758d494dd7c05f86529165bf612482769f54f788b643"
+  },
+  "tests/fixtures/marketing-renamed.xlsx": {
+    "bytes": 3845,
+    "sha256": "2a86a6c8642b23cca2d77e702db3ac1c60cc5be129bc572d386467f65dc71fa0"
+  },
+  "tests/fixtures/marketing-reversed.xlsx": {
+    "bytes": 3926,
+    "sha256": "8d8120db135dc6d12678b994a3b3d63dc45be6a258fe7357dfd66d04043d658d"
+  },
+  "tests/fixtures/sales-aliases.xlsx": {
+    "bytes": 4388,
+    "sha256": "5ce81083435c999a6fe3e5c2c98f5cc7d356122089073f0d6bd1eb4ad3b1f397"
+  },
+  "tests/fixtures/sales-ambiguous-date.xlsx": {
+    "bytes": 4298,
+    "sha256": "1f799daae8b476049058474c2593b45ee45837122f128f8db1397c14d5bdb290"
+  },
+  "tests/fixtures/sales-base.xlsx": {
+    "bytes": 4288,
+    "sha256": "d7b079915f99f49a47e1d6c44b00439d35acc6e0ecde3623535c4db8b0e0fd0f"
+  },
+  "tests/fixtures/sales-changed-values.xlsx": {
+    "bytes": 4292,
+    "sha256": "96fa08c78d9f3eace0c85b421bbd9bee6f604d7728ce05ee5b71be752e5c43b5"
+  },
+  "tests/fixtures/sales-duplicate-key.xlsx": {
+    "bytes": 4314,
+    "sha256": "8e8c0dab6b24453f8bbd8f60aca9bf427930241c520d9ab264e37a812a63ea94"
+  },
+  "tests/fixtures/sales-extra-notes.xlsx": {
+    "bytes": 4510,
+    "sha256": "fecfc4d7ce8be6de0bcd550044e8f111f9e0fd9037d39bfd4689de4487a81a7f"
+  },
+  "tests/fixtures/sales-five-groups-500-rows.xlsx": {
+    "bytes": 17826,
+    "sha256": "b58e1df76af85ccf0f8bfc4bfad12cd0b7e8382a839ef484621f39021cbe2139"
+  },
+  "tests/fixtures/sales-formula-source.xlsx": {
+    "bytes": 4304,
+    "sha256": "c3d86d51a5ccb99109f33c55889700b33118a599a4831e40aa58f27f29579cbe"
+  },
+  "tests/fixtures/sales-missing-number.xlsx": {
+    "bytes": 4291,
+    "sha256": "14bfbc586889d013ce9c45469ba07ba4e666f3970375ebdf391d4301eac85dbb"
+  },
+  "tests/fixtures/sales-mixed-currency.xlsx": {
+    "bytes": 4398,
+    "sha256": "0bcc21086142e4eb95daa430021d9f598a7f85dd05f38b1b8b230de3f49c905d"
+  },
+  "tests/fixtures/sales-negative-number.xlsx": {
+    "bytes": 4290,
+    "sha256": "449ea6bfc701f256d320faf2efcced951985c538eed03f1df92cfde7e0708b68"
+  },
+  "tests/fixtures/sales-over-capacity.xlsx": {
+    "bytes": 17857,
+    "sha256": "b84eafc517d1e5974d39a7b6afc52a53d551c396f1013e952c50ed888f111f59"
+  },
+  "tests/fixtures/sales-renamed.xlsx": {
+    "bytes": 4300,
+    "sha256": "3434a7d9324e6ca7c74f1ea70771071a04180a5e7e52262cf2a6f739d531f373"
+  },
+  "tests/fixtures/sales-reversed.xlsx": {
+    "bytes": 4401,
+    "sha256": "09d20d3d9a0e93024c88d5db6100dc308d568f6909415842b61327fb8836ee2a"
+  },
+  "tests/fixtures/sales-unmapped-stage.xlsx": {
+    "bytes": 4299,
+    "sha256": "7f95c87ec5e788bf976e7a68ea156815113a3e96b18a7c7fa14b3e4aad2680b9"
+  },
+  "tests/import-debug.png": {
+    "bytes": 75403,
+    "sha256": "06150da226cf301945fb243cd964a3876d5fe6d24f2646b36908b4e7bacc0b3b"
+  },
+  "tests/marketing-ivory-style-check.json": {
+    "bytes": 2990,
+    "sha256": "ae3bc326f7cf33de38083d23044fdfecd2a3bce0141e43690032222369b57504"
+  },
+  "tests/marketing-navy-style-check.json": {
+    "bytes": 2989,
+    "sha256": "d1508f30f6c27e366a44d3302d9f299fc0f49ced6631706eb2717ce3bada0f2c"
+  },
+  "tests/NATIVE ACCEPTANCE CHECKLIST.md": {
+    "bytes": 2381,
+    "sha256": "7d4a102722153bb03f9bc0ba5fa0e62bbcda0d0be41bcde01e6e656c32090fc9"
+  },
+  "tests/normalize_fixtures.py": {
+    "bytes": 2535,
+    "sha256": "4903fbac49e4a1e867cee13b1617f012a31d9ded949bee2500e54d251d3c71fc"
+  },
+  "tests/normalized/finance-aliases.xlsx.json": {
+    "bytes": 4352,
+    "sha256": "7aa95bc9b7d91917a61a6cc76d06400ff3455d016361a05caab56c0e6c713ded"
+  },
+  "tests/normalized/finance-base.xlsx.json": {
+    "bytes": 4343,
+    "sha256": "44bf5583401fbd4d1f4b06bc5eeed9f51608b9c9964316a625b39c754328c5fb"
+  },
+  "tests/normalized/finance-changed-values.xlsx.json": {
+    "bytes": 4353,
+    "sha256": "79f084d9b552d2361825c5e8561745dea607f2db5bd196eef0efd612f23d35e6"
+  },
+  "tests/normalized/finance-extra-notes.xlsx.json": {
+    "bytes": 4353,
+    "sha256": "10bb33faa0c10b395d568ce564fda07abca65ff8b5f62c6bafc8e71aff101d18"
+  },
+  "tests/normalized/finance-renamed.xlsx.json": {
+    "bytes": 4364,
+    "sha256": "d98ceee8a63f76f6b381a7364b6fbfb8722853428b9cee649526abe40ed888b4"
+  },
+  "tests/normalized/finance-reversed.xlsx.json": {
+    "bytes": 4349,
+    "sha256": "bd9c84825ab15b5a2e3b9dcc9653e4807f1ffe949fb57c5d4bd906b7f6d44d0e"
+  },
+  "tests/normalized/finance-single-currency.xlsx.json": {
+    "bytes": 4354,
+    "sha256": "8b719d22def36e6d9d7b688e88067d10cd54e354544169ce719a9f378a510567"
+  },
+  "tests/normalized/finance-twelve-months.xlsx.json": {
+    "bytes": 7360,
+    "sha256": "719dafadd7e7fc3dfdd72a622e432cc97872da89d4dde95dba73d788c79273b3"
+  },
+  "tests/normalized/marketing-aliases.xlsx.json": {
+    "bytes": 3190,
+    "sha256": "6a04459d8a662181ed3897cf425f716c6422144f061a810429c4441be2949bd5"
+  },
+  "tests/normalized/marketing-base.xlsx.json": {
+    "bytes": 3181,
+    "sha256": "d32b61d2ae83d216dbf8a64446b0a42be0dfe93c506e58d6d6301bca603cef43"
+  },
+  "tests/normalized/marketing-changed-values.xlsx.json": {
+    "bytes": 3189,
+    "sha256": "69f8f8a665f4aa7d0c6907c32572d0c1e3464ad2a068ce09eddf85eb54b05156"
+  },
+  "tests/normalized/marketing-extra-notes.xlsx.json": {
+    "bytes": 3191,
+    "sha256": "12f50c2d7437fd328bad634c63ce3a34c109848f13192e8a32408d0283162a79"
+  },
+  "tests/normalized/marketing-five-groups-500-rows.xlsx.json": {
+    "bytes": 105823,
+    "sha256": "12e07ceae69e10106fd983ba1b679cc95e2836571c39168b6b3742ef437c879e"
+  },
+  "tests/normalized/marketing-renamed.xlsx.json": {
+    "bytes": 3202,
+    "sha256": "5cc048d7a77aef0effed2b6f551db8264fab94aa996ff6794c229ab74a08d0fc"
+  },
+  "tests/normalized/marketing-reversed.xlsx.json": {
+    "bytes": 3187,
+    "sha256": "d72303a77c2729ae65e6da8593587685ef62fe347701382cef44fa563651ae19"
+  },
+  "tests/normalized/sales-aliases.xlsx.json": {
+    "bytes": 5676,
+    "sha256": "b7fbe2cc24af126857d84123a182ad967913630b319cd4387f49571796db5f62"
+  },
+  "tests/normalized/sales-base.xlsx.json": {
+    "bytes": 5667,
+    "sha256": "a963d83d56e2c710858ce144a83dd350c87660b9eda0ade79162e4845abe01e8"
+  },
+  "tests/normalized/sales-changed-values.xlsx.json": {
+    "bytes": 5678,
+    "sha256": "6f0e596dad8a4df4ec4cd557e38d0790e1a5132c14ac4092c606c5852daf901b"
+  },
+  "tests/normalized/sales-extra-notes.xlsx.json": {
+    "bytes": 5677,
+    "sha256": "3d7b36f2ed60ad5355f609ba383cf3ce29bf565530875e6cd46f1ac5981cf3fc"
+  },
+  "tests/normalized/sales-five-groups-500-rows.xlsx.json": {
+    "bytes": 86335,
+    "sha256": "7e7d2b40f15c27a5778a9983bf4a598c39cd98552d274e710fe440dda2dfb478"
+  },
+  "tests/normalized/sales-renamed.xlsx.json": {
+    "bytes": 5688,
+    "sha256": "611b1c4054771214e2a9a3dff3e7890042661d6e14aede91ddfccae251123490"
+  },
+  "tests/normalized/sales-reversed.xlsx.json": {
+    "bytes": 5673,
+    "sha256": "dc0ee3c98f497fc497d3b30bf8f66a7333e700ac69404378eb91973143a31a8d"
+  },
+  "tests/outputs/finance-aliases.xlsx": {
+    "bytes": 52011,
+    "sha256": "1f0c5b61795635b6a79c9a659223e0ee5d1642650fa0887af80e3e2e9b8929f4"
+  },
+  "tests/outputs/finance-base.xlsx": {
+    "bytes": 51996,
+    "sha256": "a65b40153d0dee383087b37aa9e1b84cafb521d9cd6f255c709d7aa86f8a5929"
+  },
+  "tests/outputs/finance-changed-values.xlsx": {
+    "bytes": 52024,
+    "sha256": "0a8b8856d391c8a2a5bdaf01c2f08726d9373bdcc5393277174ce329f8ac8f7f"
+  },
+  "tests/outputs/finance-extra-notes.xlsx": {
+    "bytes": 52015,
+    "sha256": "b60ed30f6b901938614159970747c6a1172e65b024017d6a529a4bdb05268a6f"
+  },
+  "tests/outputs/finance-renamed.xlsx": {
+    "bytes": 52017,
+    "sha256": "b859a9a74ee26cca039beb9d6eda119b2eeb32af514ba322d950856b20214a76"
+  },
+  "tests/outputs/finance-reversed.xlsx": {
+    "bytes": 52006,
+    "sha256": "6a02445c45ac622652a642f2f62d78d8464fdaf1ced4ec2ec9d5d47549a3a33d"
+  },
+  "tests/outputs/finance-single-currency.xlsx": {
+    "bytes": 52017,
+    "sha256": "06b616cc39f2afd26815c685845d5ebeb4847b1ae02d55c3f045693429261c97"
+  },
+  "tests/outputs/finance-twelve-months.xlsx": {
+    "bytes": 52808,
+    "sha256": "801487b2d4b833dd41af91e3a2e8edd44574aef5e93ae8e5e54322652a487d20"
+  },
+  "tests/outputs/marketing-aliases.xlsx": {
+    "bytes": 61884,
+    "sha256": "2297479b055b1cf423a6ce7c1fa13ce58440621fdf69e92b6c46be400dad5706"
+  },
+  "tests/outputs/marketing-base.xlsx": {
+    "bytes": 61861,
+    "sha256": "6ecae910ca6d44fe0ff140524163afb2eceda902f4bd8ff82b97ddd4f7235498"
+  },
+  "tests/outputs/marketing-changed-values.xlsx": {
+    "bytes": 61913,
+    "sha256": "d2de7da8df46e18416d55bc073968e5f834aeba675588f9ee1e3d6416933a554"
+  },
+  "tests/outputs/marketing-custom-Dashboard.png": {
+    "bytes": 70006,
+    "sha256": "edaca15af8b422575bb0a1fc1712a34215f485cbd63415fefd45e7375724d978"
+  },
+  "tests/outputs/marketing-custom-Model.png": {
+    "bytes": 43306,
+    "sha256": "16f70cb5e95ab37f19b941d27dcf47ce2a7e78a4776cb8115cf0e1a227d78174"
+  },
+  "tests/outputs/marketing-custom-Source.png": {
+    "bytes": 30584,
+    "sha256": "72e3209468da7581a993868970daa9928ec0008fd79b3295ea5bffbf6a63c4c8"
+  },
+  "tests/outputs/marketing-custom-START-HERE.png": {
+    "bytes": 45774,
+    "sha256": "dc21f2f751c01ce66cf4c430607f5425218d77f7e66f52483f93198ddc1d48b6"
+  },
+  "tests/outputs/marketing-custom.xlsx": {
+    "bytes": 61892,
+    "sha256": "114bfe2e97cbbe33862d608a45beaa556a88ca8b90528cd745c5bd1fa721d047"
+  },
+  "tests/outputs/marketing-extra-notes.xlsx": {
+    "bytes": 61885,
+    "sha256": "8de9c542f08e4749550731829727db15d86f7e8f089098b6c208ceb94641c7e3"
+  },
+  "tests/outputs/marketing-five-groups-500-rows.xlsx": {
+    "bytes": 70828,
+    "sha256": "cea9f0a1beda666c9017dd6ace64b03f0b94fe5315c6dd69f0fb952c3b7f1c44"
+  },
+  "tests/outputs/marketing-renamed.xlsx": {
+    "bytes": 61889,
+    "sha256": "96f4260392b2395ecec6812eab731bada0e3823b045f7126f14140e0c35a54e1"
+  },
+  "tests/outputs/marketing-reversed.xlsx": {
+    "bytes": 61874,
+    "sha256": "d6fdccdcabe17a0cecd8bf36fec2fda24b22972be3636c0a62ed57ad59eddcfc"
+  },
+  "tests/outputs/sales-aliases.xlsx": {
+    "bytes": 52817,
+    "sha256": "a071199d621a9cd42b448061455eb73574c1785aae3753935ade27ccda16aba8"
+  },
+  "tests/outputs/sales-base.xlsx": {
+    "bytes": 52806,
+    "sha256": "71bb87f3b8aaebf1ca959c8aa4602f9b4f2ce54a0b2f39b4e0450d6418d68ada"
+  },
+  "tests/outputs/sales-changed-values.xlsx": {
+    "bytes": 52830,
+    "sha256": "5aa8ab0c1a04b5cb9216bd4476b931e938f49abc243ba5ffe17353b584cf3b31"
+  },
+  "tests/outputs/sales-extra-notes.xlsx": {
+    "bytes": 52816,
+    "sha256": "5b8550368fe2230b3567583cee92c87486991f4c1906783b25dcda3c1b11a25b"
+  },
+  "tests/outputs/sales-five-groups-500-rows.xlsx": {
+    "bytes": 59016,
+    "sha256": "3fdb50d296c607c42b2af77dd37d1ab6c9f1f802539b7601606cb77af69d18b5"
+  },
+  "tests/outputs/sales-renamed.xlsx": {
+    "bytes": 52831,
+    "sha256": "eb5394f949f33036a4f71691765559cd4ad3016e32cac48f187287dd81dd7f85"
+  },
+  "tests/outputs/sales-reversed.xlsx": {
+    "bytes": 52816,
+    "sha256": "dc9d34c48e30225c00d372f91a974f8f5aa20306c747adf15133a359440d2d8d"
+  },
+  "tests/package-checks.json": {
+    "bytes": 39355,
+    "sha256": "988e7f9f5b8e278e0ac578251dc62312d722745f469480e4246bd550b472ef15"
+  },
+  "tests/sales-ivory-style-check.json": {
+    "bytes": 2985,
+    "sha256": "cc234d805379e75c377989716dce2b55c1f80a8eadb66dce9d3d9d7d52e341cf"
+  },
+  "tests/sales-navy-style-check.json": {
+    "bytes": 2984,
+    "sha256": "0347df3015227031a2c7f020dafa2aabe8b0b837cc46c93d7129ff0edeb53b5c"
+  },
+  "tests/saved-recalculation-results.json": {
+    "bytes": 78566,
+    "sha256": "07611ab59bd6ee103caacbafcfa8baf22989d275d5f9b45bd8cb35291c6ecdea"
+  },
+  "tests/saved-recalculation.log": {
+    "bytes": 40,
+    "sha256": "693b717d5ec7fe114cf72c5acbb59371e593537604ec6b9812fd5e4c48449341"
+  },
+  "tests/TEST REPORT.md": {
+    "bytes": 8133,
+    "sha256": "1827e74e8474eebfe5469c134ed33d2471af606782127f8609ffd109313a9df6"
+  },
+  "tests/verify_exports.py": {
+    "bytes": 1974,
+    "sha256": "0da8ebad3c40b324857e5b6fb6014485c6a6a413694859c15b94f800bb4e8c60"
+  },
+  "tests/verify_saved.mjs": {
+    "bytes": 7155,
+    "sha256": "ef1c00bc4f74e6640e345b78872bd7a1bbdff13ba13aebe1b0535bdb2f793711"
+  }
+}

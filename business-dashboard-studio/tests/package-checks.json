@@ -1,0 +1,1984 @@
+{
+  "scope": "Local file, input-contract and structural checks. Not native provider acceptance.",
+  "checks": [
+    {
+      "name": "data-results.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "excel-samples-results.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "excel-variants-results.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "excel-variant-finance-single-currency.xlsx-results.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "excel-custom-results.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "file-checks.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "saved-recalculation-results.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "export-values-results.json passed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI column names",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 1 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 1 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 1 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 1 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 1 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 1 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 2 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 2 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 2 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 2 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 2 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 2 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 3 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 3 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 3 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 3 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 3 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 3 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 4 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 4 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 4 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 4 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 4 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 4 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 5 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 5 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 5 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 5 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 5 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 5 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 6 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 6 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 6 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 6 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 6 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 6 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 7 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 7 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 7 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 7 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 7 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 7 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 8 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 8 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 8 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 8 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 8 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 8 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 9 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 9 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 9 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 9 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 9 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 9 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 10 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 10 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 10 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 10 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 10 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 10 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 11 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 11 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 11 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 11 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 11 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 11 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 12 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 12 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 12 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 12 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 12 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 12 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 13 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 13 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 13 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 13 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 13 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 13 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 14 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 14 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 14 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 14 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 14 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 14 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 15 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 15 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 15 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 15 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 15 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 15 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 16 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 16 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 16 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 16 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 16 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 16 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 17 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 17 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 17 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 17 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 17 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 17 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 18 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 18 Account",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 18 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 18 Expense",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 18 Budget",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance BI row 18 Department",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI column names",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 1 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 2 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 3 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 4 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 5 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 6 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 7 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 8 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Campaign",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Channel",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Impressions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Clicks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Spend",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Leads",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing BI row 9 Revenue",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI column names",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row coverage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 1 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 1 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 1 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 1 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 1 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 1 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 2 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 2 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 2 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 2 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 2 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 2 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 3 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 3 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 3 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 3 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 3 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 3 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 4 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 4 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 4 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 4 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 4 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 4 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 5 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 5 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 5 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 5 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 5 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 5 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 6 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 6 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 6 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 6 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 6 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 6 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 7 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 7 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 7 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 7 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 7 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 7 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 8 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 8 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 8 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 8 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 8 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 8 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 9 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 9 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 9 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 9 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 9 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 9 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 10 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 10 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 10 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 10 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 10 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 10 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 11 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 11 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 11 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 11 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 11 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 11 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 12 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 12 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 12 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 12 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 12 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 12 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 13 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 13 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 13 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 13 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 13 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 13 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 14 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 14 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 14 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 14 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 14 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 14 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 15 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 15 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 15 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 15 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 15 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 15 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 16 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 16 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 16 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 16 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 16 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 16 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 17 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 17 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 17 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 17 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 17 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 17 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 18 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 18 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 18 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 18 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 18 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 18 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 19 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 19 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 19 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 19 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 19 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 19 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 20 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 20 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 20 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 20 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 20 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 20 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 21 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 21 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 21 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 21 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 21 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 21 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 22 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 22 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 22 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 22 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 22 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 22 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 23 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 23 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 23 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 23 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 23 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 23 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 24 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 24 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 24 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 24 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 24 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 24 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 25 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 25 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 25 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 25 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 25 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 25 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 26 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 26 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 26 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 26 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 26 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 26 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 27 Date",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 27 DealID",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 27 Owner",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 27 Stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 27 Amount",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales BI row 27 CloseDate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-Import.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-ivory.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-ivory.xlsx two native charts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-ivory.xlsx charts reference Model cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-ivory.xlsx style check produced readable result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-ivory.xlsx no unexpected style violations",
+      "passed": true,
+      "detail": {
+        "gutterWidth": 4,
+        "decisionFontSize": 9
+      }
+    },
+    {
+      "name": "finance-navy.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-navy.xlsx two native charts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-navy.xlsx charts reference Model cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-navy.xlsx style check produced readable result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "finance-navy.xlsx no unexpected style violations",
+      "passed": true,
+      "detail": {
+        "gutterWidth": 4,
+        "decisionFontSize": 9
+      }
+    },
+    {
+      "name": "marketing-Import.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-ivory.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-ivory.xlsx two native charts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-ivory.xlsx charts reference Model cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-ivory.xlsx style check produced readable result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-ivory.xlsx no unexpected style violations",
+      "passed": true,
+      "detail": {
+        "gutterWidth": 4,
+        "decisionFontSize": 10
+      }
+    },
+    {
+      "name": "marketing-navy.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-navy.xlsx two native charts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-navy.xlsx charts reference Model cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-navy.xlsx style check produced readable result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "marketing-navy.xlsx no unexpected style violations",
+      "passed": true,
+      "detail": {
+        "gutterWidth": 4,
+        "decisionFontSize": 10
+      }
+    },
+    {
+      "name": "sales-Import.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-ivory.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-ivory.xlsx two native charts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-ivory.xlsx charts reference Model cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-ivory.xlsx style check produced readable result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-ivory.xlsx no unexpected style violations",
+      "passed": true,
+      "detail": {
+        "gutterWidth": 4,
+        "decisionFontSize": 9
+      }
+    },
+    {
+      "name": "sales-navy.xlsx ZIP integrity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-navy.xlsx two native charts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-navy.xlsx charts reference Model cells",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-navy.xlsx style check produced readable result",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "sales-navy.xlsx no unexpected style violations",
+      "passed": true,
+      "detail": {
+        "gutterWidth": 4,
+        "decisionFontSize": 9
+      }
+    },
+    {
+      "name": "Skill frontmatter exists",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Skill name matches folder",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Skill description exists",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "passed": true
+}

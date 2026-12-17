@@ -1,0 +1,4072 @@
+{
+  "role": "sales",
+  "rows": [
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-0",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5000,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-1",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5001,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-2",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5002,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-3",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5003,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-4",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5004,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-5",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5005,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-6",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5006,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-7",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5007,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-8",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5008,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-9",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5009,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-10",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5010,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-11",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5011,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-12",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5012,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-13",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5013,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-14",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5014,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-15",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5015,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-16",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5016,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-17",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5017,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-18",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5018,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-19",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5019,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-20",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5020,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-21",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5021,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-22",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5022,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-23",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5023,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-24",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5024,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-25",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5025,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-26",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5026,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-27",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5027,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-28",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5028,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-29",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5029,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-30",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5030,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-31",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5031,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-32",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5032,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-33",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5033,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-34",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5034,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-35",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5035,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-36",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5036,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-37",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5037,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-38",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5038,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-39",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5039,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-40",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5040,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-41",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5041,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-42",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5042,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-43",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5043,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-44",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5044,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-45",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5045,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-46",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5046,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-47",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5047,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-48",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5048,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-49",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5049,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-50",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5050,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-51",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5051,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-52",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5052,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-53",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5053,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-54",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5054,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-55",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5055,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-56",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5056,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-57",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5057,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-58",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5058,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-59",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5059,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-60",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5060,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-61",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5061,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-62",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5062,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-63",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5063,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-64",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5064,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-65",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5065,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-66",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5066,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-67",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5067,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-68",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5068,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-69",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5069,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-70",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5070,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-71",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5071,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-72",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5072,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-73",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5073,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-74",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5074,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-75",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5075,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-76",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5076,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-77",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5077,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-78",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5078,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-79",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5079,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-80",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5080,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-81",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5081,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-82",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5082,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-83",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5083,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-84",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5084,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-85",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5085,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-86",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5086,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-87",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5087,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-88",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5088,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-89",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5089,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-90",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5090,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-91",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5091,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-92",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5092,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-93",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5093,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-94",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5094,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-95",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5095,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-96",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5096,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-97",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5097,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-98",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5098,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-99",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5099,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-100",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5100,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-101",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5101,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-102",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5102,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-103",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5103,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-104",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5104,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-105",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5105,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-106",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5106,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-107",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5107,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-108",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5108,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-109",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5109,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-110",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5110,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-111",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5111,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-112",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5112,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-113",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5113,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-114",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5114,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-115",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5115,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-116",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5116,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-117",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5117,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-118",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5118,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-119",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5119,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-120",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5120,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-121",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5121,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-122",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5122,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-123",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5123,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-124",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5124,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-125",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5125,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-126",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5126,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-127",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5127,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-128",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5128,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-129",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5129,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-130",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5130,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-131",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5131,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-132",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5132,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-133",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5133,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-134",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5134,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-135",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5135,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-136",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5136,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-137",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5137,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-138",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5138,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-139",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5139,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-140",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5140,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-141",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5141,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-142",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5142,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-143",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5143,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-144",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5144,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-145",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5145,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-146",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5146,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-147",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5147,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-148",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5148,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-149",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5149,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-150",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5150,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-151",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5151,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-152",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5152,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-153",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5153,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-154",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5154,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-155",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5155,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-156",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5156,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-157",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5157,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-158",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5158,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-159",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5159,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-160",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5160,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-161",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5161,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-162",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5162,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-163",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5163,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-164",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5164,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-165",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5165,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-166",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5166,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-167",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5167,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-168",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5168,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-169",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5169,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-170",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5170,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-171",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5171,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-172",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5172,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-173",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5173,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-174",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5174,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-175",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5175,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-176",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5176,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-177",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5177,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-178",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5178,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-179",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5179,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-180",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5180,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-181",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5181,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-182",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5182,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-183",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5183,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-184",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5184,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-185",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5185,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-186",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5186,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-187",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5187,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-188",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5188,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-189",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5189,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-190",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5190,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-191",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5191,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-192",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5192,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-193",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5193,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-194",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5194,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-195",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5195,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-196",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5196,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-197",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5197,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-198",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5198,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-199",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5199,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-200",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5200,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-201",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5201,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-202",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5202,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-203",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5203,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-204",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5204,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-205",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5205,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-206",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5206,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-207",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5207,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-208",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5208,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-209",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5209,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-210",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5210,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-211",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5211,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-212",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5212,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-213",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5213,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-214",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5214,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-215",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5215,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-216",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5216,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-217",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5217,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-218",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5218,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-219",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5219,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-220",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5220,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-221",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5221,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-222",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5222,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-223",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5223,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-224",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5224,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-225",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5225,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-226",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5226,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-227",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5227,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-228",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5228,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-229",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5229,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-230",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5230,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-231",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5231,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-232",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5232,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-233",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5233,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-234",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5234,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-235",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5235,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-236",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5236,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-237",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5237,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-238",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5238,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-239",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5239,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-240",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5240,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-241",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5241,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-242",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5242,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-243",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5243,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-244",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5244,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-245",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5245,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-246",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5246,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-247",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5247,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-248",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5248,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-249",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5249,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-250",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5250,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-251",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5251,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-252",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5252,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-253",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5253,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-254",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5254,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-255",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5255,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-256",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5256,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-257",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5257,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-258",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5258,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-259",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5259,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-260",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5260,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-261",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5261,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-262",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5262,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-263",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5263,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-264",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5264,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-265",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5265,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-266",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5266,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-267",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5267,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-268",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5268,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-269",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5269,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-270",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5270,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-271",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5271,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-272",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5272,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-273",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5273,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-274",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5274,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-275",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5275,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-276",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5276,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-277",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5277,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-278",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5278,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-279",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5279,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-280",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5280,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-281",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5281,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-282",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5282,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-283",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5283,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-284",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5284,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-285",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5285,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-286",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5286,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-287",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5287,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-288",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5288,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-289",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5289,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-290",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5290,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-291",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5291,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-292",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5292,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-293",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5293,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-294",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5294,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-295",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5295,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-296",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5296,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-297",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5297,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-298",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5298,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-299",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5299,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-300",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5300,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-301",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5301,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-302",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5302,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-303",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5303,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-304",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5304,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-305",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5305,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-306",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5306,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-307",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5307,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-308",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5308,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-309",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5309,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-310",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5310,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-311",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5311,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-312",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5312,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-313",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5313,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-314",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5314,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-315",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5315,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-316",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5316,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-317",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5317,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-318",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5318,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-319",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5319,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-320",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5320,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-321",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5321,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-322",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5322,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-323",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5323,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-324",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5324,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-325",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5325,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-326",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5326,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-327",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5327,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-328",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5328,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-329",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5329,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-330",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5330,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-331",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5331,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-332",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5332,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-333",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5333,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-334",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5334,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-335",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5335,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-336",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5336,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-337",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5337,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-338",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5338,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-339",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5339,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-340",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5340,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-341",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5341,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-342",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5342,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-343",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5343,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-344",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5344,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-345",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5345,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-346",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5346,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-347",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5347,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-348",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5348,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-349",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5349,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-350",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5350,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-351",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5351,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-352",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5352,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-353",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5353,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-354",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5354,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-355",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5355,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-356",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5356,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-357",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5357,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-358",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5358,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-359",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5359,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-360",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5360,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-361",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5361,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-362",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5362,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-363",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5363,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-364",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5364,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-365",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5365,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-366",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5366,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-367",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5367,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-368",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5368,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-369",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5369,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-370",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5370,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-371",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5371,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-372",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5372,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-373",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5373,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-374",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5374,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-375",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5375,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-376",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5376,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-377",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5377,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-378",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5378,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-379",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5379,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-380",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5380,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-381",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5381,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-382",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5382,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-383",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5383,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-384",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5384,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-385",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5385,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-386",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5386,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-387",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5387,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-388",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5388,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-389",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5389,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-390",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5390,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-391",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5391,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-392",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5392,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-393",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5393,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-394",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5394,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-395",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5395,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-396",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5396,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-397",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5397,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-398",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5398,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-399",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5399,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-400",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5400,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-401",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5401,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-402",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5402,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-403",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5403,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-404",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5404,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-405",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5405,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-406",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5406,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-407",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5407,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-408",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5408,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-409",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5409,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-410",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5410,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-411",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5411,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-412",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5412,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-413",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5413,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-414",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5414,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-415",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5415,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-416",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5416,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-417",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5417,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-418",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5418,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-419",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5419,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-420",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5420,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-421",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5421,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-422",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5422,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-423",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5423,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-424",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5424,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-425",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5425,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-426",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5426,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-427",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5427,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-428",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5428,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-429",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5429,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-430",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5430,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-431",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5431,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-432",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5432,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-433",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5433,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-434",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5434,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-435",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5435,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-436",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5436,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-437",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5437,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-438",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5438,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-439",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5439,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-440",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5440,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-441",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5441,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-442",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5442,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-443",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5443,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-444",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5444,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-445",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5445,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-446",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5446,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-447",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5447,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-448",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5448,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-449",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5449,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-450",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5450,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-451",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5451,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-452",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5452,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-453",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5453,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-454",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5454,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-455",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5455,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-456",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5456,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-457",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5457,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-458",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5458,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-459",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5459,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-460",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5460,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-461",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5461,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-462",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5462,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-463",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5463,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-464",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5464,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-465",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5465,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-466",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5466,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-467",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5467,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-468",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5468,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-469",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5469,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-470",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5470,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-471",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5471,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-472",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5472,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-473",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5473,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-474",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5474,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-475",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5475,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-476",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5476,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-477",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5477,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-478",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5478,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-479",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5479,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-480",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5480,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-481",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5481,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-482",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5482,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-483",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5483,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-484",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5484,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-485",
+      "Owner": "Team A",
+      "Stage": "Lost",
+      "Amount": 5485,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-486",
+      "Owner": "Team B",
+      "Stage": "Open",
+      "Amount": 5486,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-487",
+      "Owner": "Team C",
+      "Stage": "Won",
+      "Amount": 5487,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-488",
+      "Owner": "Team D",
+      "Stage": "Lost",
+      "Amount": 5488,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-489",
+      "Owner": "Team E",
+      "Stage": "Open",
+      "Amount": 5489,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-490",
+      "Owner": "Team A",
+      "Stage": "Won",
+      "Amount": 5490,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-491",
+      "Owner": "Team B",
+      "Stage": "Lost",
+      "Amount": 5491,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-492",
+      "Owner": "Team C",
+      "Stage": "Open",
+      "Amount": 5492,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-493",
+      "Owner": "Team D",
+      "Stage": "Won",
+      "Amount": 5493,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-494",
+      "Owner": "Team E",
+      "Stage": "Lost",
+      "Amount": 5494,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-495",
+      "Owner": "Team A",
+      "Stage": "Open",
+      "Amount": 5495,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-496",
+      "Owner": "Team B",
+      "Stage": "Won",
+      "Amount": 5496,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-12-01",
+      "DealID": "DEAL-497",
+      "Owner": "Team C",
+      "Stage": "Lost",
+      "Amount": 5497,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-10-01",
+      "DealID": "DEAL-498",
+      "Owner": "Team D",
+      "Stage": "Open",
+      "Amount": 5498,
+      "CloseDate": "2027-01-31"
+    },
+    {
+      "Date": "2026-11-01",
+      "DealID": "DEAL-499",
+      "Owner": "Team E",
+      "Stage": "Won",
+      "Amount": 5499,
+      "CloseDate": "2027-01-31"
+    }
+  ],
+  "fields": [
+    "Date",
+    "DealID",
+    "Owner",
+    "Stage",
+    "Amount",
+    "CloseDate"
+  ],
+  "dimension": "Owner",
+  "config": {
+    "company": "Northstar (fictional sample)",
+    "currency": "USD",
+    "start": "2026-10-01",
+    "end": "2026-12-31",
+    "group": "All"
+  },
+  "source": {
+    "file": "sales-five-groups-500-rows.xlsx",
+    "sheet": "Data",
+    "headerRow": 1,
+    "records": 500,
+    "fictional": true
+  },
+  "expected": {
+    "records": 500,
+    "values": [
+      876583,
+      876750,
+      167,
+      167,
+      0.5015015015015015,
+      333,
+      5250.0,
+      166
+    ]
+  },
+  "filterExpectations": {
+    "group": {
+      "selection": "Team A",
+      "records": 100,
+      "values": [
+        178415,
+        173250,
+        34,
+        33,
+        0.5,
+        66,
+        5250.0,
+        33
+      ]
+    },
+    "period": {
+      "start": "2026-11-01",
+      "end": "2026-11-30",
+      "records": 167,
+      "values": [
+        0,
+        876750,
+        0,
+        167,
+        1.0,
+        167,
+        5250.0,
+        0
+      ]
+    }
+  }
+}

@@ -2,13 +2,13 @@
 name: tyw-excel-dashboard-studio
 description: Inspect an authorised Excel workbook and guide company-branded dashboard design for Excel, Power BI, Looker Studio or PowerPoint, with five to seven focused setup questions and explicit design approval.
 metadata:
-  version: 0.2.0
+  version: 0.3.0
 ---
 # Excel Dashboard Studio
 Create a dashboard with traceable numbers and a company-approved design using an available supported authoring route.
 
 ## Release status
-The original gallery is a design review. R2-01 ivory and R2-02 navy HR directions are now approved, and a separate HR Dashboard Studio candidate includes formula-driven Excel workbooks and BI import/build kits. Native Power BI/Looker reports and native app acceptance remain pending. Workbook mapping tests cover four role schemas; finance, marketing and sales dashboard generation has not been validated. Do not call this a universal converter or promise a perfect report from an arbitrary workbook.
+The original gallery is a design review. R2-01 ivory and R2-02 navy directions are approved. The separate HR candidate includes formula-driven HR Excel workbooks; `business-dashboard-studio` supplies six finance/marketing/sales Excel dashboards with source-to-saved-dashboard tests, guides and a `tyw-business-dashboard-studio` entrypoint. Use the matching role model rather than renaming HR headings. Native Excel/Power BI/Looker and assistant acceptance remain pending; read each package's current release status and test report. Do not call this a universal converter or promise a perfect report from an arbitrary workbook.
 
 For uploaded workbooks, read [Role adaptation](references/ROLE-ADAPTATION.md) before choosing metrics. File names, titles and column order do not establish meaning. Identify the actual table and propose field mappings, then ask about ambiguous definitions. The helper is an inspector, not model training or build permission.
 

@@ -36,3 +36,5 @@ For Excel, create or update a real workbook with formulas and charts using the c
 Test renamed files/sheets, header rows below title notes, swapped columns, explicit header aliases, extra notes, multiple sources, duplicate headers/IDs, numeric text, ambiguous dates, missing required values and formula/cache coverage. Then test business arithmetic, filters, source changes, empty periods, zero denominators and a new record in the actual output engine. Check that the selected report style remains legible with long labels and larger/smaller data.
 
 Passing one HR workbook does not validate finance, marketing or sales output. A mapping test does not validate role metrics, native visuals or a model's behaviour. Claim each layer separately.
+
+The separate Business Dashboard Studio candidate now includes role-specific Excel models and actual saved-dashboard tests for finance, marketing and sales. Use its matching model, source contracts and test report. Its local output tests do not imply native BI report creation or native Claude/GPT/Gemini acceptance.

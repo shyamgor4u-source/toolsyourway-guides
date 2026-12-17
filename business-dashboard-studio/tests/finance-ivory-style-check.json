@@ -1,0 +1,113 @@
+{
+  "workbook": "C:\\Users\\Shyam\\.codex\\visualizations\\2026\\11\\15\\01a1e04c-9f30-77f3-ae46-b6b5cdb795af\\toolsyourway-guides\\business-dashboard-studio\\outputs\\release-010\\finance-ivory.xlsx",
+  "expected": "Segoe UI",
+  "pass": false,
+  "checked": {
+    "titleRanges": 4,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 4,
+    "cells": 764,
+    "charts": 2,
+    "chartThemeDefault": 2,
+    "chartTypefaces": 10
+  },
+  "titleRanges": {
+    "Dashboard!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Model!B2:J2": {
+      "expectedColumns": 9,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Source!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    },
+    "START.HERE!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Dashboard": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    },
+    "Model": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    },
+    "Source": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    },
+    "START.HERE": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Dashboard": {
+      "bodySizePt": 10,
+      "checkedCells": 18
+    },
+    "Model": {
+      "bodySizePt": 10,
+      "checkedCells": 41
+    },
+    "START.HERE": {
+      "bodySizePt": 10,
+      "checkedCells": 0
+    }
+  },
+  "violations": {
+    "gutterWidth": 4,
+    "decisionFontSize": 9
+  },
+  "examples": {
+    "gutterWidth": [
+      "Dashboard!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)",
+      "Model!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)",
+      "Source!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)",
+      "START.HERE!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)"
+    ],
+    "decisionFontSize": [
+      "Dashboard!B9: 22 pt; ordinary body 10 pt",
+      "Dashboard!G9: 22 pt; ordinary body 10 pt",
+      "Dashboard!L9: 22 pt; ordinary body 10 pt",
+      "Dashboard!Q9: 22 pt; ordinary body 10 pt",
+      "Dashboard!V9: 22 pt; ordinary body 10 pt"
+    ]
+  },
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

@@ -1,0 +1,18 @@
+// Import the FactSales table. Date means creation date. Create ONE measure at a time.
+Matching deals = COUNTROWS(FactSales)
+
+Open pipeline value = IF([Matching deals] > 0, COALESCE(SUMX(FILTER(FactSales, FactSales[Stage] = "Open"), FactSales[Amount]), 0))
+
+Won deal value = IF([Matching deals] > 0, COALESCE(SUMX(FILTER(FactSales, FactSales[Stage] = "Won"), FactSales[Amount]), 0))
+
+Open deals = IF([Matching deals] > 0, COALESCE(COUNTROWS(FILTER(FactSales, FactSales[Stage] = "Open")), 0))
+
+Won deals = IF([Matching deals] > 0, COALESCE(COUNTROWS(FILTER(FactSales, FactSales[Stage] = "Won")), 0))
+
+Lost deals = IF([Matching deals] > 0, COALESCE(COUNTROWS(FILTER(FactSales, FactSales[Stage] = "Lost")), 0))
+
+Closed deals = [Won deals] + [Lost deals]
+
+Closed-deal win rate = DIVIDE([Won deals], [Closed deals])
+
+Average won deal = DIVIDE([Won deal value], [Won deals])

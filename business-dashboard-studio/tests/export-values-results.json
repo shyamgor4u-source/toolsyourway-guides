@@ -1,0 +1,1633 @@
+{
+  "scope": "Independent openpyxl typed reading of XLSX cached values, not recalculation or native acceptance",
+  "files": 29,
+  "checks": [
+    {
+      "name": "finance-ivory.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-ivory.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-navy.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-ivory.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-navy.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-ivory.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-navy.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-base.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-renamed.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-aliases.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-reversed.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-extra-notes.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 0",
+      "actual": 271000,
+      "expected": 271000,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 2",
+      "actual": 179200,
+      "expected": 179200,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 5",
+      "actual": 0.6612546125461255,
+      "expected": 0.6612546125461255,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-changed-values.xlsx saved monthly numeric sum",
+      "actual": 271000,
+      "expected": 271000,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 0",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 1",
+      "actual": 91800,
+      "expected": 91800,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 2",
+      "actual": 169200,
+      "expected": 169200,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 3",
+      "actual": 127800,
+      "expected": 127800,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 4",
+      "actual": 36000,
+      "expected": 36000,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 5",
+      "actual": 0.6482758620689655,
+      "expected": 0.6482758620689655,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 6",
+      "actual": 0.7183098591549296,
+      "expected": 0.7183098591549296,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved metric 7",
+      "actual": 0.28169014084507044,
+      "expected": 0.28169014084507044,
+      "passed": true
+    },
+    {
+      "name": "finance-single-currency.xlsx saved monthly numeric sum",
+      "actual": 261000,
+      "expected": 261000,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 0",
+      "actual": 383400,
+      "expected": 383400,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 1",
+      "actual": 219600,
+      "expected": 219600,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 2",
+      "actual": 163800,
+      "expected": 163800,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 3",
+      "actual": 252000,
+      "expected": 252000,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 4",
+      "actual": 32400,
+      "expected": 32400,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 5",
+      "actual": 0.4272300469483568,
+      "expected": 0.4272300469483568,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 6",
+      "actual": 0.8714285714285714,
+      "expected": 0.8714285714285714,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved metric 7",
+      "actual": 0.12857142857142856,
+      "expected": 0.12857142857142856,
+      "passed": true
+    },
+    {
+      "name": "finance-twelve-months.xlsx saved monthly numeric sum",
+      "actual": 383400,
+      "expected": 383400,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-base.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-renamed.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-aliases.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-reversed.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-extra-notes.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 0",
+      "actual": 12700,
+      "expected": 12700,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 6",
+      "actual": 2.3518518518518516,
+      "expected": 2.3518518518518516,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 7",
+      "actual": 47.03703703703704,
+      "expected": 47.03703703703704,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved metric 8",
+      "actual": 3.543307086614173,
+      "expected": 3.543307086614173,
+      "passed": true
+    },
+    {
+      "name": "marketing-changed-values.xlsx saved monthly numeric sum",
+      "actual": 12700,
+      "expected": 12700,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 0",
+      "actual": 100000,
+      "expected": 100000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 1",
+      "actual": 624750,
+      "expected": 624750,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 2",
+      "actual": 25000,
+      "expected": 25000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 3",
+      "actual": 5000,
+      "expected": 5000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 4",
+      "actual": 300000,
+      "expected": 300000,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 5",
+      "actual": 0.040016006402561026,
+      "expected": 0.040016006402561026,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 6",
+      "actual": 4,
+      "expected": 4.0,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 7",
+      "actual": 20,
+      "expected": 20.0,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved metric 8",
+      "actual": 3,
+      "expected": 3.0,
+      "passed": true
+    },
+    {
+      "name": "marketing-five-groups-500-rows.xlsx saved monthly numeric sum",
+      "actual": 100000,
+      "expected": 100000,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-base.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-renamed.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-aliases.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-reversed.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 0",
+      "actual": 65700,
+      "expected": 65700,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-extra-notes.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 0",
+      "actual": 70800,
+      "expected": 70800,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 1",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 2",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 3",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 4",
+      "actual": 0.5,
+      "expected": 0.5,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 5",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 6",
+      "actual": 7400,
+      "expected": 7400.0,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved metric 7",
+      "actual": 9,
+      "expected": 9,
+      "passed": true
+    },
+    {
+      "name": "sales-changed-values.xlsx saved monthly numeric sum",
+      "actual": 66600,
+      "expected": 66600,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 0",
+      "actual": 876583,
+      "expected": 876583,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 1",
+      "actual": 876750,
+      "expected": 876750,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 2",
+      "actual": 167,
+      "expected": 167,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 3",
+      "actual": 167,
+      "expected": 167,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 4",
+      "actual": 0.5015015015015015,
+      "expected": 0.5015015015015015,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 5",
+      "actual": 333,
+      "expected": 333,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 6",
+      "actual": 5250,
+      "expected": 5250.0,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved metric 7",
+      "actual": 166,
+      "expected": 166,
+      "passed": true
+    },
+    {
+      "name": "sales-five-groups-500-rows.xlsx saved monthly numeric sum",
+      "actual": 876750,
+      "expected": 876750,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 0",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 1",
+      "actual": 135000,
+      "expected": 135000,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 2",
+      "actual": 5400,
+      "expected": 5400,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 3",
+      "actual": 270,
+      "expected": 270,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 4",
+      "actual": 45000,
+      "expected": 45000,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 5",
+      "actual": 0.04,
+      "expected": 0.04,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 6",
+      "actual": 2.1666666666666665,
+      "expected": 2.1666666666666665,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 7",
+      "actual": 43.333333333333336,
+      "expected": 43.333333333333336,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved metric 8",
+      "actual": 3.8461538461538463,
+      "expected": 3.8461538461538463,
+      "passed": true
+    },
+    {
+      "name": "marketing-custom.xlsx saved monthly numeric sum",
+      "actual": 11700,
+      "expected": 11700,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

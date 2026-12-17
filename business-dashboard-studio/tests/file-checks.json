@@ -1,0 +1,514 @@
+{
+  "checks": [
+    {
+      "file": "finance-Import.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-ivory.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-ivory.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-ivory.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-navy.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-navy.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-navy.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-Import.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-ivory.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-ivory.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-ivory.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-navy.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-navy.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-navy.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-Import.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-ivory.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-ivory.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-ivory.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-navy.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-navy.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-navy.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-aliases.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-aliases.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-aliases.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-base.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-base.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-base.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-changed-values.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-changed-values.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-changed-values.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-extra-notes.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-extra-notes.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-extra-notes.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-renamed.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-renamed.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-renamed.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-reversed.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-reversed.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-reversed.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-single-currency.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-single-currency.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-single-currency.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "finance-twelve-months.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "finance-twelve-months.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "finance-twelve-months.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-aliases.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-aliases.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-aliases.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-base.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-base.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-base.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-changed-values.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-changed-values.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-changed-values.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-custom.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-custom.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-custom.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-extra-notes.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-extra-notes.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-extra-notes.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-five-groups-500-rows.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-five-groups-500-rows.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-five-groups-500-rows.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-renamed.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-renamed.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-renamed.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "marketing-reversed.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!J8:J507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (9 declared ranges).\n"
+    },
+    {
+      "file": "marketing-reversed.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "marketing-reversed.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-aliases.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-aliases.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-aliases.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-base.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-base.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-base.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-changed-values.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-changed-values.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-changed-values.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-extra-notes.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-extra-notes.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-extra-notes.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-five-groups-500-rows.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-five-groups-500-rows.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-five-groups-500-rows.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-renamed.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-renamed.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-renamed.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    },
+    {
+      "file": "sales-reversed.xlsx",
+      "check": "check_formulas.py",
+      "passed": true,
+      "output": "Business rule reviewed for Source!H8:H507: Required typed source fields, unique business keys, known categories and permitted stage/month definitions must be valid before reporting.\nBusiness rule reviewed for Model!C6: The requested date range must be valid and fit the visible calendar window.\nFormula checks passed (0 declared Active Selection ranges).\nDirect links passed (8 declared ranges).\n"
+    },
+    {
+      "file": "sales-reversed.xlsx",
+      "check": "check_worksheet_order.py",
+      "passed": true,
+      "output": "Worksheet order and error-cache checks passed (4 worksheet parts checked).\n"
+    },
+    {
+      "file": "sales-reversed.xlsx",
+      "check": "ZIP, chart count and no external links",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "nativeAppsTested": false
+}
