@@ -1,0 +1,43 @@
+{
+  "file": "finance-formula-source.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "Data",
+      "visibility": "visible",
+      "rows": 3,
+      "columns": 6
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "Data",
+      "role": "finance",
+      "headerRow": 1,
+      "mapping": {
+        "Date": "Date",
+        "Account": "Account",
+        "Revenue": "Revenue",
+        "Expense": "Expense",
+        "Budget": "Budget",
+        "Department": "Department"
+      },
+      "unmappedColumns": [],
+      "missingFields": [],
+      "ambiguousFields": {},
+      "records": 2,
+      "dataIssues": [
+        {
+          "row": 2,
+          "field": "Revenue",
+          "issue": "Formula source needs values-only export or verified native recalculation"
+        }
+      ],
+      "dataIssueCount": 1,
+      "mappingReady": false
+    }
+  ],
+  "decision": "Ask questions before building",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}

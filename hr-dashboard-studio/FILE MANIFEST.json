@@ -1,0 +1,798 @@
+{
+  ".gitignore": {
+    "bytes": 36,
+    "sha256": "f26e256e34675221eae866c9e559713dcfa010c787da183ae9ebeeccc45d7427"
+  },
+  "guides/DATA.md": {
+    "bytes": 3976,
+    "sha256": "7bed1d4d7416c0c276fe0bb281d9b8f41d91d2eacd4825ef7a78ecc406bfb559"
+  },
+  "guides/EXCEL.md": {
+    "bytes": 3999,
+    "sha256": "cf915228acc532f89fb927eb68a761a195cb74bd9ae7d81f3789a524270095e4"
+  },
+  "guides/LOOKER-STUDIO.md": {
+    "bytes": 5299,
+    "sha256": "18848f29392d23909e93d89512e37a3c3fa16c47fe26480f999ea9021c5f6284"
+  },
+  "guides/POWER-BI.md": {
+    "bytes": 6401,
+    "sha256": "5505cd7abd1cd34ef5a2a50e756729228588903f95110f831c0ebdc9cdb67e80"
+  },
+  "guides/START-HERE.md": {
+    "bytes": 4231,
+    "sha256": "90254d88d119c1a08745ab0e5be08e8a25b8cc5d6fd4b4d98cf96387afe10ea7"
+  },
+  "looker-studio/calculated-fields.md": {
+    "bytes": 1232,
+    "sha256": "1c4e19f2660662bf865776f5516de4ea63925ab50e3d7c4d9711a7e5a6dfdfd5"
+  },
+  "outputs/hr-release-010/BI-Import.png": {
+    "bytes": 19833,
+    "sha256": "8b553fa2dd1783d685f56ea5c2808e83b83d18c5cf820d7989812bf686f681ee"
+  },
+  "outputs/hr-release-010/BI-Import.xlsx": {
+    "bytes": 5422,
+    "sha256": "a4a999efd28cf2038a3db0fe0bc23c379a439cef28f212c917721e22581cc54f"
+  },
+  "outputs/hr-release-010/HR-Dashboard-ivory.xlsx": {
+    "bytes": 100691,
+    "sha256": "2c2be5d5e841b33c3801f31103702efa71a36bc0df6982e4e959204138863076"
+  },
+  "outputs/hr-release-010/HR-Dashboard-navy.xlsx": {
+    "bytes": 100875,
+    "sha256": "ddc35d848b75bf23c60a935c0fb998e49a7bcf43d78223d648b4c6dfa37ef2ae"
+  },
+  "outputs/hr-release-010/ivory-Attendance.png": {
+    "bytes": 33994,
+    "sha256": "dd9c000d2d0c82d6093391e1be6d03f0656f43188cd47456f2a17d2a34efb9d8"
+  },
+  "outputs/hr-release-010/ivory-Dashboard.png": {
+    "bytes": 132292,
+    "sha256": "8528edecbd60edc55e611f8480df4f729f5376a9fda3cc2188b69454a45f5b6f"
+  },
+  "outputs/hr-release-010/ivory-Employees.png": {
+    "bytes": 66323,
+    "sha256": "272ec7b9bedbe5b1ff6c9cb30bad3f935d0e146754e4b6108310f225684e0650"
+  },
+  "outputs/hr-release-010/ivory-HR-filter.png": {
+    "bytes": 71607,
+    "sha256": "0a70ef6afbd3a518c44830e90194cd7d40b698dd2ec78ee829446e59dbad8822"
+  },
+  "outputs/hr-release-010/ivory-inspection.ndjson": {
+    "bytes": 632,
+    "sha256": "9f21dfc650ae9336e9f818ea67031b5064ef1e534cd3d18e88b2ddb2e97183a6"
+  },
+  "outputs/hr-release-010/ivory-Model.png": {
+    "bytes": 68376,
+    "sha256": "b8147bb2e0e996735a7995f8c1d3382f00c7f61ec2662ecf752a63e53a238da3"
+  },
+  "outputs/hr-release-010/ivory-START-HERE.png": {
+    "bytes": 92327,
+    "sha256": "d8501347d1927b5d691851ae34f0ef5647b3aee0985a18703c5d5d1414569adc"
+  },
+  "outputs/hr-release-010/navy-Attendance.png": {
+    "bytes": 33996,
+    "sha256": "548f7b5bbce2ca5df492c42bebcb0dc97ad6ee56b3eb9f7bdf64e8abc0adc369"
+  },
+  "outputs/hr-release-010/navy-Dashboard.png": {
+    "bytes": 139838,
+    "sha256": "4c1c5512dfdd6026ef3ea555b2f32c4e2a58a871a4c7eaff0076155c1c83bce6"
+  },
+  "outputs/hr-release-010/navy-Employees.png": {
+    "bytes": 66427,
+    "sha256": "16362bf5314ddb84054544fdaefb0f96caaab704a68c0ded1fc21b158e5fdc27"
+  },
+  "outputs/hr-release-010/navy-HR-filter.png": {
+    "bytes": 75472,
+    "sha256": "9152f5da7ebe260a50da22d23081d4a515570a5367e7355fa2fb89ff8af2315f"
+  },
+  "outputs/hr-release-010/navy-inspection.ndjson": {
+    "bytes": 632,
+    "sha256": "9f21dfc650ae9336e9f818ea67031b5064ef1e534cd3d18e88b2ddb2e97183a6"
+  },
+  "outputs/hr-release-010/navy-Model.png": {
+    "bytes": 68380,
+    "sha256": "e5b4973014f925b3c163b650433ad9b67ae9ef637996f592ed14603532cb0b1d"
+  },
+  "outputs/hr-release-010/navy-START-HERE.png": {
+    "bytes": 92308,
+    "sha256": "85f80a0deee56c95c4f73580c9a19f7f4f65378be102e0e4aee9197e10be3da8"
+  },
+  "power-bi/DepartmentSummary.pq": {
+    "bytes": 833,
+    "sha256": "6b6864bccdbdde5b6d5ee2326d46ee9466db4310184cbc4dbaf16d6c3dfa8eec"
+  },
+  "power-bi/ivory-theme.json": {
+    "bytes": 216,
+    "sha256": "4090076a2bcf1d04f9bc0f56ceab4f360deaad565edfe458bef119f4731a987f"
+  },
+  "power-bi/measures.dax": {
+    "bytes": 914,
+    "sha256": "cdaca148457e4621f05492a2651c29d013ae291a186489154df43eceec503fef"
+  },
+  "power-bi/navy-theme.json": {
+    "bytes": 215,
+    "sha256": "4244de4d235aca53eced4ee34856cafa10258cfe49c001afd7d3725c990e14de"
+  },
+  "README.md": {
+    "bytes": 3387,
+    "sha256": "7fa29165f4bec0efbe012aa581829a9b0f72c737f28279f6c6401bfe2c930e02"
+  },
+  "RELEASE STATUS.json": {
+    "bytes": 1344,
+    "sha256": "14cb065509759e912c3c6d05705401a0f95c011851e342480aef5fb30d73f103"
+  },
+  "sample/attendance.csv": {
+    "bytes": 1068,
+    "sha256": "10f4e7a671a83773551c1593bb16274fb1ce421a5cd8699b9ba8d2e6993c4dd5"
+  },
+  "sample/bi/department_summary.csv": {
+    "bytes": 428,
+    "sha256": "4bcdd21ba2f690677f24907b53f5c3cd3a71b89888c0bc5e0965f44e1ff1da42"
+  },
+  "sample/bi/department_summary.json": {
+    "bytes": 1746,
+    "sha256": "c31c0e7a9a0aaa2fac36fa9bd08ab60404af127db69a43a2bdada610d91a9ea2"
+  },
+  "sample/bi/hr_attendance.csv": {
+    "bytes": 493,
+    "sha256": "b68c1833fe073171fcac503687c5f060412be19eac96e5255a65d9ef481d4939"
+  },
+  "sample/bi/hr_snapshot.csv": {
+    "bytes": 8865,
+    "sha256": "c43d045bba339d9ebc17782469377a4e7f17837bfaf35a0bc02ea96ed562254d"
+  },
+  "sample/bi/metrics.json": {
+    "bytes": 306,
+    "sha256": "4c49900aa0f0fa95c6fd054f1509839ceb05894806c774e90d25ee3d65cc7391"
+  },
+  "sample/bi/validated.json": {
+    "bytes": 83753,
+    "sha256": "8cf2c9b8719136a0a5f4b49652da1d950df85c53e1bbe1efef77a2f7b695dd0f"
+  },
+  "sample/employees.csv": {
+    "bytes": 14417,
+    "sha256": "ae1e6c22bcb94fa8ffe0b25f207b9d20ecc61766f3d4bdeac2b6aae52666cbcb"
+  },
+  "sample/expected.json": {
+    "bytes": 306,
+    "sha256": "4c49900aa0f0fa95c6fd054f1509839ceb05894806c774e90d25ee3d65cc7391"
+  },
+  "sample/sample.json": {
+    "bytes": 83769,
+    "sha256": "d5322cc072f01fc6f02fe585813d4a58ae83540e842417fa76481c96c50b8a55"
+  },
+  "scripts/build_excel.mjs": {
+    "bytes": 17953,
+    "sha256": "13e972fdcfec3e4e293c1380955990004137ac07a769a58290a525f7cf1b292f"
+  },
+  "scripts/finish_workbooks.py": {
+    "bytes": 4397,
+    "sha256": "1cabd324b3f16fc5af085fe8a089192b821cc5028b6e054895ffe1f3b969bcd2"
+  },
+  "scripts/hr_data.py": {
+    "bytes": 10868,
+    "sha256": "a82da17fa5a336a50b55260645c272950562b8c003312929a24b96701aa33b13"
+  },
+  "scripts/inspect_workbook.py": {
+    "bytes": 7556,
+    "sha256": "100f009427eb03465445ba7272945c594d41acdb59f6d42fec45b4e40eced525"
+  },
+  "scripts/package_release.py": {
+    "bytes": 6022,
+    "sha256": "d85b352b41611e0831653622eaf71d7542cd37acb629bafffde314609f7b724d"
+  },
+  "scripts/preflight_release.py": {
+    "bytes": 2237,
+    "sha256": "06f0892e5fd24f3d8a8f77fcd9fcf5598838ccc00675b73e5be7bfb9b2bdf1c9"
+  },
+  "skill/tyw-excel-dashboard-studio/references/ROLE-ADAPTATION.md": {
+    "bytes": 5279,
+    "sha256": "524aa8ba0caa1e9e7ab5acd61d72b95ee70c270d77abab4570a84da1b7a56aa0"
+  },
+  "skill/tyw-excel-dashboard-studio/SKILL.md": {
+    "bytes": 6852,
+    "sha256": "4d4f349e6bfeafd3c1fd48ef58b75b679f78274fb369b35a3e69ae2abbfd9a86"
+  },
+  "skill/tyw-hr-dashboard-studio/SKILL.md": {
+    "bytes": 6545,
+    "sha256": "b96f3d988ceda5f5182492e3f0550e5e858fe9c807384400e028023f264cb4d6"
+  },
+  "tests/build_mapping_fixtures.mjs": {
+    "bytes": 5004,
+    "sha256": "5eff68cb8f6cdadd21af044591198ca29b37fbd8000849c66f742fb9940774b4"
+  },
+  "tests/data-results.json": {
+    "bytes": 67,
+    "sha256": "2bfe2298ea6bebc69051ec45cc50edd595a2bb7b4cf078cb9a1aa9500db3c8df"
+  },
+  "tests/data-run.log": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "tests/excel-build.log": {
+    "bytes": 843,
+    "sha256": "21a223e914acf726154bd2f676fd103aa5e396d41e7f781016929886f7126601"
+  },
+  "tests/excel-calculation-results.json": {
+    "bytes": 4088,
+    "sha256": "ad5d43b615f711337cb432680a3b3e95597627061b64b32d9af7b9e99615a6ab"
+  },
+  "tests/fixture-build.log": {
+    "bytes": 13058,
+    "sha256": "f9f99d0552ad1d63eeddf2d65f472101ef9121872605a87235fa9d105044ded1"
+  },
+  "tests/fixtures/cases.json": {
+    "bytes": 5290,
+    "sha256": "fa02dc64857c4e2d8906617d514442091f34ff28d3432a476e4b760a916bcd40"
+  },
+  "tests/fixtures/export-1-01.xlsx": {
+    "bytes": 3766,
+    "sha256": "e4a685ff424472b39f668dbcfd167102e9eac1f1a8d970f92e05b7798ee6f940"
+  },
+  "tests/fixtures/export-1-01.xlsx.inspection.json": {
+    "bytes": 1302,
+    "sha256": "966af1e6c27c1b9bca775e70fa5de841e7ae1f9b57adf3db5001ea1d8a0be025"
+  },
+  "tests/fixtures/export-1-02.xlsx": {
+    "bytes": 3755,
+    "sha256": "d907ac5d55c17752bdf2cf7e9fcff7f1d5331499b0ac9c6d3871810a31f108f2"
+  },
+  "tests/fixtures/export-1-02.xlsx.inspection.json": {
+    "bytes": 1273,
+    "sha256": "4193e184dc54309d0fc07ca4079fdfa66fd1ac6405702e5c4724e2bbcab8780b"
+  },
+  "tests/fixtures/export-1-03.xlsx": {
+    "bytes": 3787,
+    "sha256": "2ce0ab2b88e6ca1b692ba63b81d6b260a066e2acadd25982cefc464ef307ab54"
+  },
+  "tests/fixtures/export-1-03.xlsx.inspection.json": {
+    "bytes": 1346,
+    "sha256": "cfe0313fa41ffa2ddca169b98a3336a9dcbadda4a16ae4ebe7e13523f84724b2"
+  },
+  "tests/fixtures/export-1-04.xlsx": {
+    "bytes": 3751,
+    "sha256": "3f2bdd2dd020942adcee2e444e331a9a23311d820e13cf9f4bb76ab34f07995f"
+  },
+  "tests/fixtures/export-1-04.xlsx.inspection.json": {
+    "bytes": 1275,
+    "sha256": "bc740fc290e0aee01e7108a32a654aac0e57763a8e626f285bf23df1056466a9"
+  },
+  "tests/fixtures/export-1-05.xlsx": {
+    "bytes": 3767,
+    "sha256": "ceafee7f1df2d03b83c046626b8d61f1aa1b6ad25f9713850591e46e7e88e109"
+  },
+  "tests/fixtures/export-1-05.xlsx.inspection.json": {
+    "bytes": 1302,
+    "sha256": "e0c0d9d54e460afb84f8eed31845fb3a1e6f49490f885ad8bb55f2bfbeeb325a"
+  },
+  "tests/fixtures/export-1-06.xlsx": {
+    "bytes": 3779,
+    "sha256": "a08582a7faa5e58c988e5dc438dd1240fd6d2127f8b6a4d00e4940146de9f145"
+  },
+  "tests/fixtures/export-1-06.xlsx.inspection.json": {
+    "bytes": 1317,
+    "sha256": "a5e36a92d90f30d762d44f700a55b2dcb3eb2d61af57e8a4363953ea741399b6"
+  },
+  "tests/fixtures/export-1-07.xlsx": {
+    "bytes": 3772,
+    "sha256": "8791d6128c7e38cfc941f19dac0a83f06c8de3be42f89f78fb57b934999e0b7c"
+  },
+  "tests/fixtures/export-1-07.xlsx.inspection.json": {
+    "bytes": 1299,
+    "sha256": "da7d69318dfaf8f4ff1141a609277ca3d5ce370fb1331106cba9b77496746163"
+  },
+  "tests/fixtures/export-1-08.xlsx": {
+    "bytes": 3715,
+    "sha256": "55f308c947816b47aa3001746ad06af3618624315af76845ed408ba58ea819fd"
+  },
+  "tests/fixtures/export-1-08.xlsx.inspection.json": {
+    "bytes": 1281,
+    "sha256": "04bf627195064fd93095359d0fd2c8ddb31e5f53ee41e0f431d2f30a97c7bd73"
+  },
+  "tests/fixtures/export-1-09.xlsx": {
+    "bytes": 3790,
+    "sha256": "154021b44262735e925d2be9cd6d18818467cb5a278b7f020c6605bc375626dc"
+  },
+  "tests/fixtures/export-1-09.xlsx.inspection.json": {
+    "bytes": 1340,
+    "sha256": "9bdf3d9fbf6d246a831a052a2d6834f4fc3db11c5a796f21a629ed81858d2194"
+  },
+  "tests/fixtures/export-1-10.xlsx": {
+    "bytes": 3755,
+    "sha256": "ef4b5768a377df48f5fb324c3b921379e05332e14f67c3c46048ffb35c8273ad"
+  },
+  "tests/fixtures/export-1-10.xlsx.inspection.json": {
+    "bytes": 1277,
+    "sha256": "ed524b7e594fe4c4b5814913920e111dc0b868bfbc1986ca0adb149e32e34552"
+  },
+  "tests/fixtures/export-2-01.xlsx": {
+    "bytes": 3659,
+    "sha256": "acf9c9cbe4739b91dbd9921148ab08a7df4056f2e2d311084428812372a3f324"
+  },
+  "tests/fixtures/export-2-01.xlsx.inspection.json": {
+    "bytes": 1077,
+    "sha256": "d1f708471577f8d142105768cd176fd46531db4b329c9c347da97d30bb54db6b"
+  },
+  "tests/fixtures/export-2-02.xlsx": {
+    "bytes": 3644,
+    "sha256": "7fc65f1253b7e2ed5b22ffe433055eacf443c0cbc95771ae0060223bbd7d8fef"
+  },
+  "tests/fixtures/export-2-02.xlsx.inspection.json": {
+    "bytes": 1053,
+    "sha256": "3dff1edf130da563e3ea1e441b093a08b47174538c95acdaf7ca07a3c9a2b025"
+  },
+  "tests/fixtures/export-2-03.xlsx": {
+    "bytes": 3676,
+    "sha256": "c0d2bbda8330f413f10675933503d5d9388f453e157d7c14b30b0ff44a0ea21c"
+  },
+  "tests/fixtures/export-2-03.xlsx.inspection.json": {
+    "bytes": 1105,
+    "sha256": "41949134d4d7cbaa30e54dcecae09c39c6d9a45f488c6042073f1e8a7b0b2eaa"
+  },
+  "tests/fixtures/export-2-04.xlsx": {
+    "bytes": 3645,
+    "sha256": "3089cc441d7de834726e50260c7e14c37df876d0606ab0c55b30c4918260c8db"
+  },
+  "tests/fixtures/export-2-04.xlsx.inspection.json": {
+    "bytes": 1055,
+    "sha256": "be17af00288982c4bf6f077c7191e3eca1b6830c7913a95c1b9e021dbd6b61c2"
+  },
+  "tests/fixtures/export-2-05.xlsx": {
+    "bytes": 3658,
+    "sha256": "c94ceb4c26d2c5ae34542d9242360d2c1a4745ddc1d0339fe56834137b505e0b"
+  },
+  "tests/fixtures/export-2-05.xlsx.inspection.json": {
+    "bytes": 1077,
+    "sha256": "c53ca1a35e2515b6d5da32e053a80cea83afcc8bb24834c52eaed7e158e102d6"
+  },
+  "tests/fixtures/export-2-06.xlsx": {
+    "bytes": 3661,
+    "sha256": "4298c98fc1801ef60c7f328036a95d05db32128921c8667ace46a3e1871e4e20"
+  },
+  "tests/fixtures/export-2-06.xlsx.inspection.json": {
+    "bytes": 1081,
+    "sha256": "7bc027da5c15c591e1dff297fe56156fcec7c6a967e1948b32fdcdcab7754ea2"
+  },
+  "tests/fixtures/export-2-07.xlsx": {
+    "bytes": 3657,
+    "sha256": "b50ae842c735e398ed71a4bc86b788da1d9e75084a47738a3520842491713115"
+  },
+  "tests/fixtures/export-2-07.xlsx.inspection.json": {
+    "bytes": 1074,
+    "sha256": "32eca69dec73e61a67a9b1aa9245ad4348271db66eb9524428b5e013fb17cacc"
+  },
+  "tests/fixtures/export-2-08.xlsx": {
+    "bytes": 3607,
+    "sha256": "4481b485b78991fb190ed61a45695d71e3013905561409ef0c2c0e03240f58a6"
+  },
+  "tests/fixtures/export-2-08.xlsx.inspection.json": {
+    "bytes": 1061,
+    "sha256": "931f8eb4858c95d3136794a7dec5c61f10b73189a2442151bc4b275e8b7dfa11"
+  },
+  "tests/fixtures/export-2-09.xlsx": {
+    "bytes": 3673,
+    "sha256": "3ce4a71d504fd2922b5141aa09add6b039ba40e7151c00bdc0325062a80555af"
+  },
+  "tests/fixtures/export-2-09.xlsx.inspection.json": {
+    "bytes": 1099,
+    "sha256": "333f8e2a9362be2da9f3e5107d1600f5da45f9c2f895ed783e6ddc1ed1a68120"
+  },
+  "tests/fixtures/export-2-10.xlsx": {
+    "bytes": 3648,
+    "sha256": "05404cce5a548edac50991c2f916e395dad7a199b0b9c2e6427824f9d6a631ac"
+  },
+  "tests/fixtures/export-2-10.xlsx.inspection.json": {
+    "bytes": 1057,
+    "sha256": "1f4b4f87d16f7ccb6e92b016dbd0be3dcb0be0903bde91159b0cf3adcb57fd9f"
+  },
+  "tests/fixtures/export-3-01.xlsx": {
+    "bytes": 3701,
+    "sha256": "ecc6eaf89cebf0fecb8c983abea62a388b7fbe76123dd7a44b2ff7eab7824380"
+  },
+  "tests/fixtures/export-3-01.xlsx.inspection.json": {
+    "bytes": 1156,
+    "sha256": "6d424be6e324952bc01bbcd6512def32af4176de5a6bfa7c70f3bbf77524dbf9"
+  },
+  "tests/fixtures/export-3-02.xlsx": {
+    "bytes": 3677,
+    "sha256": "04b3b44c3552667e4a77b1ac4e69efa0315c65c73d12201782af46d5b3f0ca66"
+  },
+  "tests/fixtures/export-3-02.xlsx.inspection.json": {
+    "bytes": 1111,
+    "sha256": "f8166878a30453ed4c73d232aab7e730571caf25ba796b6fcff4d687bb231c01"
+  },
+  "tests/fixtures/export-3-03.xlsx": {
+    "bytes": 3735,
+    "sha256": "f3fcfae938b91cf1165f25ca0631708c44494811ccc8c79cb93c7db2623edad7"
+  },
+  "tests/fixtures/export-3-03.xlsx.inspection.json": {
+    "bytes": 1192,
+    "sha256": "960b31ccf525236971af2925804c5ee1e39efe429a51da19e4f2e0415cd8b1bd"
+  },
+  "tests/fixtures/export-3-04.xlsx": {
+    "bytes": 3673,
+    "sha256": "90347b1a431b612f60a4b9401d08cf5b445d0c0f3d738a9a0be61e43a7f05b95"
+  },
+  "tests/fixtures/export-3-04.xlsx.inspection.json": {
+    "bytes": 1113,
+    "sha256": "abb85e026d71f3fe5e65308297f53530c82e81601619596c5ba8a5ecce07c73f"
+  },
+  "tests/fixtures/export-3-05.xlsx": {
+    "bytes": 3705,
+    "sha256": "cdbc0babb3b82f8a245a92adcabd08c80d79f3c55354b53a8ea802bc7377c786"
+  },
+  "tests/fixtures/export-3-05.xlsx.inspection.json": {
+    "bytes": 1156,
+    "sha256": "b28ef631e8c6ecc5170cc347f6a1540451df61b6c904de095a8d75b34317c132"
+  },
+  "tests/fixtures/export-3-06.xlsx": {
+    "bytes": 3694,
+    "sha256": "1d3bf11cd43115741afaf6a18becbfaaf4d930bfe5e1d6efeea1cb57c2199e6a"
+  },
+  "tests/fixtures/export-3-06.xlsx.inspection.json": {
+    "bytes": 1147,
+    "sha256": "02a01ce4f92563d24c78a5b2e679cb5a6e5ebea3356906dace089395224fa2f4"
+  },
+  "tests/fixtures/export-3-07.xlsx": {
+    "bytes": 3710,
+    "sha256": "e8233051757f8c1ccc55020abd7f83bb9daf56b64faa00635d6cd0c696fe6094"
+  },
+  "tests/fixtures/export-3-07.xlsx.inspection.json": {
+    "bytes": 1153,
+    "sha256": "281ef2b221cd216318e18b3f160f160c49b2d026a85f5d534e68a0bb413f044c"
+  },
+  "tests/fixtures/export-3-08.xlsx": {
+    "bytes": 3638,
+    "sha256": "76927463ba2ce94522f50feedad67495fcab7bee133fc7216b361d15ed5b22ff"
+  },
+  "tests/fixtures/export-3-08.xlsx.inspection.json": {
+    "bytes": 1119,
+    "sha256": "e2761f8c19e7cafc6661a420290a9c535014d7a4d6dd4346a0bbaf9fe8fe6204"
+  },
+  "tests/fixtures/export-3-09.xlsx": {
+    "bytes": 3725,
+    "sha256": "3a94a653e77acd077a9c170be035438b90dd24426ad5fb0a129694719f28f8e3"
+  },
+  "tests/fixtures/export-3-09.xlsx.inspection.json": {
+    "bytes": 1186,
+    "sha256": "06026fe1ae74ec18927cf4697686e52b00fda2de2eefd3e18bf214e94f0b99b6"
+  },
+  "tests/fixtures/export-3-10.xlsx": {
+    "bytes": 3680,
+    "sha256": "d010527476190382f807466fd265b7c0d6be7b23a45cabbeff80ff29de2c6d01"
+  },
+  "tests/fixtures/export-3-10.xlsx.inspection.json": {
+    "bytes": 1115,
+    "sha256": "44a41b680e277cba4c7bad319ac2c83433e6449d2119727b1bc9862196f55d9e"
+  },
+  "tests/fixtures/export-4-01.xlsx": {
+    "bytes": 3674,
+    "sha256": "880a890a5fcd9202ba399f998f5bf68b2d11fda72866193fff154d9fe84989f5"
+  },
+  "tests/fixtures/export-4-01.xlsx.inspection.json": {
+    "bytes": 1086,
+    "sha256": "0e3db07b74a20f6405a0ec48c870ebe0384c8231b40e5ffa6f23dc36ce77d21d"
+  },
+  "tests/fixtures/export-4-02.xlsx": {
+    "bytes": 3647,
+    "sha256": "0db642e56750cd9ce30eb8e7efc0cb85f8de02487b397aa5ab7e09d17fed3e56"
+  },
+  "tests/fixtures/export-4-02.xlsx.inspection.json": {
+    "bytes": 1039,
+    "sha256": "eb33bc587088db4c8137dbeec132db5212d38560e216b118f210997fdd729617"
+  },
+  "tests/fixtures/export-4-03.xlsx": {
+    "bytes": 3694,
+    "sha256": "37f35b12bee8a33812f3482d12a866f05b496c8889baaa8f5a02ed39331b27ab"
+  },
+  "tests/fixtures/export-4-03.xlsx.inspection.json": {
+    "bytes": 1114,
+    "sha256": "f194ce545629430cbde6de32bb507f70579028e365eb7cdb5559f9d0f41df5ad"
+  },
+  "tests/fixtures/export-4-04.xlsx": {
+    "bytes": 3644,
+    "sha256": "0361eb7501969b50cf8eebf205015feb7a1badf24ec4511190a709e56069b1c9"
+  },
+  "tests/fixtures/export-4-04.xlsx.inspection.json": {
+    "bytes": 1041,
+    "sha256": "7d902270dd31df523af963bc0ecba040a900848ee5df3dab030d019163c4659a"
+  },
+  "tests/fixtures/export-4-05.xlsx": {
+    "bytes": 3670,
+    "sha256": "67e0e01f2c8b587db8cf9b350e06453ffbedfa815c0d79ca8bd422c079c75c95"
+  },
+  "tests/fixtures/export-4-05.xlsx.inspection.json": {
+    "bytes": 1086,
+    "sha256": "f2ddb69920eaaf6e879a8e797e365b3555932ca12ae2439d5d47de56518dad4c"
+  },
+  "tests/fixtures/export-4-06.xlsx": {
+    "bytes": 3659,
+    "sha256": "af71db8e23dfe529a97cee41c67a35826c9616cb29639de60bfd966f8e7dfc46"
+  },
+  "tests/fixtures/export-4-06.xlsx.inspection.json": {
+    "bytes": 1067,
+    "sha256": "bd328983d1b9b40f0aa71e8156f66072f0afd31c984a8d4736bd78ed3992f9cb"
+  },
+  "tests/fixtures/export-4-07.xlsx": {
+    "bytes": 3682,
+    "sha256": "6eb06d3c05b34ae7408d12484526e61aee87ebcd12c89ea52030a1c51353e9f9"
+  },
+  "tests/fixtures/export-4-07.xlsx.inspection.json": {
+    "bytes": 1083,
+    "sha256": "16e762877ec3dc34a55e165ca45e53232c28042ab9870861b0b03dbd20333bcc"
+  },
+  "tests/fixtures/export-4-08.xlsx": {
+    "bytes": 3606,
+    "sha256": "5b96bf41fef08d1ffd4c8dd4894c29a8c6e9ccbc45c623767c922eb7a02ac408"
+  },
+  "tests/fixtures/export-4-08.xlsx.inspection.json": {
+    "bytes": 1047,
+    "sha256": "f7ccf87b6c0c22c9f1d664d439ca982d5f21579d31ad74047554f1d09d0d495d"
+  },
+  "tests/fixtures/export-4-09.xlsx": {
+    "bytes": 3695,
+    "sha256": "cb7beb7f8ba0ce01da9f74df4095ce29b563333e06229fb715e9c6bfd5ad8b3f"
+  },
+  "tests/fixtures/export-4-09.xlsx.inspection.json": {
+    "bytes": 1108,
+    "sha256": "281b396a3684180104057bdf66977b43b208b60a36f1a7c150b04aec5f5b2b81"
+  },
+  "tests/fixtures/export-4-10.xlsx": {
+    "bytes": 3646,
+    "sha256": "514b19ae4613521916dbbe7b22983e6f601f7f9ccf6234cad98cd9d8c73964ef"
+  },
+  "tests/fixtures/export-4-10.xlsx.inspection.json": {
+    "bytes": 1043,
+    "sha256": "642b37a89121bcb86194ee9c1dd6b3cc76dae9a04f48b657a7fcd35755c3aebf"
+  },
+  "tests/fixtures/finance-formula-source.xlsx": {
+    "bytes": 3553,
+    "sha256": "df315a14433fa2a3ba364033ebb65b20bb3c7128731800dd88a5c27dbdbdb29d"
+  },
+  "tests/fixtures/finance-formula-source.xlsx.inspection.json": {
+    "bytes": 1192,
+    "sha256": "0399af824ea352e1bd9d3060f8a8d50b60efe8932b1d22823c532e4dceb49e50"
+  },
+  "tests/fixtures/finance-missing-field.xlsx": {
+    "bytes": 3507,
+    "sha256": "8c95593659828d5166316470bee5c545b8967e731e23a2536184db5531e3eed0"
+  },
+  "tests/fixtures/finance-missing-field.xlsx.inspection.json": {
+    "bytes": 1012,
+    "sha256": "969788f35d61ba7cb9b68b51f0595f2725b438656209000bf5861f9edd81f40f"
+  },
+  "tests/fixtures/finance-plain.xlsx": {
+    "bytes": 3540,
+    "sha256": "2de04d92d7e9747cf2b95d5f0834994b7890ada1529b9327ba2df560dadf550d"
+  },
+  "tests/fixtures/finance-plain.xlsx.inspection.json": {
+    "bytes": 1034,
+    "sha256": "4be42a621b177d0bfffa8c957628c61bcd6997ddfaeb00b8a42f24ad749b7a12"
+  },
+  "tests/fixtures/finance-renamed-shuffled.xlsx": {
+    "bytes": 3603,
+    "sha256": "f9fdb615ea8df576a856064828094c1d110401c782ec558804b637e7b73ef60b"
+  },
+  "tests/fixtures/finance-renamed-shuffled.xlsx.inspection.json": {
+    "bytes": 1083,
+    "sha256": "444129093b7a0e9a02f97ed1e51a482e0102c9aedda70ca1310a7bbb6d2732a1"
+  },
+  "tests/fixtures/finance-unrelated-title.xlsx": {
+    "bytes": 3556,
+    "sha256": "8855a360a4edcca52b50d3234bf18d75da91dfb2f3ef09cf821345db87b7a8ba"
+  },
+  "tests/fixtures/finance-unrelated-title.xlsx.inspection.json": {
+    "bytes": 1078,
+    "sha256": "5b82bdb8699cbcb105c9f11e39175d1827708ded2649acf15e0f324e6d2ec628"
+  },
+  "tests/fixtures/hr-duplicate-headers.xlsx": {
+    "bytes": 3668,
+    "sha256": "f741825b75c3696797f537ddd3fc237b89670b10c69b55beb955deda6fd3655b"
+  },
+  "tests/fixtures/hr-duplicate-headers.xlsx.inspection.json": {
+    "bytes": 1337,
+    "sha256": "0e15dd3c1870f8d644e094659dd7bbc98d963eac0af5be7999f57e14df6a5485"
+  },
+  "tests/fixtures/hr-missing-field.xlsx": {
+    "bytes": 3629,
+    "sha256": "d281c38ff7ca1b2ba0e9f2e9330eed81befb6bcaa5def96bf9cee47c850398f6"
+  },
+  "tests/fixtures/hr-missing-field.xlsx.inspection.json": {
+    "bytes": 1221,
+    "sha256": "f7d694ec66f0c6ff206a8333ef80be238d000d6494c52a36d488d43e098284be"
+  },
+  "tests/fixtures/hr-plain.xlsx": {
+    "bytes": 3645,
+    "sha256": "b60631c8d72eb81a136c436b07f3edfb510df136044cdc3e4e63a785d85ab2fc"
+  },
+  "tests/fixtures/hr-plain.xlsx.inspection.json": {
+    "bytes": 1249,
+    "sha256": "4667d6e95918abb8adc5b4030b70b219fa51c9c3083cc58c92847043be980262"
+  },
+  "tests/fixtures/hr-renamed-shuffled.xlsx": {
+    "bytes": 3717,
+    "sha256": "8cf2b67cfd46702b2cb0365ad12246a0b0f84bce797beeede299ca49c3faeec8"
+  },
+  "tests/fixtures/hr-renamed-shuffled.xlsx.inspection.json": {
+    "bytes": 1303,
+    "sha256": "4f1c69e78ee32a9e59ab37e3e083b3fc998802867f8605763257342d94b375fb"
+  },
+  "tests/fixtures/hr-unrelated-title.xlsx": {
+    "bytes": 3669,
+    "sha256": "d1b60104bd307cb49ad2852910afbcd391198fae251ea23cffecb6be6ff4f26d"
+  },
+  "tests/fixtures/hr-unrelated-title.xlsx.inspection.json": {
+    "bytes": 1309,
+    "sha256": "2fd6b5cc2be85ffc5aed90234d21a1ae5fe05592ae00867db83150b653971d06"
+  },
+  "tests/fixtures/marketing-missing-field.xlsx": {
+    "bytes": 3553,
+    "sha256": "be869ec100b4859c362cb6dfd302ba3f1571acae204a2bda70a16a10d2781510"
+  },
+  "tests/fixtures/marketing-missing-field.xlsx.inspection.json": {
+    "bytes": 1075,
+    "sha256": "4d54cd296706916b4e06ad461ee0296118f632d049a63a63db73904c888c7e40"
+  },
+  "tests/fixtures/marketing-numeric-text.xlsx": {
+    "bytes": 3577,
+    "sha256": "613b5fe93c8b1ea4b6ae6f9eddab05418a9046cae4f437229579ae16d2b5a3db"
+  },
+  "tests/fixtures/marketing-numeric-text.xlsx.inspection.json": {
+    "bytes": 1353,
+    "sha256": "f05214613cbb490498b48f7b0ebf0254ab2b1375613ac8ff35785de43c35f393"
+  },
+  "tests/fixtures/marketing-plain.xlsx": {
+    "bytes": 3569,
+    "sha256": "c07a993407bf4db3638bf1e04fb8db5193c595a26633eb743c0d43a4889833f6"
+  },
+  "tests/fixtures/marketing-plain.xlsx.inspection.json": {
+    "bytes": 1094,
+    "sha256": "6dd3dee501164358202c960c51740fb92837430ac5c2459bbf04ff917073a5cf"
+  },
+  "tests/fixtures/marketing-renamed-shuffled.xlsx": {
+    "bytes": 3655,
+    "sha256": "44fe187170c95c40beb8a01050cd3efcdf377bb8820da2e76971f63e5e6c3794"
+  },
+  "tests/fixtures/marketing-renamed-shuffled.xlsx.inspection.json": {
+    "bytes": 1164,
+    "sha256": "6d68257443fd5d37f864d7bd41d78629917046ebc5b65ac66a6bb6d98d1933c9"
+  },
+  "tests/fixtures/marketing-unrelated-title.xlsx": {
+    "bytes": 3593,
+    "sha256": "bb38ee064bf6d377be7a1eaad3f989a68a993ce6b6b5fb69e66dbb2a914972f3"
+  },
+  "tests/fixtures/marketing-unrelated-title.xlsx.inspection.json": {
+    "bytes": 1146,
+    "sha256": "90d9fa92b6ad320717f7d813b9bd04a4fadb205cd1c6571beeec7aade0b6a5c7"
+  },
+  "tests/fixtures/sales-ambiguous-dates.xlsx": {
+    "bytes": 3546,
+    "sha256": "87b5eb4a487e1446b81641fe90c299db158b197ed8da2ce406787969f5bbf7ac"
+  },
+  "tests/fixtures/sales-ambiguous-dates.xlsx.inspection.json": {
+    "bytes": 1302,
+    "sha256": "898551b477bd1ac0f388ea92c3b4fbca7c5bdaf6828a5bcd6603eead4abc7f99"
+  },
+  "tests/fixtures/sales-duplicate-id.xlsx": {
+    "bytes": 3566,
+    "sha256": "3313e8afabaa1a5f24bdae33624321646cd3996702d381b99f8e4cd8ade77054"
+  },
+  "tests/fixtures/sales-duplicate-id.xlsx.inspection.json": {
+    "bytes": 1137,
+    "sha256": "f139537744cd5205e3813a1ac3aaf02b968d1e0777be3feb678616456818cff9"
+  },
+  "tests/fixtures/sales-missing-field.xlsx": {
+    "bytes": 3511,
+    "sha256": "57a7cb148db29b735593167cd005c367827b1e50f4b73542d41f3f07fa343426"
+  },
+  "tests/fixtures/sales-missing-field.xlsx.inspection.json": {
+    "bytes": 997,
+    "sha256": "8e2f8d44b18cb8353425e13ae44956bb565a435a34c3a2c03b53008c74e7ceee"
+  },
+  "tests/fixtures/sales-plain.xlsx": {
+    "bytes": 3539,
+    "sha256": "26098a00bd71a7158b8464ab36f1d0b7da5e512d2e8b2ce6dad67f640724a8a8"
+  },
+  "tests/fixtures/sales-plain.xlsx.inspection.json": {
+    "bytes": 1018,
+    "sha256": "7b6a23bbe947b17cd47eb9d3dc6dd3dfdb2438c538371969c20a2de15e2f1049"
+  },
+  "tests/fixtures/sales-renamed-shuffled.xlsx": {
+    "bytes": 3626,
+    "sha256": "e69efcd5ad8b39f031448aca58b89075e20397bcef7d82ba6c95c124abda0ce0"
+  },
+  "tests/fixtures/sales-renamed-shuffled.xlsx.inspection.json": {
+    "bytes": 1090,
+    "sha256": "0887e588d0edcfc7e3a4e06349a66fb842f241d18258016624e40e238850afb1"
+  },
+  "tests/fixtures/sales-unrelated-title.xlsx": {
+    "bytes": 3552,
+    "sha256": "5c9166ca1ef8f4050b28be08b14c8671fad07fdc123ee4fb1db01c05ce19fb50"
+  },
+  "tests/fixtures/sales-unrelated-title.xlsx.inspection.json": {
+    "bytes": 1062,
+    "sha256": "53e776f4493957b19a8de3c75a4ec95abb305cac6d9035f064258a62c6a8c26a"
+  },
+  "tests/fixtures/two-valid-sources.xlsx": {
+    "bytes": 4218,
+    "sha256": "c441d2cf5035786688ae98fbc9572eaf67ea018a8eafd8630a7c0aeabe185814"
+  },
+  "tests/fixtures/two-valid-sources.xlsx.inspection.json": {
+    "bytes": 1821,
+    "sha256": "501bb01242f1a9e05cd0af4eabfa480eecc60fcf94425cb1fcf1e629af00cd9c"
+  },
+  "tests/fixtures/unknown-value-field.xlsx": {
+    "bytes": 3447,
+    "sha256": "180a62ae3f00362b9db84bf88a7c1e9d0fd51c5ad8ac0aaa53ef6b3eba2f3457"
+  },
+  "tests/fixtures/unknown-value-field.xlsx.inspection.json": {
+    "bytes": 544,
+    "sha256": "1d0630da33e6001c9c4c8d6343972ee7358aa82a0e85017dece25d03bf5d2bb4"
+  },
+  "tests/ivory-check_formulas.py.txt": {
+    "bytes": 433,
+    "sha256": "5bb2ed924bbffd0633c71f95d88a164b4e3a0ff903841f8e0bff15e1376fbbf0"
+  },
+  "tests/ivory-check_worksheet_order.py.txt": {
+    "bytes": 75,
+    "sha256": "c2358268ce7bfd2971bcb67715f3472c024196212c0737200760d6b05e3a9380"
+  },
+  "tests/ivory-style-check.json": {
+    "bytes": 3713,
+    "sha256": "a2cd8af9d85e875246eb02c9017d5f3f2d26cb7ee78cfe91653b31e62abac03d"
+  },
+  "tests/mapping-results.json": {
+    "bytes": 17017,
+    "sha256": "6a535a141147ed8697c98f2ac92cd39ef25c6af1a2e6ff9495bd08c389318cd6"
+  },
+  "tests/mapping-run.log": {
+    "bytes": 4643,
+    "sha256": "e48f44bb03110d8ca58c83a5b76b50b41e7c2a6296a5aba95894d30039cb6edb"
+  },
+  "tests/NATIVE ACCEPTANCE CHECKLIST.md": {
+    "bytes": 2526,
+    "sha256": "a778e17f3f1a2d68b8f4d5d5c5462fb5685af7c1ae799bc3ad490f6a34e70fed"
+  },
+  "tests/navy-check_formulas.py.txt": {
+    "bytes": 433,
+    "sha256": "5bb2ed924bbffd0633c71f95d88a164b4e3a0ff903841f8e0bff15e1376fbbf0"
+  },
+  "tests/navy-check_worksheet_order.py.txt": {
+    "bytes": 75,
+    "sha256": "c2358268ce7bfd2971bcb67715f3472c024196212c0737200760d6b05e3a9380"
+  },
+  "tests/navy-style-check.json": {
+    "bytes": 3712,
+    "sha256": "e991b28c7d9568df4929d14e5cc863bbcb06f3238edae165280405b03657d864"
+  },
+  "tests/package-results.json": {
+    "bytes": 1859,
+    "sha256": "ec2f71ff42d0a9dcf9754a8d1dafd3ee8f086b7899b5bd2f9bcc7a3f74160fd6"
+  },
+  "tests/saved-excel-results.json": {
+    "bytes": 2702,
+    "sha256": "096142b2633a70fdedd26490f58b2d64101127340e01847939247cb3d87f8b3f"
+  },
+  "tests/skill-preflight.json": {
+    "bytes": 378,
+    "sha256": "93628d5c6f31f1f9deb95aa48f616860554333448027956fef993f868ceddbaf"
+  },
+  "tests/TEST REPORT.md": {
+    "bytes": 6662,
+    "sha256": "cb8597abed4891436023277d6437335dda1fa4e5f9d595cd34d97983fc6d6943"
+  },
+  "tests/test_data.py": {
+    "bytes": 4884,
+    "sha256": "34488bd6694212e0f6951743fd365880080ee63f8b4da027d9e2fa19a57ed62a"
+  },
+  "tests/test_mappings.py": {
+    "bytes": 1445,
+    "sha256": "3f1f53acbd7889894f740ea7f9b7c41237a0e6ced5ac63e8b3334f3d9fe4d84a"
+  },
+  "tests/verify_saved_excel.mjs": {
+    "bytes": 3143,
+    "sha256": "4130242ee3368994b1fe7c687e0599964cda01ae639b185795e8fb68b03438d9"
+  }
+}

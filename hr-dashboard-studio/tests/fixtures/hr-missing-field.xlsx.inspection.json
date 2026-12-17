@@ -1,0 +1,42 @@
+{
+  "file": "hr-missing-field.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "Data",
+      "visibility": "visible",
+      "rows": 3,
+      "columns": 9
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "Data",
+      "role": "hr",
+      "headerRow": 1,
+      "mapping": {
+        "SnapshotDate": "SnapshotDate",
+        "EmployeeID": "EmployeeID",
+        "Department": "Department",
+        "WorkStatus": "WorkStatus",
+        "HireDate": "HireDate",
+        "Compliant": "Compliant",
+        "TrainingAssigned": "TrainingAssigned",
+        "TrainingCompleted": "TrainingCompleted",
+        "PTOBalanceDays": "PTOBalanceDays"
+      },
+      "unmappedColumns": [],
+      "missingFields": [
+        "ContractDueDate"
+      ],
+      "ambiguousFields": {},
+      "records": 2,
+      "dataIssues": [],
+      "dataIssueCount": 0,
+      "mappingReady": false
+    }
+  ],
+  "decision": "Ask questions before building",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}

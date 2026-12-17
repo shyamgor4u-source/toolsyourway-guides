@@ -1,0 +1,636 @@
+{
+  "scope": "Deterministic workbook inspection/mapping tests, not model training or multi-industry native dashboard acceptance",
+  "fixtures": 63,
+  "checks": [
+    {
+      "fixture": "hr-plain.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "hr-renamed-shuffled.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "hr-unrelated-title.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "hr-missing-field.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "finance-plain.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "finance-renamed-shuffled.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "finance-unrelated-title.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "finance-missing-field.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "marketing-plain.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "marketing-renamed-shuffled.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "marketing-unrelated-title.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "marketing-missing-field.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "sales-plain.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "sales-renamed-shuffled.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "sales-unrelated-title.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "sales-missing-field.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "hr-duplicate-headers.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "sales-ambiguous-dates.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "marketing-numeric-text.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "finance-formula-source.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "two-valid-sources.xlsx",
+      "expectedRole": "mixed",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "hr",
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "sales-duplicate-id.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "unknown-value-field.xlsx",
+      "expectedRole": "unknown",
+      "expectedMappingReady": false,
+      "observedDecision": "Ask questions before building",
+      "observedRoles": [],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-01.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-02.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-03.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-04.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-05.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-06.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-07.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-08.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-09.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-1-10.xlsx",
+      "expectedRole": "hr",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "hr"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-01.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-02.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-03.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-04.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-05.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-06.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-07.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-08.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-09.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-2-10.xlsx",
+      "expectedRole": "finance",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "finance"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-01.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-02.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-03.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-04.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-05.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-06.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-07.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-08.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-09.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-3-10.xlsx",
+      "expectedRole": "marketing",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "marketing"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-01.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-02.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-03.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-04.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-05.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-06.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-07.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-08.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-09.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "export-4-10.xlsx",
+      "expectedRole": "sales",
+      "expectedMappingReady": true,
+      "observedDecision": "Review proposed mapping and business definitions",
+      "observedRoles": [
+        "sales"
+      ],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

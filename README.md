@@ -4,7 +4,9 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 ## Use and connect the skills
 
-[Excel Dashboard Studio - separate design-review release](dashboard-studio/README.md): 30 original concepts, 30 published references, a brand-preview gallery and a guided brief for Excel, Power BI, Looker Studio and PowerPoint. Awaiting design approval; native dashboard generation is pending.
+[HR Dashboard Studio candidate](hr-dashboard-studio/README.md): approved ivory/navy directions, two formula-driven Excel workbooks, fictional data, local tests and BI import/build guides. Native Excel acceptance and saved Power BI/Looker Studio reports remain pending. Includes workbook-mapping tests for HR, finance, marketing and sales; those tests do not establish working native dashboards in all four roles.
+
+[Excel Dashboard Studio - design gallery](dashboard-studio/README.md): 30 original concepts, 30 published references, a brand-preview gallery and a guided brief for Excel, Power BI, Looker Studio and PowerPoint. R2-01/R2-02 HR visual directions approved; other design approvals remain open.
 
 [Second role-skill batch](role-skills/README.md#batch-2---15-december-2026): 30-60-90 Day Plan, One-Page Sales Pitch and Demo Talking Points. Guides, individual ZIPs and bounded workflow test reports are included; native provider acceptance remains unverified.
 

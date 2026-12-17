@@ -1,0 +1,48 @@
+{
+  "file": "hr-duplicate-headers.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "Data",
+      "visibility": "visible",
+      "rows": 3,
+      "columns": 11
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "Data",
+      "role": "hr",
+      "headerRow": 1,
+      "mapping": {
+        "SnapshotDate": "SnapshotDate",
+        "Department": "Department",
+        "WorkStatus": "WorkStatus",
+        "HireDate": "HireDate",
+        "Compliant": "Compliant",
+        "TrainingAssigned": "TrainingAssigned",
+        "TrainingCompleted": "TrainingCompleted",
+        "PTOBalanceDays": "PTOBalanceDays",
+        "ContractDueDate": "ContractDueDate"
+      },
+      "unmappedColumns": [
+        "EmployeeID",
+        "Staff ID"
+      ],
+      "missingFields": [],
+      "ambiguousFields": {
+        "EmployeeID": [
+          "EmployeeID",
+          "Staff ID"
+        ]
+      },
+      "records": 2,
+      "dataIssues": [],
+      "dataIssueCount": 0,
+      "mappingReady": false
+    }
+  ],
+  "decision": "Ask questions before building",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}

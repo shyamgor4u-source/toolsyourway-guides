@@ -1,0 +1,37 @@
+{
+  "file": "sales-unrelated-title.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "Misc export",
+      "visibility": "visible",
+      "rows": 3,
+      "columns": 6
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "Misc export",
+      "role": "sales",
+      "headerRow": 1,
+      "mapping": {
+        "Date": "  DATE  ",
+        "DealID": "  DEALID  ",
+        "Owner": "  OWNER  ",
+        "Stage": "  STAGE  ",
+        "Amount": "  AMOUNT  ",
+        "CloseDate": "  CLOSEDATE  "
+      },
+      "unmappedColumns": [],
+      "missingFields": [],
+      "ambiguousFields": {},
+      "records": 2,
+      "dataIssues": [],
+      "dataIssueCount": 0,
+      "mappingReady": true
+    }
+  ],
+  "decision": "Review proposed mapping and business definitions",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}

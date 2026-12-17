@@ -1,0 +1,23 @@
+// Load DepartmentSummary from BI-Import.xlsx. Create ONE measure at a time.
+// These expressions use the single exact snapshot already chosen by the exporter.
+Headcount = SUM(DepartmentSummary[Headcount])
+
+Active employees = SUM(DepartmentSummary[Active])
+
+On leave = SUM(DepartmentSummary[OnLeave])
+
+New hires this month = SUM(DepartmentSummary[NewHires])
+
+Compliance rate = DIVIDE(SUM(DepartmentSummary[CompliantEmployees]), [Headcount])
+
+Training completion = DIVIDE(SUM(DepartmentSummary[TrainingCompleted]), SUM(DepartmentSummary[TrainingAssigned]))
+
+Average PTO days = DIVIDE(SUM(DepartmentSummary[PTOBalanceDaysTotal]), [Headcount])
+
+Contracts due in 30 days = SUM(DepartmentSummary[ContractsDue])
+
+Onboarding employees = SUM(DepartmentSummary[Onboarding])
+
+Attendance rate = DIVIDE(SUM(DepartmentSummary[Present]), SUM(DepartmentSummary[Eligible]))
+
+Reporting date = MAX(DepartmentSummary[ReportingDate])

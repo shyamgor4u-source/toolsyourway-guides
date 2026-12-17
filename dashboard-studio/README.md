@@ -2,7 +2,9 @@
 
 A separate ToolsYourWay product candidate for Excel-to-dashboard workflows in Excel, Power BI, Looker Studio and PowerPoint.
 
-**v0.1.0-design-review | 17 December 2026 | Awaiting design approval. Not a complete native dashboard converter or sale-ready release.**
+**v0.1.0-design-review | 17 December 2026 | R2-01/R2-02 HR directions approved; other choices pending. Not a complete native dashboard converter or sale-ready release.**
+
+Update: R2-01 ivory and R2-02 navy HR visual directions are explicitly approved. The [HR Dashboard Studio candidate](../hr-dashboard-studio/README.md) contains the resulting Excel workbooks and BI setup guides. Its native acceptance remains pending. The general skill now includes role-aware workbook inspection guidance for HR, finance, marketing and sales; tested mapping is distinct from tested report generation.
 
 ## Review the designs
 - [Revision 2: ivory and navy HR direction](design-gallery/revision-2/README.md), plus finance and billing alternatives. Four new previews; the original thirty remain unchanged.

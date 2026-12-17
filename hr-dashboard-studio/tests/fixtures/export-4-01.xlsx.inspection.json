@@ -1,0 +1,39 @@
+{
+  "file": "export-4-01.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "HR data",
+      "visibility": "visible",
+      "rows": 4,
+      "columns": 7
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "HR data",
+      "role": "sales",
+      "headerRow": 2,
+      "mapping": {
+        "Date": "Created date",
+        "DealID": "Opportunity ID",
+        "Owner": "Sales rep",
+        "Stage": "Pipeline stage",
+        "Amount": "Deal value",
+        "CloseDate": "Expected close date"
+      },
+      "unmappedColumns": [
+        "Notes"
+      ],
+      "missingFields": [],
+      "ambiguousFields": {},
+      "records": 2,
+      "dataIssues": [],
+      "dataIssueCount": 0,
+      "mappingReady": true
+    }
+  ],
+  "decision": "Review proposed mapping and business definitions",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}

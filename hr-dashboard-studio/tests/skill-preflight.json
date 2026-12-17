@@ -1,0 +1,14 @@
+{
+  "scope": "Narrow frontmatter/name/reference preflight only. Bundled full validator blocked by missing PyYAML. Not behavioural acceptance.",
+  "checks": [
+    {
+      "skill": "tyw-hr-dashboard-studio",
+      "requiredFieldsAndName": true
+    },
+    {
+      "skill": "tyw-excel-dashboard-studio",
+      "requiredFieldsAndName": true
+    }
+  ],
+  "roleReferenceExists": true
+}

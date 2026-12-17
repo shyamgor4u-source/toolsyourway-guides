@@ -1,0 +1,46 @@
+{
+  "product": "HR Dashboard Studio",
+  "version": "0.1.0-candidate",
+  "date": "2026-12-17",
+  "approvedDesigns": [
+    "R2-01",
+    "R2-02"
+  ],
+  "designApproval": "Explicit user approval in chat",
+  "saleReady": false,
+  "excel": {
+    "workbooksBuilt": 2,
+    "engine": "@oai/artifact-tool",
+    "localCalculationTests": "passed",
+    "nativeAcceptance": "blocked - local app control error 267; no connected document session"
+  },
+  "powerBI": {
+    "aggregatedExcelImport": true,
+    "measuresAndThemes": true,
+    "savedNativeReport": false,
+    "nativeAcceptance": "not run"
+  },
+  "lookerStudio": {
+    "aggregatedImportAndFieldRecipes": true,
+    "savedNativeReport": false,
+    "nativeAcceptance": "not run"
+  },
+  "assistantCompatibility": {
+    "portableInstructionFile": true,
+    "claudeNativeTrial": false,
+    "chatGPTNativeTrial": false,
+    "geminiNativeTrial": false
+  },
+  "limits": {
+    "sourceRowsPerExcelInput": 500,
+    "departmentsInExcelLayout": 5,
+    "refresh": "manual; BI export contains one exact snapshot"
+  },
+  "remaining": [
+    "Open and recalculate both workbooks in native Excel",
+    "Create, save, reopen and test Power BI report",
+    "Create, save, reopen and test Looker Studio report",
+    "Run buyer setup and acceptance in target assistants",
+    "Verify native printing and logo insertion"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "file": "export-1-04.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "Sheet1",
+      "visibility": "visible",
+      "rows": 7,
+      "columns": 11
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "Sheet1",
+      "role": "hr",
+      "headerRow": 5,
+      "mapping": {
+        "SnapshotDate": "SnapshotDate",
+        "EmployeeID": "EmployeeID",
+        "Department": "Department",
+        "WorkStatus": "WorkStatus",
+        "HireDate": "HireDate",
+        "Compliant": "Compliant",
+        "TrainingAssigned": "TrainingAssigned",
+        "TrainingCompleted": "TrainingCompleted",
+        "PTOBalanceDays": "PTOBalanceDays",
+        "ContractDueDate": "ContractDueDate"
+      },
+      "unmappedColumns": [
+        "Notes"
+      ],
+      "missingFields": [],
+      "ambiguousFields": {},
+      "records": 2,
+      "dataIssues": [],
+      "dataIssueCount": 0,
+      "mappingReady": true
+    }
+  ],
+  "decision": "Review proposed mapping and business definitions",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}

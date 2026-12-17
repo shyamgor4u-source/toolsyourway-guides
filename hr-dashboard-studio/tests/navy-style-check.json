@@ -1,0 +1,134 @@
+{
+  "workbook": "C:\\Users\\Shyam\\.codex\\visualizations\\2026\\11\\15\\01a1e04c-9f30-77f3-ae46-b6b5cdb795af\\toolsyourway-guides\\hr-dashboard-studio\\outputs\\hr-release-010\\HR-Dashboard-navy.xlsx",
+  "expected": "Segoe UI",
+  "pass": false,
+  "checked": {
+    "titleRanges": 5,
+    "theme": 2,
+    "normal": 1,
+    "worksheets": 5,
+    "cells": 3655,
+    "ordinaryTableRows": 4,
+    "charts": 2,
+    "chartThemeDefault": 2,
+    "chartTypefaces": 7
+  },
+  "titleRanges": {
+    "Dashboard!B2:Y2": {
+      "expectedColumns": 24,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Model!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Employees!B2:L2": {
+      "expectedColumns": 11,
+      "missing": [],
+      "extendsTo": []
+    },
+    "Attendance!B2:F2": {
+      "expectedColumns": 5,
+      "missing": [],
+      "extendsTo": []
+    },
+    "START.HERE!B2:H2": {
+      "expectedColumns": 7,
+      "missing": [],
+      "extendsTo": []
+    }
+  },
+  "gutters": {
+    "Dashboard": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    },
+    "Model": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    },
+    "Employees": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    },
+    "Attendance": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    },
+    "START.HERE": {
+      "A": {
+        "storedWidth": "2.83203125",
+        "excelWidth": null,
+        "hidden": false
+      }
+    }
+  },
+  "resultBodies": {},
+  "periodHeaders": {},
+  "supportingLabels": {},
+  "neutralHeaders": [],
+  "centerValues": {},
+  "authoredProse": {},
+  "stackedText": {},
+  "decisionFontSizes": {
+    "Dashboard": {
+      "bodySizePt": 10,
+      "checkedCells": 25
+    },
+    "Model": {
+      "bodySizePt": 10,
+      "checkedCells": 62
+    },
+    "START.HERE": {
+      "bodySizePt": 10,
+      "checkedCells": 0
+    }
+  },
+  "violations": {
+    "gutterWidth": 5,
+    "tableRowHeight": 4,
+    "decisionFontSize": 8
+  },
+  "examples": {
+    "gutterWidth": [
+      "Dashboard!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)",
+      "Model!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)",
+      "Employees!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)",
+      "Attendance!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)",
+      "START.HERE!A: supply the Normal font's measured digit width (saved width 2.83203125, displayed None)"
+    ],
+    "tableRowHeight": [
+      "Dashboard!31: 22 pt; set this single-line table row to 14 pt",
+      "Dashboard!32: 22 pt; set this single-line table row to 14 pt",
+      "Dashboard!33: 22 pt; set this single-line table row to 14 pt",
+      "Dashboard!34: 22 pt; set this single-line table row to 14 pt"
+    ],
+    "decisionFontSize": [
+      "Dashboard!B8: 22 pt; ordinary body 10 pt",
+      "Dashboard!G8: 22 pt; ordinary body 10 pt",
+      "Dashboard!L8: 22 pt; ordinary body 10 pt",
+      "Dashboard!Q8: 22 pt; ordinary body 10 pt",
+      "Dashboard!V8: 22 pt; ordinary body 10 pt"
+    ]
+  },
+  "coverGeometry": {},
+  "scope": "Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.",
+  "printLayout": {
+    "pass": true,
+    "mismatchedParts": []
+  }
+}

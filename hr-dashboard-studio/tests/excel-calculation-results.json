@@ -1,0 +1,199 @@
+{
+  "engine": "@oai/artifact-tool",
+  "nativeExcelTested": false,
+  "checks": [
+    {
+      "name": "ivory baseline headcount",
+      "actual": 126,
+      "expected": 126,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline active",
+      "actual": 118,
+      "expected": 118,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline onLeave",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline newHires",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline compliance",
+      "actual": 0.9444444444444444,
+      "expected": 0.9444444444444444,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline trainingCompletion",
+      "actual": 0.72,
+      "expected": 0.72,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline averagePTO",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline contractsDue",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline onboarding",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline attendance",
+      "actual": 0.9523809523809523,
+      "expected": 0.9523809523809523,
+      "passed": true
+    },
+    {
+      "name": "ivory department filter",
+      "actual": 25,
+      "expected": 25,
+      "passed": true
+    },
+    {
+      "name": "ivory edited status updates KPI",
+      "actual": 119,
+      "expected": 119,
+      "passed": true
+    },
+    {
+      "name": "ivory missing snapshot withheld",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "ivory zero training input valid",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "ivory duplicate blocks KPI",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "ivory restored baseline",
+      "actual": 126,
+      "expected": 126,
+      "passed": true
+    },
+    {
+      "name": "navy baseline headcount",
+      "actual": 126,
+      "expected": 126,
+      "passed": true
+    },
+    {
+      "name": "navy baseline active",
+      "actual": 118,
+      "expected": 118,
+      "passed": true
+    },
+    {
+      "name": "navy baseline onLeave",
+      "actual": 6,
+      "expected": 6,
+      "passed": true
+    },
+    {
+      "name": "navy baseline newHires",
+      "actual": 4,
+      "expected": 4,
+      "passed": true
+    },
+    {
+      "name": "navy baseline compliance",
+      "actual": 0.9444444444444444,
+      "expected": 0.9444444444444444,
+      "passed": true
+    },
+    {
+      "name": "navy baseline trainingCompletion",
+      "actual": 0.72,
+      "expected": 0.72,
+      "passed": true
+    },
+    {
+      "name": "navy baseline averagePTO",
+      "actual": 18,
+      "expected": 18,
+      "passed": true
+    },
+    {
+      "name": "navy baseline contractsDue",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "navy baseline onboarding",
+      "actual": 2,
+      "expected": 2,
+      "passed": true
+    },
+    {
+      "name": "navy baseline attendance",
+      "actual": 0.9523809523809523,
+      "expected": 0.9523809523809523,
+      "passed": true
+    },
+    {
+      "name": "navy department filter",
+      "actual": 25,
+      "expected": 25,
+      "passed": true
+    },
+    {
+      "name": "navy edited status updates KPI",
+      "actual": 119,
+      "expected": 119,
+      "passed": true
+    },
+    {
+      "name": "navy missing snapshot withheld",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "navy zero training input valid",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "navy duplicate blocks KPI",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "navy restored baseline",
+      "actual": 126,
+      "expected": 126,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

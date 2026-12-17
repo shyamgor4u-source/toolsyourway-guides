@@ -1,0 +1,6 @@
+ReportingDate,Department,Headcount,Active,OnLeave,Onboarding,NewHires,CompliantEmployees,TrainingAssigned,TrainingCompleted,PTOBalanceDaysTotal,ContractsDue,Present,Eligible
+2026-12-17,Finance,23,22,1,0,0,23,0,0,414.0,0,88,92
+2026-12-17,HR,25,24,1,0,0,25,0,0,450.0,0,96,100
+2026-12-17,IT,15,14,1,0,0,15,0,0,270.0,0,56,60
+2026-12-17,Operations,53,50,3,0,0,53,50,36,954.0,2,204,212
+2026-12-17,Other,10,8,0,2,4,3,0,0,180.0,0,36,40

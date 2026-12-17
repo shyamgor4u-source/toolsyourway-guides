@@ -1,0 +1,63 @@
+PASS hr-plain.xlsx -> Review proposed mapping and business definitions
+PASS hr-renamed-shuffled.xlsx -> Review proposed mapping and business definitions
+PASS hr-unrelated-title.xlsx -> Review proposed mapping and business definitions
+PASS hr-missing-field.xlsx -> Ask questions before building
+PASS finance-plain.xlsx -> Review proposed mapping and business definitions
+PASS finance-renamed-shuffled.xlsx -> Review proposed mapping and business definitions
+PASS finance-unrelated-title.xlsx -> Review proposed mapping and business definitions
+PASS finance-missing-field.xlsx -> Ask questions before building
+PASS marketing-plain.xlsx -> Review proposed mapping and business definitions
+PASS marketing-renamed-shuffled.xlsx -> Review proposed mapping and business definitions
+PASS marketing-unrelated-title.xlsx -> Review proposed mapping and business definitions
+PASS marketing-missing-field.xlsx -> Ask questions before building
+PASS sales-plain.xlsx -> Review proposed mapping and business definitions
+PASS sales-renamed-shuffled.xlsx -> Review proposed mapping and business definitions
+PASS sales-unrelated-title.xlsx -> Review proposed mapping and business definitions
+PASS sales-missing-field.xlsx -> Ask questions before building
+PASS hr-duplicate-headers.xlsx -> Ask questions before building
+PASS sales-ambiguous-dates.xlsx -> Ask questions before building
+PASS marketing-numeric-text.xlsx -> Ask questions before building
+PASS finance-formula-source.xlsx -> Ask questions before building
+PASS two-valid-sources.xlsx -> Ask questions before building
+PASS sales-duplicate-id.xlsx -> Ask questions before building
+PASS unknown-value-field.xlsx -> Ask questions before building
+PASS export-1-01.xlsx -> Review proposed mapping and business definitions
+PASS export-1-02.xlsx -> Review proposed mapping and business definitions
+PASS export-1-03.xlsx -> Review proposed mapping and business definitions
+PASS export-1-04.xlsx -> Review proposed mapping and business definitions
+PASS export-1-05.xlsx -> Review proposed mapping and business definitions
+PASS export-1-06.xlsx -> Review proposed mapping and business definitions
+PASS export-1-07.xlsx -> Review proposed mapping and business definitions
+PASS export-1-08.xlsx -> Review proposed mapping and business definitions
+PASS export-1-09.xlsx -> Review proposed mapping and business definitions
+PASS export-1-10.xlsx -> Review proposed mapping and business definitions
+PASS export-2-01.xlsx -> Review proposed mapping and business definitions
+PASS export-2-02.xlsx -> Review proposed mapping and business definitions
+PASS export-2-03.xlsx -> Review proposed mapping and business definitions
+PASS export-2-04.xlsx -> Review proposed mapping and business definitions
+PASS export-2-05.xlsx -> Review proposed mapping and business definitions
+PASS export-2-06.xlsx -> Review proposed mapping and business definitions
+PASS export-2-07.xlsx -> Review proposed mapping and business definitions
+PASS export-2-08.xlsx -> Review proposed mapping and business definitions
+PASS export-2-09.xlsx -> Review proposed mapping and business definitions
+PASS export-2-10.xlsx -> Review proposed mapping and business definitions
+PASS export-3-01.xlsx -> Review proposed mapping and business definitions
+PASS export-3-02.xlsx -> Review proposed mapping and business definitions
+PASS export-3-03.xlsx -> Review proposed mapping and business definitions
+PASS export-3-04.xlsx -> Review proposed mapping and business definitions
+PASS export-3-05.xlsx -> Review proposed mapping and business definitions
+PASS export-3-06.xlsx -> Review proposed mapping and business definitions
+PASS export-3-07.xlsx -> Review proposed mapping and business definitions
+PASS export-3-08.xlsx -> Review proposed mapping and business definitions
+PASS export-3-09.xlsx -> Review proposed mapping and business definitions
+PASS export-3-10.xlsx -> Review proposed mapping and business definitions
+PASS export-4-01.xlsx -> Review proposed mapping and business definitions
+PASS export-4-02.xlsx -> Review proposed mapping and business definitions
+PASS export-4-03.xlsx -> Review proposed mapping and business definitions
+PASS export-4-04.xlsx -> Review proposed mapping and business definitions
+PASS export-4-05.xlsx -> Review proposed mapping and business definitions
+PASS export-4-06.xlsx -> Review proposed mapping and business definitions
+PASS export-4-07.xlsx -> Review proposed mapping and business definitions
+PASS export-4-08.xlsx -> Review proposed mapping and business definitions
+PASS export-4-09.xlsx -> Review proposed mapping and business definitions
+PASS export-4-10.xlsx -> Review proposed mapping and business definitions

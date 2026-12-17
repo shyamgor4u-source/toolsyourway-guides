@@ -1,0 +1,127 @@
+{
+  "engine": "@oai/artifact-tool XLSX import/recalculation",
+  "nativeExcelTested": false,
+  "checks": [
+    {
+      "name": "ivory exported baseline",
+      "actual": 126,
+      "expected": 126,
+      "passed": true
+    },
+    {
+      "name": "ivory KPI links retained",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "ivory imported filter recalculates",
+      "actual": 25,
+      "expected": 25,
+      "passed": true
+    },
+    {
+      "name": "ivory imported undefined training",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "ivory imported source change",
+      "actual": 119,
+      "expected": 119,
+      "passed": true
+    },
+    {
+      "name": "ivory missing required value blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "ivory no assigned training is unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "ivory next source row included",
+      "actual": 127,
+      "expected": 127,
+      "passed": true
+    },
+    {
+      "name": "ivory baseline restored",
+      "actual": 118,
+      "expected": 118,
+      "passed": true
+    },
+    {
+      "name": "ivory formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    },
+    {
+      "name": "navy exported baseline",
+      "actual": 126,
+      "expected": 126,
+      "passed": true
+    },
+    {
+      "name": "navy KPI links retained",
+      "actual": "=Model!C11",
+      "expected": "=Model!C11",
+      "passed": true
+    },
+    {
+      "name": "navy imported filter recalculates",
+      "actual": 25,
+      "expected": 25,
+      "passed": true
+    },
+    {
+      "name": "navy imported undefined training",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "navy imported source change",
+      "actual": 119,
+      "expected": 119,
+      "passed": true
+    },
+    {
+      "name": "navy missing required value blocks output",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "navy no assigned training is unavailable",
+      "actual": "n.a.",
+      "expected": "n.a.",
+      "passed": true
+    },
+    {
+      "name": "navy next source row included",
+      "actual": 127,
+      "expected": 127,
+      "passed": true
+    },
+    {
+      "name": "navy baseline restored",
+      "actual": 118,
+      "expected": 118,
+      "passed": true
+    },
+    {
+      "name": "navy formula error scan",
+      "actual": 0,
+      "expected": 0,
+      "passed": true
+    }
+  ],
+  "passed": true
+}

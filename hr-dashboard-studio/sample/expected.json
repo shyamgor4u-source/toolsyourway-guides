@@ -1,0 +1,15 @@
+{
+  "asOf": "2026-12-17",
+  "department": "All",
+  "headcount": 126,
+  "active": 118,
+  "onLeave": 6,
+  "onboarding": 2,
+  "newHires": 4,
+  "compliance": 0.9444444444444444,
+  "trainingCompletion": 0.72,
+  "averagePTO": 18.0,
+  "contractsDue": 2,
+  "attendance": 0.9523809523809523,
+  "attendanceDays": 4
+}

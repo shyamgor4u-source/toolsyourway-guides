@@ -6,4 +6,4 @@ Four original HTML design studies use fictional Northstar branding and illustrat
 
 Open the HTML files locally to inspect them. Screenshots are in `previews/`. Interface controls are illustrations, not functional report controls. These are not native Excel, Power BI or Looker Studio files. Platform-specific feasibility and data validation remain pending.
 
-The original 30 concepts remain unchanged. No final design is approved, and no product sale-readiness claim is made.
+The original 30 concepts remain unchanged. R2-01 and R2-02 have now been explicitly approved by Shyam. R2-03/R2-04 remain alternatives awaiting approval. The resulting Excel workbooks and BI setup kits are in [HR Dashboard Studio](../../../hr-dashboard-studio/README.md); native acceptance and sale readiness remain pending.

@@ -1,0 +1,41 @@
+{
+  "file": "export-3-02.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "Sales",
+      "visibility": "visible",
+      "rows": 5,
+      "columns": 9
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "Sales",
+      "role": "marketing",
+      "headerRow": 3,
+      "mapping": {
+        "Date": "Date",
+        "Campaign": "Campaign",
+        "Channel": "Channel",
+        "Impressions": "Impressions",
+        "Clicks": "Clicks",
+        "Spend": "Spend",
+        "Leads": "Leads",
+        "Revenue": "Revenue"
+      },
+      "unmappedColumns": [
+        "Notes"
+      ],
+      "missingFields": [],
+      "ambiguousFields": {},
+      "records": 2,
+      "dataIssues": [],
+      "dataIssueCount": 0,
+      "mappingReady": true
+    }
+  ],
+  "decision": "Review proposed mapping and business definitions",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "file": "hr-plain.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "hr-renamed-shuffled.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "hr-unrelated-title.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "hr-missing-field.xlsx",
+    "role": "hr",
+    "ready": false
+  },
+  {
+    "file": "finance-plain.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "finance-renamed-shuffled.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "finance-unrelated-title.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "finance-missing-field.xlsx",
+    "role": "finance",
+    "ready": false
+  },
+  {
+    "file": "marketing-plain.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "marketing-renamed-shuffled.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "marketing-unrelated-title.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "marketing-missing-field.xlsx",
+    "role": "marketing",
+    "ready": false
+  },
+  {
+    "file": "sales-plain.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "sales-renamed-shuffled.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "sales-unrelated-title.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "sales-missing-field.xlsx",
+    "role": "sales",
+    "ready": false
+  },
+  {
+    "file": "hr-duplicate-headers.xlsx",
+    "role": "hr",
+    "ready": false
+  },
+  {
+    "file": "sales-ambiguous-dates.xlsx",
+    "role": "sales",
+    "ready": false
+  },
+  {
+    "file": "marketing-numeric-text.xlsx",
+    "role": "marketing",
+    "ready": false
+  },
+  {
+    "file": "finance-formula-source.xlsx",
+    "role": "finance",
+    "ready": false
+  },
+  {
+    "file": "two-valid-sources.xlsx",
+    "role": "mixed",
+    "ready": false
+  },
+  {
+    "file": "sales-duplicate-id.xlsx",
+    "role": "sales",
+    "ready": false
+  },
+  {
+    "file": "unknown-value-field.xlsx",
+    "role": "unknown",
+    "ready": false
+  },
+  {
+    "file": "export-1-01.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-02.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-03.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-04.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-05.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-06.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-07.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-08.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-09.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-1-10.xlsx",
+    "role": "hr",
+    "ready": true
+  },
+  {
+    "file": "export-2-01.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-02.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-03.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-04.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-05.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-06.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-07.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-08.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-09.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-2-10.xlsx",
+    "role": "finance",
+    "ready": true
+  },
+  {
+    "file": "export-3-01.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-02.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-03.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-04.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-05.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-06.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-07.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-08.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-09.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-3-10.xlsx",
+    "role": "marketing",
+    "ready": true
+  },
+  {
+    "file": "export-4-01.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-02.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-03.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-04.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-05.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-06.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-07.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-08.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-09.xlsx",
+    "role": "sales",
+    "ready": true
+  },
+  {
+    "file": "export-4-10.xlsx",
+    "role": "sales",
+    "ready": true
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "scope": "Local file/contract checks, not Power BI or Looker Studio runtime validation",
+  "checks": [
+    {
+      "name": "ivory theme has five valid colour strings",
+      "passed": true
+    },
+    {
+      "name": "ivory XLSX ZIP integrity",
+      "passed": true
+    },
+    {
+      "name": "ivory contains two editable native chart parts",
+      "passed": true
+    },
+    {
+      "name": "ivory ring palette contains five points",
+      "passed": true
+    },
+    {
+      "name": "ivory saved calculation defaults",
+      "passed": true
+    },
+    {
+      "name": "ivory charts remain range-backed",
+      "passed": true
+    },
+    {
+      "name": "ivory no external source links",
+      "passed": true
+    },
+    {
+      "name": "navy theme has five valid colour strings",
+      "passed": true
+    },
+    {
+      "name": "navy XLSX ZIP integrity",
+      "passed": true
+    },
+    {
+      "name": "navy contains two editable native chart parts",
+      "passed": true
+    },
+    {
+      "name": "navy ring palette contains five points",
+      "passed": true
+    },
+    {
+      "name": "navy saved calculation defaults",
+      "passed": true
+    },
+    {
+      "name": "navy charts remain range-backed",
+      "passed": true
+    },
+    {
+      "name": "navy no external source links",
+      "passed": true
+    },
+    {
+      "name": "BI import ZIP integrity",
+      "passed": true
+    },
+    {
+      "name": "BI import contains a real Excel table",
+      "passed": true
+    },
+    {
+      "name": "source data tests passed",
+      "passed": true
+    },
+    {
+      "name": "Excel build calculation tests passed",
+      "passed": true
+    },
+    {
+      "name": "saved Excel import and recalculation tests passed",
+      "passed": true
+    },
+    {
+      "name": "role-aware workbook mapping tests passed",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

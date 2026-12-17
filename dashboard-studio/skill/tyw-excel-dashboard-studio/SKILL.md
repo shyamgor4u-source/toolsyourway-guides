@@ -2,13 +2,15 @@
 name: tyw-excel-dashboard-studio
 description: Inspect an authorised Excel workbook and guide company-branded dashboard design for Excel, Power BI, Looker Studio or PowerPoint, with five to seven focused setup questions and explicit design approval.
 metadata:
-  version: 0.1.0
+  version: 0.2.0
 ---
 # Excel Dashboard Studio
-Create a dashboard brief with traceable numbers and a company-approved design.
+Create a dashboard with traceable numbers and a company-approved design using an available supported authoring route.
 
 ## Release status
-This design-review release contains concepts, references and the guided brief. Native dashboard generators and provider acceptance are pending design approval and implementation. Do not call this release a complete converter or claim the concepts are working native reports.
+The original gallery is a design review. R2-01 ivory and R2-02 navy HR directions are now approved, and a separate HR Dashboard Studio candidate includes formula-driven Excel workbooks and BI import/build kits. Native Power BI/Looker reports and native app acceptance remain pending. Workbook mapping tests cover four role schemas; finance, marketing and sales dashboard generation has not been validated. Do not call this a universal converter or promise a perfect report from an arbitrary workbook.
+
+For uploaded workbooks, read [Role adaptation](references/ROLE-ADAPTATION.md) before choosing metrics. File names, titles and column order do not establish meaning. Identify the actual table and propose field mappings, then ask about ambiguous definitions. The helper is an inspector, not model training or build permission.
 
 ## Normally five setup questions; at most seven
 Reuse supplied answers. Ask one focused question at a time; short grouped forms are allowed if the buyer prefers.
@@ -27,7 +29,7 @@ Confirm row grain, joins, aggregations and denominators before building metrics.
 ## Concrete design approval
 Present source identity and coverage, metric definitions, filters, brand assets, selected concept IDs, wireframe, required tools/accounts, exact deliverable route and verification plan.
 Ask explicit approval of that brief and permission to build its preview. A gallery shortlist/export is not implementation or publication approval. Refusal pauses until fresh permission. Changed sources, definitions or destinations require revised approval.
-For this design-review release, stop after the reviewable brief and design choice; native authoring resumes only when implemented tools are available and the design is approved.
+After the concrete brief is approved, continue through the supported authoring route and verification. Reuse approval already covering the same source, definitions, design and destination. If that runtime is unavailable, state precisely what can be delivered and label handoff files accordingly. For the existing HR candidate, use its README and platform guides; do not imply that the same workbook is a tested finance, marketing or sales model.
 
 ## Four routes
 Excel: produce an actual .xlsx only with a supported engine. Keep source/build/output traceability, real charts, approved controls and number formats. Verify recalculation and at least one changed input/filter. No HTML renamed .xlsx.

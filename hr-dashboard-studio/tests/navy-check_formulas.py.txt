@@ -1,0 +1,4 @@
+Business rule reviewed for Employees!L8:L507: Required typed fields, permitted statuses, unique snapshot employee key and training bounds must be valid before HR outputs are usable.
+Business rule reviewed for Attendance!F8:F507: Required typed fields, unique date department key and Present <= Eligible are source acceptance rules.
+Formula checks passed (0 declared Active Selection ranges).
+Direct links passed (8 declared ranges).

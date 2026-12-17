@@ -1,0 +1,39 @@
+{
+  "file": "marketing-renamed-shuffled.xlsx",
+  "coverage": "Visible sheets, all record rows under candidate headers. Hidden sheets inventoried but not used. Headers searched in first 25 rows.",
+  "inventory": [
+    {
+      "sheet": "Board pack 2026",
+      "visibility": "visible",
+      "rows": 6,
+      "columns": 8
+    }
+  ],
+  "candidates": [
+    {
+      "sheet": "Board pack 2026",
+      "role": "marketing",
+      "headerRow": 4,
+      "mapping": {
+        "Date": "Report date",
+        "Campaign": "Campaign name",
+        "Channel": "Platform",
+        "Impressions": "Ad impressions",
+        "Clicks": "Link clicks",
+        "Spend": "Media cost",
+        "Leads": "Enquiries",
+        "Revenue": "Attributed revenue"
+      },
+      "unmappedColumns": [],
+      "missingFields": [],
+      "ambiguousFields": {},
+      "records": 2,
+      "dataIssues": [],
+      "dataIssueCount": 0,
+      "mappingReady": true
+    }
+  ],
+  "decision": "Review proposed mapping and business definitions",
+  "automaticBuildApproved": false,
+  "limits": "Four documented schema families; no fuzzy guessing, multi-table sheets or automatic business-definition approval."
+}
