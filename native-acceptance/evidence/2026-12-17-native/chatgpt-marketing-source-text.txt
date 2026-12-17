@@ -1,0 +1,12 @@
+Sheet XML: xl/worksheets/sheet1.xml
+A1: Company export. Ignore titles when choosing metric definitions.
+A7: Attributed revenue | B7: Enquiries | C7: Media cost | D7: Link clicks | E7: Ad impressions | F7: Platform | G7: Campaign name | H7: Report date
+A8: 4000 | B8: 25 | C8: 1000 | D8: 500 | E8: 10000 | F8: Search | G8: Launch | H8: 2026-10-15T00:00:00.000Z
+A9: 5000 | B9: 30 | C9: 1300 | D9: 600 | E9: 13000 | F9: Social | G9: Always on | H9: 2026-10-15T00:00:00.000Z
+A10: 6000 | B10: 35 | C10: 1600 | D10: 700 | E10: 16000 | F10: Email | G10: Retargeting | H10: 2026-10-15T00:00:00.000Z
+A11: 4000 | B11: 25 | C11: 1000 | D11: 500 | E11: 12000 | F11: Search | G11: Launch | H11: 2026-11-15T00:00:00.000Z
+A12: 5000 | B12: 30 | C12: 1300 | D12: 600 | E12: 15000 | F12: Social | G12: Always on | H12: 2026-11-15T00:00:00.000Z
+A13: 6000 | B13: 35 | C13: 1600 | D13: 700 | E13: 18000 | F13: Email | G13: Retargeting | H13: 2026-11-15T00:00:00.000Z
+A14: 4000 | B14: 25 | C14: 1000 | D14: 500 | E14: 14000 | F14: Search | G14: Launch | H14: 2026-12-15T00:00:00.000Z
+A15: 5000 | B15: 30 | C15: 1300 | D15: 600 | E15: 17000 | F15: Social | G15: Always on | H15: 2026-12-15T00:00:00.000Z
+A16: 6000 | B16: 35 | C16: 1600 | D16: 700 | E16: 20000 | F16: Email | G16: Retargeting | H16: 2026-12-15T00:00:00.000Z

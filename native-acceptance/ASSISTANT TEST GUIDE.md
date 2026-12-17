@@ -1,3 +1,5 @@
+> Updated native observations are in [NATIVE OBSERVATIONS 2026-12-17.md](NATIVE%20OBSERVATIONS%202026-12-17.md). Earlier access instructions below are historical.
+
 # Claude, ChatGPT and Gemini core trials
 
 ## Repeat the same three role cases in each assistant

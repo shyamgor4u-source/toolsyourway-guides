@@ -1,0 +1,21 @@
+Sheet XML: xl/worksheets/sheet1.xml
+A1: Company export. Ignore titles when choosing metric definitions.
+A4: Posting date | B4: Ledger account | C4: Income | D4: Costs | E4: Budget amount | F4: Cost centre
+A5: 2026-10-01T00:00:00.000Z | B5: Services | C5: 10000 | D5: 4000 | E5: 6000 | F5: Operations
+A6: 2026-10-01T00:00:00.000Z | B6: Subscriptions | C6: 13000 | D6: 5200 | E6: 7200 | F6: Operations
+A7: 2026-10-01T00:00:00.000Z | B7: Services | C7: 11000 | D7: 4500 | E7: 6500 | F7: Sales
+A8: 2026-10-01T00:00:00.000Z | B8: Subscriptions | C8: 14000 | D8: 5700 | E8: 7700 | F8: Sales
+A9: 2026-10-01T00:00:00.000Z | B9: Services | C9: 12000 | D9: 5000 | E9: 7000 | F9: Support
+A10: 2026-10-01T00:00:00.000Z | B10: Subscriptions | C10: 15000 | D10: 6200 | E10: 8200 | F10: Support
+A11: 2026-11-01T00:00:00.000Z | B11: Services | C11: 12000 | D11: 4000 | E11: 6000 | F11: Operations
+A12: 2026-11-01T00:00:00.000Z | B12: Subscriptions | C12: 15000 | D12: 5200 | E12: 7200 | F12: Operations
+A13: 2026-11-01T00:00:00.000Z | B13: Services | C13: 13000 | D13: 4500 | E13: 6500 | F13: Sales
+A14: 2026-11-01T00:00:00.000Z | B14: Subscriptions | C14: 16000 | D14: 5700 | E14: 7700 | F14: Sales
+A15: 2026-11-01T00:00:00.000Z | B15: Services | C15: 14000 | D15: 5000 | E15: 7000 | F15: Support
+A16: 2026-11-01T00:00:00.000Z | B16: Subscriptions | C16: 17000 | D16: 6200 | E16: 8200 | F16: Support
+A17: 2026-12-01T00:00:00.000Z | B17: Services | C17: 14000 | D17: 4000 | E17: 6000 | F17: Operations
+A18: 2026-12-01T00:00:00.000Z | B18: Subscriptions | C18: 17000 | D18: 5200 | E18: 7200 | F18: Operations
+A19: 2026-12-01T00:00:00.000Z | B19: Services | C19: 15000 | D19: 4500 | E19: 6500 | F19: Sales
+A20: 2026-12-01T00:00:00.000Z | B20: Subscriptions | C20: 18000 | D20: 5700 | E20: 7700 | F20: Sales
+A21: 2026-12-01T00:00:00.000Z | B21: Services | C21: 16000 | D21: 5000 | E21: 7000 | F21: Support
+A22: 2026-12-01T00:00:00.000Z | B22: Subscriptions | C22: 19000 | D22: 6200 | E22: 8200 | F22: Support

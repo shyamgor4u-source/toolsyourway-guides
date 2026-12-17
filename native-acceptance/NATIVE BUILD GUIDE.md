@@ -1,3 +1,5 @@
+> Updated native observations are in [NATIVE OBSERVATIONS 2026-12-17.md](NATIVE%20OBSERVATIONS%202026-12-17.md). Earlier access instructions below are historical.
+
 # Resume the six native report builds
 
 ## Restore access first

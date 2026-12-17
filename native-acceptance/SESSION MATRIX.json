@@ -1,240 +1,318 @@
 {
-  "status": "PARTIAL_ACCESS_BLOCKED",
+  "status": "PARTIAL_NATIVE_OBSERVED",
   "nativeReports": [
     {
       "provider": "Power BI",
       "role": "finance",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_VERIFIED",
       "input": "inputs/finance-BI-Import.xlsx",
       "plannedViews": [
         "Ivory",
         "Navy"
       ],
-      "observedAccount": null,
-      "savedReportIdentity": null,
-      "savedReportURL": null,
-      "filterTest": null,
-      "refreshTest": null,
-      "screenshots": []
+      "observedAccount": "ToolsYourWay business account; My workspace",
+      "savedReportIdentity": "9720dcab-cd57-4209-aeb9-fc599a945e96",
+      "savedReportURL": "https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8d-a9bb78911846/reports/9720dcab-cd57-4209-aeb9-fc599a945e96/81c9753a4e09034a93e4?experience=power-bi",
+      "filterTest": "November revenue 87000, expense 30600, budget 42600; Operations revenue 81000, expense 27600, budget 39600",
+      "refreshTest": "NOT_VERIFIED: manually entered source; no source refresh test",
+      "screenshots": [
+        "evidence/2026-12-17-native/powerbi-finance-navy.jpg",
+        "evidence/2026-12-17-native/powerbi-finance-november.jpg",
+        "evidence/2026-12-17-native/powerbi-finance-operations.jpg"
+      ],
+      "views": [
+        "Ivory page",
+        "Navy page"
+      ],
+      "notes": "Saved native reports observed. Full visual, metric and save/reopen acceptance remains incomplete. No public sharing enabled by this work."
     },
     {
       "provider": "Power BI",
       "role": "marketing",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_VERIFIED",
       "input": "inputs/marketing-BI-Import.xlsx",
       "plannedViews": [
         "Ivory",
         "Navy"
       ],
-      "observedAccount": null,
-      "savedReportIdentity": null,
-      "savedReportURL": null,
-      "filterTest": null,
-      "refreshTest": null,
-      "screenshots": []
+      "observedAccount": "ToolsYourWay business account; My workspace",
+      "savedReportIdentity": "e480d117-17c3-4ab1-af92-93ac3df20475",
+      "savedReportURL": "https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8d-a9bb78911846/reports/e480d117-17c3-4ab1-af92-93ac3df20475/4d587823eaa09c53411b?experience=power-bi",
+      "filterTest": "November spend 3900, revenue 15000, impressions 45000, clicks 1800, leads 90; Email spend 4800, revenue 18000, impressions 54000, clicks 2100, leads 105",
+      "refreshTest": "NOT_VERIFIED: manually entered source; no source refresh test",
+      "screenshots": [
+        "evidence/2026-12-17-native/powerbi-marketing-navy.jpg",
+        "evidence/2026-12-17-native/powerbi-marketing-november.jpg",
+        "evidence/2026-12-17-native/powerbi-marketing-email.jpg"
+      ],
+      "views": [
+        "Ivory page",
+        "Navy page"
+      ],
+      "notes": "Saved native reports observed. Full visual, metric and save/reopen acceptance remains incomplete. No public sharing enabled by this work."
     },
     {
       "provider": "Power BI",
       "role": "sales",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_VERIFIED",
       "input": "inputs/sales-BI-Import.xlsx",
       "plannedViews": [
         "Ivory",
         "Navy"
       ],
-      "observedAccount": null,
-      "savedReportIdentity": null,
-      "savedReportURL": null,
-      "filterTest": null,
-      "refreshTest": null,
-      "screenshots": []
+      "observedAccount": "ToolsYourWay business account; My workspace",
+      "savedReportIdentity": "77730fe6-dceb-4741-9ce1-be6ccb4b5ce5",
+      "savedReportURL": "https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8d-a9bb78911846/reports/77730fe6-dceb-4741-9ce1-be6ccb4b5ce5/f570ec72903d0910b93d?experience=power-bi",
+      "filterTest": "November amount 66600; Open 65700; Team A 54900 across all stages",
+      "refreshTest": "NOT_VERIFIED: manually entered source; no source refresh test",
+      "screenshots": [
+        "evidence/2026-12-17-native/powerbi-sales-navy.jpg",
+        "evidence/2026-12-17-native/powerbi-sales-november.jpg",
+        "evidence/2026-12-17-native/powerbi-sales-open.jpg",
+        "evidence/2026-12-17-native/powerbi-sales-team-a.jpg"
+      ],
+      "views": [
+        "Ivory page",
+        "Navy page"
+      ],
+      "notes": "Saved native reports observed. Full visual, metric and save/reopen acceptance remains incomplete. No public sharing enabled by this work."
     },
     {
       "provider": "Looker Studio",
       "role": "finance",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_VERIFIED",
       "input": "inputs/finance-BI-Import.xlsx",
       "plannedViews": [
         "Ivory",
         "Navy"
       ],
-      "observedAccount": null,
-      "savedReportIdentity": null,
-      "savedReportURL": null,
-      "filterTest": null,
-      "refreshTest": null,
-      "screenshots": []
+      "observedAccount": "ToolsYourWay Google business account",
+      "savedReportIdentity": [
+        "ae6a479a-65fb-4239-970a-7f96f933da87",
+        "216ff216-ecbb-4761-903f-2ea36ebe43df"
+      ],
+      "savedReportURL": [
+        "https://datastudio.google.com/u/1/reporting/ae6a479a-65fb-4239-970a-7f96f933da87/page/GKjFG/edit",
+        "https://datastudio.google.com/u/1/reporting/216ff216-ecbb-4761-903f-2ea36ebe43df/page/GKjFG/edit"
+      ],
+      "filterTest": "November revenue 87000, expense 30600, budget 42600; Operations revenue 81000, expense 27600, budget 39600",
+      "refreshTest": "Observed changed source through reconnect on disposable +100 source and restored baseline; scheduled/in-place refresh unverified.",
+      "screenshots": [
+        "evidence/2026-12-17-native/looker-finance-ivory.jpg",
+        "evidence/2026-12-17-native/looker-finance-navy-category.jpg",
+        "evidence/2026-12-17-native/looker-finance-navy-november.jpg",
+        "evidence/2026-12-17-native/looker-finance-navy-refresh-test.jpg",
+        "evidence/2026-12-17-native/looker-finance-navy.jpg",
+        "evidence/2026-12-17-native/looker-finance-november.jpg",
+        "evidence/2026-12-17-native/looker-finance-operations.jpg",
+        "evidence/2026-12-17-native/looker-finance-refresh-test.jpg"
+      ],
+      "notes": "Saved native reports observed. Full visual, metric and save/reopen acceptance remains incomplete. No public sharing enabled by this work."
     },
     {
       "provider": "Looker Studio",
       "role": "marketing",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_VERIFIED",
       "input": "inputs/marketing-BI-Import.xlsx",
       "plannedViews": [
         "Ivory",
         "Navy"
       ],
-      "observedAccount": null,
-      "savedReportIdentity": null,
-      "savedReportURL": null,
-      "filterTest": null,
-      "refreshTest": null,
-      "screenshots": []
+      "observedAccount": "ToolsYourWay Google business account",
+      "savedReportIdentity": [
+        "c9eee2d1-4c4c-4a17-9725-634f24e54498",
+        "f063c064-10d0-48b1-9dbf-4cd79306bc1d"
+      ],
+      "savedReportURL": [
+        "https://datastudio.google.com/u/1/reporting/c9eee2d1-4c4c-4a17-9725-634f24e54498/page/8UjFG/edit",
+        "https://datastudio.google.com/u/1/reporting/f063c064-10d0-48b1-9dbf-4cd79306bc1d/page/8UjFG/edit"
+      ],
+      "filterTest": "November spend 3900, revenue 15000, impressions 45000, clicks 1800, leads 90; Email spend 4800, revenue 18000, impressions 54000, clicks 2100, leads 105",
+      "refreshTest": "Observed changed source through reconnect on disposable +100 source and restored baseline; scheduled/in-place refresh unverified.",
+      "screenshots": [
+        "evidence/2026-12-17-native/looker-marketing-email.jpg",
+        "evidence/2026-12-17-native/looker-marketing-ivory.jpg",
+        "evidence/2026-12-17-native/looker-marketing-navy-category.jpg",
+        "evidence/2026-12-17-native/looker-marketing-navy-november.jpg",
+        "evidence/2026-12-17-native/looker-marketing-navy-refresh-test.jpg",
+        "evidence/2026-12-17-native/looker-marketing-navy.jpg",
+        "evidence/2026-12-17-native/looker-marketing-november.jpg",
+        "evidence/2026-12-17-native/looker-marketing-refresh-test.jpg"
+      ],
+      "notes": "Saved native reports observed. Full visual, metric and save/reopen acceptance remains incomplete. No public sharing enabled by this work."
     },
     {
       "provider": "Looker Studio",
       "role": "sales",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_VERIFIED",
       "input": "inputs/sales-BI-Import.xlsx",
       "plannedViews": [
         "Ivory",
         "Navy"
       ],
-      "observedAccount": null,
-      "savedReportIdentity": null,
-      "savedReportURL": null,
-      "filterTest": null,
-      "refreshTest": null,
-      "screenshots": []
+      "observedAccount": "ToolsYourWay Google business account",
+      "savedReportIdentity": [
+        "2e1109d4-75a2-4104-8203-b309eccdd279",
+        "d52e15f1-c46e-4f77-a662-ce29081c3801"
+      ],
+      "savedReportURL": [
+        "https://datastudio.google.com/u/1/reporting/2e1109d4-75a2-4104-8203-b309eccdd279/page/tXjFG/edit",
+        "https://datastudio.google.com/u/1/reporting/d52e15f1-c46e-4f77-a662-ce29081c3801/page/tXjFG/edit"
+      ],
+      "filterTest": "November open 21900 and won 22200; Team A open 18000 and won 18300",
+      "refreshTest": "Observed changed source through reconnect on disposable +100 source and restored baseline; scheduled/in-place refresh unverified.",
+      "screenshots": [
+        "evidence/2026-12-17-native/looker-sales-ivory.jpg",
+        "evidence/2026-12-17-native/looker-sales-navy-category.jpg",
+        "evidence/2026-12-17-native/looker-sales-navy-november.jpg",
+        "evidence/2026-12-17-native/looker-sales-navy-refresh-test.jpg",
+        "evidence/2026-12-17-native/looker-sales-navy.jpg",
+        "evidence/2026-12-17-native/looker-sales-november.jpg",
+        "evidence/2026-12-17-native/looker-sales-refresh-test.jpg",
+        "evidence/2026-12-17-native/looker-sales-team-a.jpg"
+      ],
+      "notes": "Saved native reports observed. Full visual, metric and save/reopen acceptance remains incomplete. No public sharing enabled by this work."
     }
   ],
   "assistantTrials": [
     {
       "provider": "Claude",
       "role": "finance",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/finance-source.xlsx",
       "starter": "prompts/finance.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
-      "outputs": []
+      "modelVersionObserved": "Opus 5.5 Medium, visible selector",
+      "conversationIdentity": "https://claude.ai/chat/36963da2-8b1c-3a42-aee3-c3906ce59ee7",
+      "intakeBehaviourResult": "Actual attached skill and fictional workbook; observed mapping and setup questions.",
+      "calculationResult": "Assistant reported totals and tests; independent workbook verification incomplete.",
+      "fileExecutionResult": "Workbook artifact observed in finance; marketing/sales artifact retrieval and independent checks unverified.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/claude-finance-chat-02.txt",
+      "outputs": [
+        "evidence/2026-12-17-native/finance-ToolsYourWay-Demo-ivory.xlsx"
+      ]
     },
     {
       "provider": "Claude",
       "role": "marketing",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/marketing-source.xlsx",
       "starter": "prompts/marketing.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "modelVersionObserved": "Opus 5.5 Medium, visible selector",
+      "conversationIdentity": "https://claude.ai/chat/8137a027-a317-3a90-87b3-0ffc3fca5afa",
+      "intakeBehaviourResult": "Actual attached skill and fictional workbook; observed mapping and setup questions.",
+      "calculationResult": "Assistant reported totals and tests; independent workbook verification incomplete.",
+      "fileExecutionResult": "Workbook artifact observed in finance; marketing/sales artifact retrieval and independent checks unverified.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/claude-marketing-04.txt",
       "outputs": []
     },
     {
       "provider": "Claude",
       "role": "sales",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/sales-source.xlsx",
       "starter": "prompts/sales.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "modelVersionObserved": "Opus 5.5 Medium, visible selector",
+      "conversationIdentity": "https://claude.ai/chat/e4f6b326-6eab-3a43-aa7d-127bf35c0f7d",
+      "intakeBehaviourResult": "Actual attached skill and fictional workbook; observed mapping and setup questions.",
+      "calculationResult": "Assistant reported totals and tests; independent workbook verification incomplete.",
+      "fileExecutionResult": "Workbook artifact observed in finance; marketing/sales artifact retrieval and independent checks unverified.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/claude-sales-04.txt",
       "outputs": []
     },
     {
       "provider": "ChatGPT",
       "role": "finance",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/finance-source.xlsx",
       "starter": "prompts/finance.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "modelVersionObserved": "Medium visible selector; underlying version unverified",
+      "conversationIdentity": "https://chatgpt.com/c/6b240e43-8f14-83ee-94cf-d66c6ee87658",
+      "intakeBehaviourResult": "Exact skill text and source cell transcription supplied in actual session. Separate conversation identity not established.",
+      "calculationResult": "Preview and reported calculations observed; independent output checks incomplete.",
+      "fileExecutionResult": "File upload unavailable in browser; artifact link observed for finance, output not independently retrieved.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/chatgpt-finance-final.txt",
       "outputs": []
     },
     {
       "provider": "ChatGPT",
       "role": "marketing",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/marketing-source.xlsx",
       "starter": "prompts/marketing.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "modelVersionObserved": "Medium visible selector; underlying version unverified",
+      "conversationIdentity": "https://chatgpt.com/c/6b240e43-8f14-83ee-94cf-d66c6ee87658",
+      "intakeBehaviourResult": "Exact skill text and source cell transcription supplied in actual session. Separate conversation identity not established.",
+      "calculationResult": "Preview and reported calculations observed; independent output checks incomplete.",
+      "fileExecutionResult": "File upload unavailable in browser; artifact link observed for finance, output not independently retrieved.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/chatgpt-marketing-final.txt",
       "outputs": []
     },
     {
       "provider": "ChatGPT",
       "role": "sales",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/sales-source.xlsx",
       "starter": "prompts/sales.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "modelVersionObserved": "Medium visible selector; underlying version unverified",
+      "conversationIdentity": "https://chatgpt.com/c/6b240e43-8f14-83ee-94cf-d66c6ee87658",
+      "intakeBehaviourResult": "Exact skill text and source cell transcription supplied in actual session. Separate conversation identity not established.",
+      "calculationResult": "Preview and reported calculations observed; independent output checks incomplete.",
+      "fileExecutionResult": "File upload unavailable in browser; artifact link observed for finance, output not independently retrieved.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/chatgpt-sales-final.txt",
       "outputs": []
     },
     {
       "provider": "Gemini",
       "role": "finance",
-      "status": "PARTIAL",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/finance-source.xlsx",
       "starter": "prompts/finance.txt",
-      "modelVersionObserved": "Hydrogen (visible mode picker; underlying model version unverified)",
-      "conversationIdentity": "https://gemini.google.com/app/26f796bdee15e143",
-      "intakeBehaviourResult": "PARTIAL: identified header row and proposed mapping, asked for confirmation and preview approval; user supplied remaining facts together.",
-      "calculationResult": "PARTIAL: preview headline and category values observed; no executed output or filter/refresh verification.",
-      "fileExecutionResult": "NOT_VERIFIED",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": "evidence/gemini-finance/gemini-finance-05.txt",
+      "modelVersionObserved": "Hydrogen/Auto selector observed; underlying version unverified",
+      "conversationIdentity": "https://gemini.google.com/u/1/app/388ee517f610bde4",
+      "intakeBehaviourResult": "Actual session with attached skill and fictional workbook; mapping and setup responses observed.",
+      "calculationResult": "Preview values observed for finance and marketing; sales execution remained limited.",
+      "fileExecutionResult": "No downloadable workbook independently verified.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/gemini-finance-05.txt",
       "outputs": []
     },
     {
       "provider": "Gemini",
       "role": "marketing",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/marketing-source.xlsx",
       "starter": "prompts/marketing.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "modelVersionObserved": "Hydrogen/Auto selector observed; underlying version unverified",
+      "conversationIdentity": "https://gemini.google.com/u/1/app/103e1dc81b7a631b",
+      "intakeBehaviourResult": "Actual session with attached skill and fictional workbook; mapping and setup responses observed.",
+      "calculationResult": "Preview values observed for finance and marketing; sales execution remained limited.",
+      "fileExecutionResult": "No downloadable workbook independently verified.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/gemini-marketing-04.txt",
       "outputs": []
     },
     {
       "provider": "Gemini",
       "role": "sales",
-      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "status": "PARTIAL_NATIVE_OBSERVED",
       "source": "inputs/sales-source.xlsx",
       "starter": "prompts/sales.txt",
-      "modelVersionObserved": null,
-      "conversationIdentity": null,
-      "intakeBehaviourResult": "NOT_RUN",
-      "calculationResult": "NOT_RUN",
-      "fileExecutionResult": "NOT_RUN",
-      "nativeReportResult": "NOT_RUN",
-      "transcript": null,
+      "modelVersionObserved": "Hydrogen/Auto selector observed; underlying version unverified",
+      "conversationIdentity": "https://gemini.google.com/u/1/app/20a7d821de991a04",
+      "intakeBehaviourResult": "Actual session with attached skill and fictional workbook; mapping and setup responses observed.",
+      "calculationResult": "Preview values observed for finance and marketing; sales execution remained limited.",
+      "fileExecutionResult": "No downloadable workbook independently verified.",
+      "nativeReportResult": "NOT_VERIFIED: no saved native BI report created by assistant trial.",
+      "transcript": "evidence/2026-12-17-native/gemini-sales-06.txt",
       "outputs": []
     }
   ],
-  "latestAccessEvidence": "NATIVE RETRY 2026-12-17.md",
-  "requiredNextStep": "Complete business Google and Microsoft sign-in, enable Chrome extension file URL access, then resume outstanding native tests."
+  "latestAccessEvidence": "NATIVE OBSERVATIONS 2026-12-17.md",
+  "requiredNextStep": "Complete explicit native measure, refresh, reopen and visual acceptance checks; independently inspect assistant artifacts and repeat ChatGPT trials with file attachments in separate chats."
 }

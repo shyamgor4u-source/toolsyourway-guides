@@ -1,0 +1,949 @@
+Browser tab: 4, Title: "Finance Dashboard Setup - Google Gemini", URL: "https://gemini.google.com/u/1/app/388ee517f610bde4".
+0 AXWebArea Finance Dashboard Setup - Google Gemini, URL: gemini.google.com/u/1/app/388ee517f610bde4
+	1 container
+		49 container
+			50 button (collapsed) Description: Open sidebar, Secondary Actions: Expand
+			51 container Side Navigation
+				52 container
+					53 container Main actions menu
+						54 link Description: New chat, Value: gemini.google.com/u/1/app
+					55 container Additional actions menu
+						56 link Description: Search chats, Value: gemini.google.com/search
+						57 link Description: Library, Value: gemini.google.com/u/1/library
+						58 link Description: Images, Value: gemini.google.com/image
+						59 container Scheduled
+							60 link Description: Scheduled, Value: gemini.google.com/scheduled
+						61 link Description: Customize, Value: gemini.google.com/customize
+					62 link Description: Google Account: Shyam Gor ([business account]), Value: accounts.google.com/SignOutOptions?continue=https://gemini.google.com
+					63 pop up button (collapsed) Description: Settings, Secondary Actions: Expand
+			65 container xap-skip-link-target
+				66 container
+					85 heading Conversation with Gemini, Value: 1
+						86 text Conversation with Gemini
+					178 container
+						179 container 264ab9df90758026
+							180 container
+								181 button SKILL.md
+									182 image MD icon
+									183 text SKILL
+								184 button finance-source.xlsx
+									185 image XLSX icon
+									186 text finance-source
+							187 container
+								188 heading Value: 5, You said Use the attached Business Dashboard Studio instructions to help me build a finance dashboard from th…
+									189 text You said Use the attached Business Dashboard Studio instructions to help me build a finance dashboard from th…
+								190 text Use the attached Business Dashboard Studio instructions to help me build a finance dashboard from the attached finance-source.xlsx.
+								191 text Start by explaining what file-reading, file-writing and native report connections are actually available here. Ask me the unresolved setup questions one at a time. Inspect the real header row and fields rather than relying on the filename. Offer company name and an optional logo. Do not upload anything until I confirm the named destination and scope.
+								192 text I want the approved ivory or navy design, depending on the choice I give you. Ask about the reporting dates, currency, category filters and the relevant business definitions before proposing a concrete preview. Do not invent unsupported metrics, connections, test results or a saved native report.
+								193 button (collapsed) Expand
+							194 button (opacity: 0) Copy prompt
+							195 button (opacity: 0) Edit
+							196 container
+								197 button Show code
+								198 heading Gemini said, Value: 6
+									199 text Gemini said
+								200 container model-response-message-contentr_264ab9df90758026
+									201 heading Available Tools & Connections, Value: 3
+										202 text Available Tools & Connections
+									203 content list
+										204 container
+											205 text File reading:  I can inspect your attached  finance-source.xlsx  and  SKILL.md  locally using Python ( pandas ).
+										206 container
+											207 text File writing:  I can generate and export downloadable local files (such as a formatted  .xlsx  workbook or  .csv  import table).
+										208 container
+											209 text Native report connections:  There are  no  native connections to Excel desktop, Power BI, Looker Studio, or external cloud storage in this session. I cannot create a saved  .pbix / .pbit  file or a live Looker Studio report, and I will not upload anything. Any BI output produced here would be an import/build kit (clean data table + metric definitions).
+									210 container p-rc_ea0028e3581e506e-19
+										211 text Note that only
+										212 text SKILL.md
+										213 text  and
+										214 text finance-source.xlsx
+										215 text  are attached here; the companion package files referenced in the skill (
+										216 text RELEASE STATUS.json
+										217 text ,
+										218 text guides/POWER-BI.md
+										219 text ,
+										220 text guides/LOOKER-STUDIO.md
+										221 text , and
+										222 text scripts/data_pipeline.py
+										223 text ) are not present
+										224 text .
+										225 pop up button (collapsed) Description: View source details for citation from MD: SKILL.md. Press Enter to open sources dialog., Secondary Actions: Expand
+									226 heading Initial Inspection of finance-source.xlsx, Value: 3
+										227 text Initial Inspection of
+										228 text finance-source.xlsx
+									229 content list
+										230 container
+											231 text Sheet name: Board pack  (1 sheet total, 22 rows × 6 columns)
+										232 container
+											233 text Header location:  Row 1 contains a note ( Company export. Ignore titles when choosing metric definitions. ), rows 2–3 are blank, and the  real header row is Row 4 .
+										234 container
+											235 text Columns (Row 4): Posting date ,  Ledger account ,  Income ,  Costs ,  Budget amount ,  Cost centre
+										236 container
+											237 text Sample values seen (starting Row 5):  Monthly dates beginning  2026-10-01 ,  Ledger account  values ( Services ,  Subscriptions ),  Cost centre  values ( Operations ,  Sales ,  Support ), and numeric values in  Income ,  Costs , and  Budget amount .
+									238 heading Setup Question 1 of 6, Value: 3
+										239 text Setup Question 1 of 6
+									240 container
+										241 text Which  destination  would you like to build for—an  Excel workbook , a  Power BI import/build kit , or a  Looker Studio import/build kit —and do you confirm I may use the  Board pack  sheet in  finance-source.xlsx  as the source?
+									242 text (Once we settle that, I'll ask one at a time about the field/row meaning, currency & business definitions, reporting dates & category filters, your ivory vs. navy design choice plus company name/optional logo, and audience/refresh details.)
+								243 checkbox Description: Good response, Value: 0
+								244 checkbox Description: Bad response, Value: 0
+								245 button Copy
+								246 pop up button (collapsed) Description: Show more options, Secondary Actions: Expand
+						247 container 4d5d5d42cf1ea658
+							248 heading You said Use the Board pack sheet. Choose a downloadable Excel workbook., Value: 5
+								249 text You said Use the Board pack sheet. Choose a downloadable Excel workbook.
+							250 button (opacity: 0) Copy prompt
+							252 container
+								253 heading Gemini said, Value: 6
+									254 text Gemini said
+								255 container model-response-message-contentr_4d5d5d42cf1ea658
+									256 container
+										283 text Got it—we'll build a  downloadable Excel workbook  using the  Board pack  sheet.
+									258 heading Proposed Field Mapping (Setup Question 2 of 6), Value: 3
+										259 text Proposed Field Mapping (Setup Question 2 of 6)
+									260 container
+										284 text Here is how the 6 columns on the  Board pack  sheet map to a finance model (header row 4):
+									275 text Setup Question 2 of 6:
+									276 container
+										285 text Does  one row represent  a single monthly summary for a  Ledger account  ×  Cost centre  combination, and do you confirm the proposed mapping above?  (If  Budget amount  applies to something else—such as total costs only rather than  Income  or  Costs —please let me know.)
+								278 checkbox Description: Good response, Value: 0
+								279 checkbox Description: Bad response, Value: 0
+								281 button Copy
+								282 pop up button (collapsed) Description: Show more options, Secondary Actions: Expand
+						286 container 2207812bf4aff41e
+							287 container
+								288 heading Value: 5, You said Confirmed mapping and monthly grain. Finance is monthly revenue and expense with independently alloc…
+									289 text You said Confirmed mapping and monthly grain. Finance is monthly revenue and expense with independently alloc…
+								290 text Confirmed mapping and monthly grain. Finance is monthly revenue and expense with independently allocated expense budget per row. USD, October–December 2026, all cost centres and ledger categories. ToolsYourWay Demo, ivory, no logo. Internal demo reviewers; refresh from the source workbook. Show the concrete preview for approval before building.
+								291 button (collapsed) Expand
+							292 button (opacity: 0) Copy prompt
+							294 container
+								295 heading Gemini said, Value: 6
+									296 text Gemini said
+								297 container model-response-message-contentr_2207812bf4aff41e
+									298 container
+										458 text Here is the  concrete preview  for your approval before building the downloadable Excel workbook.  (Note: I do not have any tool calls remaining in this turn to re-read or compute totals from  finance-source.xlsx , so no numerical totals or test results are invented here—all formulas will calculate live in the workbook once built.)
+									300 heading 1. Confirmed Scope & Data Governance, Value: 3
+										301 text 1. Confirmed Scope & Data Governance
+									302 content list
+										303 container
+											304 text Source: finance-source.xlsx , sheet  Board pack  (header row 4)
+										305 container
+											306 text Grain:  One row per monthly summary for a  Ledger account  ×  Cost centre  combination
+										307 container
+											308 text Date Range:  October 2026 – December 2026 (inclusive)
+										309 container
+											310 text Currency & Scale:  USD (exact units as recorded; no currency conversion)
+										311 container
+											312 text Filters Included:  All  Cost centre  values ( Operations ,  Sales ,  Support ) and all  Ledger account  values ( Services ,  Subscriptions )
+										313 container
+											314 text Destination:  Downloadable  .xlsx  workbook (local file only; no cloud upload or native BI connection)
+										315 container p-rc_b1e069416306dc17-21
+											316 text Audience & Refresh:  Internal demo reviewers; refreshed manually by replacing/updating rows from the source workbook
+											459 pop up button (collapsed) Description: View source details for citation from MD: SKILL.md. Press Enter to open sources dialog., Secondary Actions: Expand
+									318 heading 2. Confirmed Field Mapping & Definitions, Value: 3
+										319 text 2. Confirmed Field Mapping & Definitions
+									320 container
+										460 table
+											461 row
+												462 cell
+													463 text Source Column
+												464 cell
+													465 text Model Field
+												466 cell
+													467 text Role / Business Definition
+											468 row
+												469 cell
+													470 text Posting date
+												471 cell
+													472 text Month
+												473 cell
+													474 text Reporting period date (
+													475 text YYYY-MM-DD
+													476 text , Oct–Dec 2026)
+											477 row
+												478 cell
+													479 text Ledger account
+												480 cell
+													481 text Category
+												482 cell
+													483 text Revenue/expense category (
+													484 text Services
+													485 text ,
+													486 text Subscriptions
+													487 text )
+											488 row
+												489 cell
+													490 text Cost centre
+												491 cell
+													492 text Cost Centre
+												493 cell
+													494 text Department (
+													495 text Operations
+													496 text ,
+													497 text Sales
+													498 text ,
+													499 text Support
+													500 text )
+											501 row
+												502 cell
+													503 text Income
+												504 cell
+													505 text Revenue
+												506 cell
+													507 text Monthly revenue (USD)
+											508 row
+												509 cell
+													510 text Costs
+												511 cell
+													512 text Expense
+												513 cell
+													514 text Monthly expense (USD)
+											515 row
+												516 cell
+													517 text Budget amount
+												518 cell
+													519 text Expense Budget
+												520 cell
+													521 text Independently allocated monthly expense budget per row (USD)
+										383 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									384 heading 3. Design & Branding, Value: 3
+										385 text 3. Design & Branding
+									386 content list
+										387 container
+											388 text Theme:  Approved  Ivory  palette (warm light background, dark legible text, high-contrast accent colours for charts and status indicators)
+										389 container
+											390 text Title / Branding: ToolsYourWay Demo  (no logo)
+									391 heading 4. Planned Workbook Structure & Visuals, Value: 3
+										392 text 4. Planned Workbook Structure & Visuals
+									393 content list
+										394 container
+											395 text Dashboard
+											396 text  sheet (Executive View)
+											397 content list
+												398 container
+													399 text Top KPI Cards (5 metrics, formula-driven):  Total Revenue, Total Expense, Net Result (
+													400 text Revenue - Expense
+													522 text ), Expense Budget, and Budget Variance (
+													402 text Expense - Budget
+													523 text ) / % Utilization.
+												404 container
+													405 text Interactive Controls:  Editable dropdown filters for  Month ,  Cost centre , and  Ledger account  (all formulas tied dynamically via
+													406 text SUMIFS
+													524 text ).
+												408 container
+													409 text Planned Charts:
+													410 content list
+														411 container
+															412 text Monthly Trend (Oct–Dec 2026):  Revenue vs. Expense vs. Expense Budget (clustered column/line chart).
+														413 container
+															414 text Expense vs. Budget by Cost Centre:  Horizontal or vertical comparison bar chart.
+														415 container
+															416 text Revenue & Expense Breakdown by Ledger Account:  Side-by-side comparison chart.
+										417 container
+											418 text Facts
+											419 text  sheet (Clean Source Table)
+											420 content list
+												421 container
+													525 text Normalized table from
+													423 text Board pack
+													526 text  (rows starting from header row 4), preserved as raw data with typed dates and numeric values so reviewers can refresh by pasting new exports.
+										425 container
+											426 text Summary
+											427 text  sheet (Reconciliation Matrix)
+											428 content list
+												429 container
+													527 text Formula-driven cross-tab by Month × Cost Centre × Ledger Account feeding the charts and KPIs.
+										431 container
+											432 text README & Checks
+											433 text  sheet
+											434 content list
+												435 container
+													528 text Metric definitions, refresh instructions, and reconciliation checks (confirming
+													437 text Dashboard
+													529 text  totals equal
+													439 text Facts
+													530 text  totals).
+									441 heading 5. Validation Plan (Post-Build), Value: 3
+										442 text 5. Validation Plan (Post-Build)
+									443 content list
+										444 container
+											531 text Reconcile every KPI card, category total, and monthly total independently against the  Board pack  source sheet.
+										446 container
+											532 text Test category filter, date filter, zero-denominator handling (e.g.,  % of Budget  when budget is  0 ), and live recalculation when a raw input value changes.
+										448 container
+											533 text Confirm contrast, label legibility, and  ToolsYourWay Demo  branding on the ivory layout.
+										534 text Clearly record which engine was used for recalculation (noting it is not native desktop Excel testing).
+									451 container
+										452 text Do you approve this concrete preview so I can proceed to build the downloadable Excel workbook? (Or let me know if you want to adjust any metric, chart, or filter first.)
+								453 checkbox Description: Good response, Value: 0
+								454 checkbox Description: Bad response, Value: 0
+								456 button Copy
+								457 pop up button (collapsed) Description: Show more options, Secondary Actions: Expand
+						535 container 29624d7f96cf3705
+							536 heading Value: 5, You said Approved. Build the downloadable workbook from this preview and verify the totals and filters.
+								537 text You said Approved. Build the downloadable workbook from this preview and verify the totals and filters.
+							538 button (opacity: 0) Copy prompt
+							539 button (opacity: 0) Edit
+							540 container
+								541 button Show code
+								542 heading Gemini said, Value: 6
+									543 text Gemini said
+								544 container model-response-message-contentr_29624d7f96cf3705
+									968 text Your XLSX file is ready
+									1220 container
+										1221 image XLSX icon
+										1222 text toolsyourway-demo-finance-dashboard
+										1223 text  XLSX
+										1224 button Open toolsyourway-demo-finance-dashboard
+									653 container
+										969 text I built  toolsyourway-demo-finance-dashboard.xlsx  using the approved  Ivory  theme and  ToolsYourWay Demo  branding (no logo), built locally with Python ( openpyxl  and  pandas —note that this was  not  tested inside native desktop Excel).
+									655 heading What Is Included in the Workbook, Value: 3
+										656 text What Is Included in the Workbook
+									657 content list
+										658 container
+											659 text Dashboard
+											970 text  — Executive view featuring:
+											661 content list
+												662 container
+													663 text Interactive Dropdown Filters (
+													664 text DataValidation
+													665 text ):
+													666 text Month
+													971 text  (
+													668 text C5
+													972 text ),
+													670 text Cost centre
+													973 text  (
+													672 text E5
+													974 text ), and
+													674 text Ledger account
+													975 text  (
+													676 text G5
+													976 text ), each defaulting to
+													678 text All
+													977 text .
+												680 container
+													681 text Formula-Driven KPI Cards (
+													682 text SUMIFS
+													683 text ):  Total Revenue, Total Expense, Net Result (
+													684 text Revenue - Expense
+													978 text ), Expense Budget (with
+													686 text % utilized
+													979 text ), and a Budget Variance badge (
+													688 text Expense - Budget
+													980 text ).
+												690 container
+													691 text 3 Embedded Charts:  Monthly Trend (Revenue vs. Expense vs. Budget), Expense vs. Budget by Cost Centre, and Revenue & Expense by Ledger Account.
+										692 container
+											693 text Facts
+											981 text  — Clean normalized table of all  18 records  from the
+											695 text Board pack
+											982 text  sheet (header row 4 in
+											697 text finance-source.xlsx
+											983 text ), with typed dates, currency formats, row-level
+											699 text Net Result
+											984 text  and
+											701 text Budget Variance
+											985 text  formulas, and auto-filters.
+										703 container
+											704 text Summary
+											986 text  — Dynamic
+											706 text SUMIFS
+											987 text  matrices by Month, Cost Centre, and Ledger Account linked directly to the
+											708 text Dashboard
+											988 text  dropdown filters, plus the helper lists for data validation.
+										710 container
+											711 text README & Checks
+											989 text  — Documentation of scope, definitions, refresh steps, build engine note, and live reconciliation formulas comparing
+											713 text Dashboard
+											990 text  totals (when set to
+											715 text All
+											991 text ) against
+											717 text Facts
+											992 text .
+									719 heading Independent Reconciliation & Verification (Oct–Dec 2026, USD), Value: 3
+										720 text Independent Reconciliation & Verification (Oct–Dec 2026, USD)
+									721 container
+										722 text Headline Totals (All Filters =  All ):
+									723 container
+										993 table
+											994 row
+												995 cell
+													996 text Metric
+												997 cell
+													998 text Verified Total (USD)
+											999 row
+												1000 cell
+													1001 text Total Revenue (
+													1002 text Income
+													1003 text )
+												1004 cell
+													1005 text $261,000
+											1006 row
+												1007 cell
+													1008 text Total Expense (
+													1009 text Costs
+													1010 text )
+												1011 cell
+													1012 text $91,800
+											1013 row
+												1014 cell
+													1015 text Net Result (
+													1016 text Revenue - Expense
+													1017 text )
+												1018 cell
+													1019 text $169,200  (64.8% margin)
+											1020 row
+												1021 cell
+													1022 text Total Expense Budget (
+													1023 text Budget amount
+													1024 text )
+												1025 cell
+													1026 text $127,800
+											1027 row
+												1028 cell
+													1029 text Budget Variance (
+													1030 text Expense - Budget
+													1031 text )
+												1032 cell
+													1033 text −$36,000  (71.8% utilized)
+										765 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									766 text Breakdown by Month:
+									767 container
+										1034 table
+											1035 row
+												1036 cell
+													1037 text Month
+												1038 cell
+													1039 text Revenue
+												1040 cell
+													1041 text Expense
+												1042 cell
+													1043 text Expense Budget
+												1044 cell
+													1045 text Net Result
+												1046 cell
+													1047 text Budget Variance
+											1048 row
+												1049 cell
+													1050 text Oct 2026
+												1051 cell
+													1052 text $75,000
+												1053 cell
+													1054 text $30,600
+												1055 cell
+													1056 text $42,600
+												1057 cell
+													1058 text $44,400
+												1059 cell
+													1060 text −$12,000
+											1061 row
+												1062 cell
+													1063 text Nov 2026
+												1064 cell
+													1065 text $87,000
+												1066 cell
+													1067 text $30,600
+												1068 cell
+													1069 text $42,600
+												1070 cell
+													1071 text $56,400
+												1072 cell
+													1073 text −$12,000
+											1074 row
+												1075 cell
+													1076 text Dec 2026
+												1077 cell
+													1078 text $99,000
+												1079 cell
+													1080 text $30,600
+												1081 cell
+													1082 text $42,600
+												1083 cell
+													1084 text $68,400
+												1085 cell
+													1086 text −$12,000
+											1087 row
+												1088 cell
+													1089 text Total
+												1090 cell
+													1091 text $261,000
+												1092 cell
+													1093 text $91,800
+												1094 cell
+													1095 text $127,800
+												1096 cell
+													1097 text $169,200
+												1098 cell
+													1099 text −$36,000
+										834 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									835 text Breakdown by Cost Centre:
+									836 container
+										1100 table
+											1101 row
+												1102 cell
+													1103 text Cost Centre
+												1104 cell
+													1105 text Revenue
+												1106 cell
+													1107 text Expense
+												1108 cell
+													1109 text Expense Budget
+												1110 cell
+													1111 text Net Result
+												1112 cell
+													1113 text Budget Variance
+											1114 row
+												1115 cell
+													1116 text Operations
+												1117 cell
+													1118 text $81,000
+												1119 cell
+													1120 text $27,600
+												1121 cell
+													1122 text $39,600
+												1123 cell
+													1124 text $53,400
+												1125 cell
+													1126 text −$12,000
+											1127 row
+												1128 cell
+													1129 text Sales
+												1130 cell
+													1131 text $87,000
+												1132 cell
+													1133 text $30,600
+												1134 cell
+													1135 text $42,600
+												1136 cell
+													1137 text $56,400
+												1138 cell
+													1139 text −$12,000
+											1140 row
+												1141 cell
+													1142 text Support
+												1143 cell
+													1144 text $93,000
+												1145 cell
+													1146 text $33,600
+												1147 cell
+													1148 text $45,600
+												1149 cell
+													1150 text $59,400
+												1151 cell
+													1152 text −$12,000
+											1153 row
+												1154 cell
+													1155 text Total
+												1156 cell
+													1157 text $261,000
+												1158 cell
+													1159 text $91,800
+												1160 cell
+													1161 text $127,800
+												1162 cell
+													1163 text $169,200
+												1164 cell
+													1165 text −$36,000
+										903 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									904 text Breakdown by Ledger Account:
+									905 container
+										1166 table
+											1167 row
+												1168 cell
+													1169 text Ledger Account
+												1170 cell
+													1171 text Revenue
+												1172 cell
+													1173 text Expense
+												1174 cell
+													1175 text Expense Budget
+												1176 cell
+													1177 text Net Result
+												1178 cell
+													1179 text Budget Variance
+											1180 row
+												1181 cell
+													1182 text Services
+												1183 cell
+													1184 text $117,000
+												1185 cell
+													1186 text $40,500
+												1187 cell
+													1188 text $58,500
+												1189 cell
+													1190 text $76,500
+												1191 cell
+													1192 text −$18,000
+											1193 row
+												1194 cell
+													1195 text Subscriptions
+												1196 cell
+													1197 text $144,000
+												1198 cell
+													1199 text $51,300
+												1200 cell
+													1201 text $69,300
+												1202 cell
+													1203 text $92,700
+												1204 cell
+													1205 text −$18,000
+											1206 row
+												1207 cell
+													1208 text Total
+												1209 cell
+													1210 text $261,000
+												1211 cell
+													1212 text $91,800
+												1213 cell
+													1214 text $127,800
+												1215 cell
+													1216 text $169,200
+												1217 cell
+													1218 text −$36,000
+										959 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									960 container
+										961 text (When you open the workbook in Excel, LibreOffice, or Google Sheets, changing any dropdown in  Dashboard!C5 ,  E5 , or  G5  will automatically recalculate the KPI cards, variance badge, and charts via live  SUMIFS  formulas, and zero-denominator guards are in place for  % utilized  and  margin .)
+									1219 text Let me know if you'd like any adjustments—or confirm if you accept this version as final for your internal demo reviewers.
+								963 checkbox Description: Good response, Value: 0
+								964 checkbox Description: Bad response, Value: 0
+								966 button Copy
+								967 pop up button (collapsed) Description: Show more options, Secondary Actions: Expand
+						1225 container 61d5547ac8346efc
+							1226 container
+								1227 heading Value: 5, You said I accept the preview. Please create the actual downloadable Excel workbook now using the attached so…
+									1228 text You said I accept the preview. Please create the actual downloadable Excel workbook now using the attached so…
+								1229 text I accept the preview. Please create the actual downloadable Excel workbook now using the attached source. Verify the category and November 2026 filters and the +100 source-change test on a disposable copy. Keep the original source unchanged.
+							1230 button (opacity: 0) Copy prompt
+							1231 button (opacity: 0) Edit
+							1232 container
+								1233 button Show code
+								1234 heading Gemini said, Value: 6
+									1235 text Gemini said
+								1236 container model-response-message-contentr_61d5547ac8346efc
+									1237 text Your XLSX file is ready
+									1238 container
+										1239 image XLSX icon
+										1240 text toolsyourway-demo-finance-dashboard-v2
+										1241 pop up button (collapsed) Export, Secondary Actions: Expand
+										1242 button Fullscreen
+										1243 button Close
+										1244 tab group
+											1245 tab (selected, settable, boolean) Dashboard, Value: 1
+											1246 tab (selectable, settable, boolean) Facts, Value: 0
+											1247 tab (selectable, settable, boolean) Summary, Value: 0
+											1248 tab (selectable, settable, boolean) README & Checks, Value: 0
+										1249 table
+											1250 row
+												1251 cell
+													1252 text A
+												1253 cell
+													1254 text B
+												1255 cell
+													1256 text C
+												1257 cell
+													1258 text D
+												1259 cell
+													1260 text E
+												1261 cell
+													1262 text F
+												1263 cell
+													1264 text G
+												1265 cell
+													1266 text H
+												1267 cell
+													1268 text I
+												1269 cell
+													1270 text J
+												1271 cell
+													1272 text K
+											1273 row
+												1274 cell
+													1275 text 1
+											1276 row
+												1277 cell
+													1278 text 2
+												1279 cell
+													1280 text ToolsYourWay Demo — Finance Dashboard
+											1281 row
+												1282 cell
+													1283 text 3
+												1284 cell
+													1285 text Monthly Revenue, Expense & Independently Allocated Expense Budget | Oct–Dec 2026 | USD
+											1286 row
+												1287 cell
+													1288 text 4
+												1289 cell
+													1290 text Month Filter
+												1291 cell
+													1292 text Cost Centre Filter
+												1293 cell
+													1294 text Ledger Account Filter
+											1295 row
+												1296 cell
+													1297 text 5
+												1298 cell
+													1299 text All
+												1300 cell
+													1301 text All
+												1302 cell
+													1303 text All
+												1304 cell
+													1305 text Budget Variance (Exp - Bud): -$36,000 (-28.2%)
+											1306 row
+												1307 cell
+													1308 text 6
+											1309 row
+												1310 cell
+													1311 text 7
+												1312 cell
+													1313 text TOTAL REVENUE
+												1314 cell
+													1315 text TOTAL EXPENSE
+												1316 cell
+													1317 text NET RESULT (REV - EXP)
+												1318 cell
+													1319 text EXPENSE BUDGET
+											1320 row
+												1321 cell
+													1322 text 8
+												1323 cell
+													1324 text $261,000
+												1325 cell
+													1326 text $91,800
+												1327 cell
+													1328 text $169,200
+												1329 cell
+													1330 text $127,800
+											1331 row
+												1332 cell
+													1333 text 9
+												1334 cell
+													1335 text Filtered USD total
+												1336 cell
+													1337 text Filtered USD total
+												1338 cell
+													1339 text 64.8% margin
+												1340 cell
+													1341 text 71.8% utilized
+											1342 row
+												1343 cell
+													1344 text 10
+									1345 container
+										1346 text I saved the downloadable workbook as  toolsyourway-demo-finance-dashboard-v2.xlsx  (preserving the approved  Ivory  theme,  ToolsYourWay Demo  title, live  SUMIFS  formulas, dropdown filters, and charts). Your original  finance-source.xlsx  remains completely unchanged ( Board pack!C5  verified as  10,000 ).
+									1347 heading Verification Results (Disposable Copy & Formula Checks), Value: 3
+										1348 text Verification Results (Disposable Copy & Formula Checks)
+									1349 container
+										1350 text Testing engine: Python ( pandas  and  openpyxl  locally). Native desktop Excel, Power BI, and Looker Studio recalculation were not run here.
+									1351 heading 1. Baseline ( All Filters), Value: 4
+										1352 text 1. Baseline (
+										1353 text All
+										1354 text  Filters)
+									1355 container
+										1356 table
+											1357 row
+												1358 cell
+													1359 text Metric
+												1360 cell
+													1361 text Verified Total (USD)
+											1362 row
+												1363 cell
+													1364 text Total Revenue (
+													1365 text Income
+													1366 text )
+												1367 cell
+													1368 text $261,000  (18 rows)
+											1369 row
+												1370 cell
+													1371 text Total Expense (
+													1372 text Costs
+													1373 text )
+												1374 cell
+													1375 text $91,800
+											1376 row
+												1377 cell
+													1378 text Net Result (
+													1379 text Revenue - Expense
+													1380 text )
+												1381 cell
+													1382 text $169,200  (64.8% margin)
+											1383 row
+												1384 cell
+													1385 text Expense Budget (
+													1386 text Budget amount
+													1387 text )
+												1388 cell
+													1389 text $127,800
+											1390 row
+												1391 cell
+													1392 text Budget Variance (
+													1393 text Expense - Budget
+													1394 text )
+												1395 cell
+													1396 text −$36,000  (71.8% utilized)
+										1397 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									1398 heading 2. Category Filter Tests ( Ledger account ), Value: 4
+										1399 text 2. Category Filter Tests (
+										1400 text Ledger account
+										1401 text )
+									1402 container
+										1403 table
+											1404 row
+												1405 cell
+													1406 text Filter (
+													1407 text Ledger account
+													1408 text )
+												1409 cell
+													1410 text Rows
+												1411 cell
+													1412 text Revenue
+												1413 cell
+													1414 text Expense
+												1415 cell
+													1416 text Budget
+												1417 cell
+													1418 text Net Result
+												1419 cell
+													1420 text Variance
+											1421 row
+												1422 cell
+													1423 text Services
+												1424 cell
+													1425 text 9
+												1426 cell
+													1427 text $117,000
+												1428 cell
+													1429 text $40,500
+												1430 cell
+													1431 text $58,500
+												1432 cell
+													1433 text $76,500
+												1434 cell
+													1435 text −$18,000
+											1436 row
+												1437 cell
+													1438 text Subscriptions
+												1439 cell
+													1440 text 9
+												1441 cell
+													1442 text $144,000
+												1443 cell
+													1444 text $51,300
+												1445 cell
+													1446 text $69,300
+												1447 cell
+													1448 text $92,700
+												1449 cell
+													1450 text −$18,000
+										1451 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									1452 heading 3. November 2026 Filter Tests ( Month = 'Nov 2026' ), Value: 4
+										1453 text 3. November 2026 Filter Tests (
+										1454 text Month = 'Nov 2026'
+										1455 text )
+									1456 container
+										1457 table
+											1458 row
+												1459 cell
+													1460 text Filter Combination
+												1461 cell
+													1462 text Rows
+												1463 cell
+													1464 text Revenue
+												1465 cell
+													1466 text Expense
+												1467 cell
+													1468 text Budget
+												1469 cell
+													1470 text Net Result
+												1471 cell
+													1472 text Variance
+											1473 row
+												1474 cell
+													1475 text Nov 2026  (All categories)
+												1476 cell
+													1477 text 6
+												1478 cell
+													1479 text $87,000
+												1480 cell
+													1481 text $30,600
+												1482 cell
+													1483 text $42,600
+												1484 cell
+													1485 text $56,400
+												1486 cell
+													1487 text −$12,000
+											1488 row
+												1489 cell
+													1490 text Nov 2026 + Services
+												1491 cell
+													1492 text 3
+												1493 cell
+													1494 text $39,000
+												1495 cell
+													1496 text $13,500
+												1497 cell
+													1498 text $19,500
+												1499 cell
+													1500 text $25,500
+												1501 cell
+													1502 text −$6,000
+											1503 row
+												1504 cell
+													1505 text Nov 2026 + Subscriptions
+												1506 cell
+													1507 text 3
+												1508 cell
+													1509 text $48,000
+												1510 cell
+													1511 text $17,100
+												1512 cell
+													1513 text $23,100
+												1514 cell
+													1515 text $30,900
+												1516 cell
+													1517 text −$6,000
+										1518 pop up button (collapsed) Description: More options, Secondary Actions: Expand
+									1519 heading 4. +100 Source-Change Test (Disposable Copy), Value: 4
+										1520 text 4.
+										1521 text +100
+										1522 text  Source-Change Test (Disposable Copy)
+									1523 container
+										1524 text On a temporary disposable copy ( _disposable_test_copy.xlsx , removed after testing),  Facts!E2  (Oct 2026,  Services ,  Operations  Revenue) was increased from  $10,000  to  $10,100  ( +$100 ):
+									1525 content list
+										1526 container
+											1527 text All  filters Revenue delta: +$100  (expected  +$100 )
+										1528 container
+											1529 text All  filters Net Result delta: +$100  (expected  +$100 )
+										1530 container
+											1531 text Services  filter Revenue delta: +$100  (expected  +$100 )
+										1532 container
+											1533 text Nov 2026  filter Revenue delta: +$0  (expected  $0 , confirming the Oct 2026 change is isolated properly)
+									1534 heading 5. Deliverable Formula Integrity, Value: 4
+										1535 text 5. Deliverable Formula Integrity
+									1536 content list
+										1537 container
+											1538 text All 4 tabs ( Dashboard ,  Facts ,  Summary ,  README & Checks ) retain live formulas ( SUMIFS  on  Dashboard!B8 ,  E8 ,  K8 ;  =B8-E8  on  Dashboard!H8 ; and live reconciliation checks on  README & Checks!B14:E14 ).
+									1539 text Let me know if you'd like any further revisions or confirm if you accept this workbook for your internal demo reviewers.
+								1540 checkbox Description: Good response, Value: 0
+								1541 checkbox Description: Bad response, Value: 0
+								1542 pop up button (collapsed) Description: Redo, Secondary Actions: Expand
+								1543 button Copy
+								1544 pop up button (collapsed) Description: Show more options, Secondary Actions: Expand
+					70 container
+						71 container
+							72 pop up button (collapsed) Description: Upload & tools, Secondary Actions: Expand
+							73 button (opacity: 0)
+							74 container
+								75 text entry area (settable) Description: Enter a prompt for Gemini, Value:
+
+									1545 text Ask Gemini
+							77 container
+								78 pop up button (collapsed) Description: Open mode picker, currently Hydrogen, Secondary Actions: Expand
+								1546 container
+									1547 checkbox Description: Dictate (^⇧D), Value: 0
+						104 text Gemini is AI and can make mistakes.
+			177 pop up button (collapsed) Description: Open menu for conversation actions., Secondary Actions: Expand
+		1548 text Analyzing
+
+The focused UI element is 75 text entry area (settable) Description: Enter a prompt for Gemini, Value:
