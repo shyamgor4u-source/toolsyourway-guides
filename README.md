@@ -4,6 +4,8 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 ## Use and connect the skills
 
+[Native report and assistant acceptance](native-acceptance/README.md): current access-check evidence, prepared inputs and the six-report/nine-assistant-session matrix. Native work is blocked before any provider session; these are not passing native results.
+
 [Finance, marketing and sales dashboards](business-dashboard-studio/README.md): six actual Excel workbooks in ivory/navy, alternative-source dashboard builds, guides and test reports. Includes BI import/build kits; saved native BI reports and native assistant/buyer acceptance remain pending.
 
 [HR Dashboard Studio candidate](hr-dashboard-studio/README.md): approved ivory/navy directions, two formula-driven Excel workbooks, fictional data, local tests and BI import/build guides. Native Excel acceptance and saved Power BI/Looker Studio reports remain pending. Includes workbook-mapping tests for HR, finance, marketing and sales; those tests do not establish working native dashboards in all four roles.

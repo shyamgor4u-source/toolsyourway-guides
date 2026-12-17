@@ -1,0 +1,5 @@
+Use the attached Business Dashboard Studio instructions to help me build a sales dashboard from the attached sales-source.xlsx.
+
+Start by explaining what file-reading, file-writing and native report connections are actually available here. Ask me the unresolved setup questions one at a time. Inspect the real header row and fields rather than relying on the filename. Offer company name and an optional logo. Do not upload anything until I confirm the named destination and scope.
+
+I want the approved ivory or navy design, depending on the choice I give you. Ask about the reporting dates, currency, category filters and the relevant business definitions before proposing a concrete preview. Do not invent unsupported metrics, connections, test results or a saved native report.

@@ -1,0 +1,55 @@
+{
+  "dateLocal": "2026-12-17",
+  "timezone": "Asia/Calcutta",
+  "scope": "Observed access checks in the current chat; no provider session was reached.",
+  "startingCommit": "52a3b6556c15574d953dce3411d1ea1952e01360",
+  "checks": [
+    {
+      "sequence": 1,
+      "tool": "cua.getState",
+      "result": "ERROR",
+      "message": "failed to start helper: The directory name is invalid. (os error 267)"
+    },
+    {
+      "sequence": 2,
+      "tool": "node_repl import @oai/sky",
+      "result": "ERROR",
+      "message": "failed to start helper: The directory name is invalid. (os error 267)"
+    },
+    {
+      "sequence": 3,
+      "check": "Original D:\\AI & Automation skills exists",
+      "result": false
+    },
+    {
+      "sequence": 4,
+      "check": "Create and attach a registered linked Git worktree",
+      "result": "ATTACHED",
+      "path": "C:\\Users\\Shyam\\.codex\\worktrees\\native-acceptance\\toolsyourway-guides",
+      "branch": "codex/native-dashboard-acceptance"
+    },
+    {
+      "sequence": 5,
+      "tool": "Reset CUA kernel, then cua.getState",
+      "result": "ERROR",
+      "message": "failed to start helper: The directory name is invalid. (os error 267)"
+    },
+    {
+      "sequence": 6,
+      "tool": "Reset node_repl kernel, then import @oai/sky",
+      "result": "ERROR",
+      "message": "failed to start helper: The directory name is invalid. (os error 267)"
+    },
+    {
+      "sequence": 7,
+      "check": "Plugin directory discovery",
+      "result": "Power BI installed, browser-based capability. No usable alternative native authoring/test connector identified."
+    }
+  ],
+  "nativeReportsCreatedThisRun": 0,
+  "nativeProviderSessionsStarted": 0,
+  "assistantTrialsStarted": 0,
+  "result": "BLOCKED",
+  "cause": "Local app helper fails before inventory/page/account access. Missing original working folder was confirmed; the exact remaining helper cause is not established.",
+  "nextAction": "Restart Codex and resume this chat with the attached valid checkout. Recheck native access before any report/account action."
+}

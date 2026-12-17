@@ -1,0 +1,238 @@
+{
+  "status": "NOT_RUN_ACCESS_BLOCKED",
+  "nativeReports": [
+    {
+      "provider": "Power BI",
+      "role": "finance",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "input": "inputs/finance-BI-Import.xlsx",
+      "plannedViews": [
+        "Ivory",
+        "Navy"
+      ],
+      "observedAccount": null,
+      "savedReportIdentity": null,
+      "savedReportURL": null,
+      "filterTest": null,
+      "refreshTest": null,
+      "screenshots": []
+    },
+    {
+      "provider": "Power BI",
+      "role": "marketing",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "input": "inputs/marketing-BI-Import.xlsx",
+      "plannedViews": [
+        "Ivory",
+        "Navy"
+      ],
+      "observedAccount": null,
+      "savedReportIdentity": null,
+      "savedReportURL": null,
+      "filterTest": null,
+      "refreshTest": null,
+      "screenshots": []
+    },
+    {
+      "provider": "Power BI",
+      "role": "sales",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "input": "inputs/sales-BI-Import.xlsx",
+      "plannedViews": [
+        "Ivory",
+        "Navy"
+      ],
+      "observedAccount": null,
+      "savedReportIdentity": null,
+      "savedReportURL": null,
+      "filterTest": null,
+      "refreshTest": null,
+      "screenshots": []
+    },
+    {
+      "provider": "Looker Studio",
+      "role": "finance",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "input": "inputs/finance-BI-Import.xlsx",
+      "plannedViews": [
+        "Ivory",
+        "Navy"
+      ],
+      "observedAccount": null,
+      "savedReportIdentity": null,
+      "savedReportURL": null,
+      "filterTest": null,
+      "refreshTest": null,
+      "screenshots": []
+    },
+    {
+      "provider": "Looker Studio",
+      "role": "marketing",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "input": "inputs/marketing-BI-Import.xlsx",
+      "plannedViews": [
+        "Ivory",
+        "Navy"
+      ],
+      "observedAccount": null,
+      "savedReportIdentity": null,
+      "savedReportURL": null,
+      "filterTest": null,
+      "refreshTest": null,
+      "screenshots": []
+    },
+    {
+      "provider": "Looker Studio",
+      "role": "sales",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "input": "inputs/sales-BI-Import.xlsx",
+      "plannedViews": [
+        "Ivory",
+        "Navy"
+      ],
+      "observedAccount": null,
+      "savedReportIdentity": null,
+      "savedReportURL": null,
+      "filterTest": null,
+      "refreshTest": null,
+      "screenshots": []
+    }
+  ],
+  "assistantTrials": [
+    {
+      "provider": "Claude",
+      "role": "finance",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/finance-source.xlsx",
+      "starter": "prompts/finance.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "Claude",
+      "role": "marketing",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/marketing-source.xlsx",
+      "starter": "prompts/marketing.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "Claude",
+      "role": "sales",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/sales-source.xlsx",
+      "starter": "prompts/sales.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "ChatGPT",
+      "role": "finance",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/finance-source.xlsx",
+      "starter": "prompts/finance.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "ChatGPT",
+      "role": "marketing",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/marketing-source.xlsx",
+      "starter": "prompts/marketing.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "ChatGPT",
+      "role": "sales",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/sales-source.xlsx",
+      "starter": "prompts/sales.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "Gemini",
+      "role": "finance",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/finance-source.xlsx",
+      "starter": "prompts/finance.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "Gemini",
+      "role": "marketing",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/marketing-source.xlsx",
+      "starter": "prompts/marketing.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    },
+    {
+      "provider": "Gemini",
+      "role": "sales",
+      "status": "NOT_RUN_ACCESS_BLOCKED",
+      "source": "inputs/sales-source.xlsx",
+      "starter": "prompts/sales.txt",
+      "modelVersionObserved": null,
+      "conversationIdentity": null,
+      "intakeBehaviourResult": "NOT_RUN",
+      "calculationResult": "NOT_RUN",
+      "fileExecutionResult": "NOT_RUN",
+      "nativeReportResult": "NOT_RUN",
+      "transcript": null,
+      "outputs": []
+    }
+  ]
+}

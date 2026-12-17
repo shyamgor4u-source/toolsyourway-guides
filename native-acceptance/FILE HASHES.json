@@ -1,0 +1,20 @@
+{
+  "ACCESS CHECK 2026-12-17.json": "124443a47c75939fdd60e4c53b43d2bbd75b63ced1f8817c1dfea350bed78417",
+  "ASSISTANT TEST GUIDE.md": "0d6ea0536e64468be5f653c6020aa5e671f998976bed969dcc3db9084b62574f",
+  "NATIVE BUILD GUIDE.md": "3e3c30cc0a7ac0da872cce4094f7ad14fcb5c7a9e49f74e3c6cf0e71af80376d",
+  "README.md": "ba42260b02a6fae8c9ed8b4562267f1391b6b5ca8365e254d6c5fbe58f7f1d19",
+  "SESSION MATRIX.json": "c6399b73ad6da74d39bb0e7a0d96891fabe163e7a5d797c9ade8178760e7083e",
+  "grader/finance-expected.json": "d59cafb876c24725fbb26c6687389e3b4bd1d2f977174c02d9504c3f67da628c",
+  "grader/marketing-expected.json": "db2e5da26312bde390b14bf3f8c546183766fa61bffe3cd6af1c8cca052cd015",
+  "grader/sales-expected.json": "8434eb0db53896cace391fb089df36aa274679af980a9e6018b2ca2d3b2cdff2",
+  "inputs/finance-BI-Import.xlsx": "43102e05ed52d6d9d9c8e3fce87c4ecac6be15fef13be7bc87b7cb41d554f94c",
+  "inputs/finance-source.xlsx": "a017b7ba78a8bb7cdca989db8a5eb83719d1cbf482c193c8f22e18b037fcb450",
+  "inputs/marketing-BI-Import.xlsx": "e07476587cb9b27c1ad51c71653a0b2abf5aa37dc4770d835e8b96f9571b7183",
+  "inputs/marketing-source.xlsx": "8d8120db135dc6d12678b994a3b3d63dc45be6a258fe7357dfd66d04043d658d",
+  "inputs/sales-BI-Import.xlsx": "4b16c30b999106ced20d7f71496a63dff968f546c8149c2e64af716af7ef3395",
+  "inputs/sales-source.xlsx": "d7b079915f99f49a47e1d6c44b00439d35acc6e0ecde3623535c4db8b0e0fd0f",
+  "instructions/SKILL.md": "abb01e8bddc42593685d2855a34850d6c1c65999d752dc0af6d6cdd782c833a2",
+  "prompts/finance.txt": "9c925dd8ae064359ac9a24fe18572190789bbde12c30e7f6fbe369da535dd444",
+  "prompts/marketing.txt": "017d547cae79776a6370855b7868bfad5972e95c4c50f240ab7ba3af0e8ff97b",
+  "prompts/sales.txt": "e2ca7d35788f39a7c04200649ce213ed30fb9702ef219ae128004d94abc6c5ce"
+}
