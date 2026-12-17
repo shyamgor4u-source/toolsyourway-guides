@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-17",
+  "scope": "Local HTML rendering only. Native BI and workbook execution not tested.",
+  "results": [
+    {
+      "id": "R2-01",
+      "overflow": false,
+      "kpis": 5,
+      "cards": 8,
+      "disclosure": true,
+      "clipped": 0,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "id": "R2-02",
+      "overflow": false,
+      "kpis": 5,
+      "cards": 8,
+      "disclosure": true,
+      "clipped": 0,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "id": "R2-03",
+      "overflow": false,
+      "kpis": 5,
+      "cards": 8,
+      "disclosure": true,
+      "clipped": 0,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "id": "R2-04",
+      "overflow": false,
+      "kpis": 5,
+      "cards": 8,
+      "disclosure": true,
+      "clipped": 0,
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "passed": true
+}

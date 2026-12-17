@@ -5,6 +5,7 @@ A separate ToolsYourWay product candidate for Excel-to-dashboard workflows in Ex
 **v0.1.0-design-review | 17 December 2026 | Awaiting design approval. Not a complete native dashboard converter or sale-ready release.**
 
 ## Review the designs
+- [Revision 2: ivory and navy HR direction](design-gallery/revision-2/README.md), plus finance and billing alternatives. Four new previews; the original thirty remain unchanged.
 - [Open the offline gallery](design-gallery/index.html): download the package, extract it, then double-click this file. GitHub displays HTML source rather than running the gallery.
 - [Power BI: ten concepts](output/pdf/PB-10-UI-Concepts.pdf)
 - [Looker Studio: ten concepts](output/pdf/LS-10-UI-Concepts.pdf)
