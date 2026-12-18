@@ -1,0 +1,52 @@
+{
+  "createdAtUTC": "2026-12-18T15:24:46.614740+00:00",
+  "pages": 12,
+  "figures": [
+    {
+      "source": "dashboard-studio\\design-gallery\\previews\\PB-01.png",
+      "classification": "Original illustrative concept, not a native report."
+    },
+    {
+      "source": "dashboard-studio\\design-gallery\\previews\\PB-02.png",
+      "classification": "Original illustrative concept, not a native report."
+    },
+    {
+      "source": "dashboard-studio\\design-gallery\\previews\\PB-03.png",
+      "classification": "Original illustrative concept, not a native report."
+    },
+    {
+      "source": "business-dashboard-studio\\outputs\\release-010\\finance-ivory-Dashboard.png",
+      "classification": "Spreadsheet authoring-engine render, not a native Excel screenshot."
+    },
+    {
+      "source": "native-acceptance\\evidence\\powerbi-hr-teal-2026-12-18\\powerbi-hr-teal-final.jpg",
+      "classification": "Actual native Power BI screenshot. Earlier teal version; background revision pending."
+    }
+  ],
+  "textExtractedCharacters": 22775,
+  "scope": "PDF structure and render checks; package installation and first-time user acceptance are not established by this guide.",
+  "visualReview": "All 12 pages inspected in rendered previews; changed page breaks and headings checked after reflow. No observed clipped content, overlapping tables, missing figures or empty pages.",
+  "status": "PASS",
+  "financeExpectedTotals": {
+    "All": [
+      261000.0,
+      91800.0,
+      169200.0
+    ],
+    "Operations": [
+      81000.0,
+      27600.0,
+      53400.0
+    ]
+  },
+  "pdfSHA256": "ffeecec2948a8635bcbf495aa1f871be7f33d8076fef829c43ed43c758fac9b5",
+  "portableZIP": {
+    "sha256": "010c2a058ad0abffe88a7705fbef2de61927db700374575f35a0be2c71b17e2b",
+    "entries": 6,
+    "archiveIntegrity": "PASS",
+    "containsExecutableFiles": false,
+    "nativeInstallation": "NOT TESTED"
+  },
+  "pdfLinks": 21,
+  "reviewedAtUTC": "2026-12-18T15:25:27.089000+00:00"
+}

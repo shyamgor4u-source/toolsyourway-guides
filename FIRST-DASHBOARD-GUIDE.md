@@ -1,6 +1,8 @@
 # ToolsYourWay Excel Dashboard Studio
 ## Installation and first dashboard guide
 
+[Download the illustrated PDF and first-run walkthrough](dashboard-studio/user-guide/README.md).
+
 Use the dashboard skill with an Excel workbook to design a report for your business. Start with a fictional or anonymised workbook. The skill first shows two or three visual references for you to choose from. It then asks about your goals and definitions, inspects the authorised workbook and builds through the tools available in your session.
 
 **What to expect**  The skill can adapt its questions to any domain. The documented mapping tests cover HR, finance, marketing and sales. Other domains need their own field definitions and checks. A real editable dashboard requires a capable file-building tool or a native Power BI/Looker session. Installation alone does not connect accounts or guarantee that every workbook can be converted automatically.

@@ -1,0 +1,8 @@
+Use ToolsYourWay Excel Dashboard Studio.
+Show me two or three relevant reference images first and wait for my choice.
+Then ask only the setup questions you still need, one at a time (normally five, at most seven).
+Always offer my company name and an optional uploaded logo.
+Confirm the destination, which Excel workbook/sheets you may inspect, the row meaning,
+metrics, dates, filters and refresh needs. State what you can actually create in this session.
+After I approve the specific brief, build the supported output and check totals, filters and reset.
+Show the real output and observed test results. Preserve my original workbook.
