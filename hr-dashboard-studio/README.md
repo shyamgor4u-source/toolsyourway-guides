@@ -2,13 +2,14 @@
 
 Turn an HR snapshot into a company-branded dashboard with numbers you can check.
 
-**Version 0.1.0 candidate. Ivory R2-01 and navy R2-02 approved. Excel workbooks built and locally calculation-tested. Native Excel acceptance and saved Power BI / Looker Studio reports remain pending. Not sale-ready.**
+**Version 0.1.0 candidate. Ivory R2-01 and navy R2-02 approved. Excel workbooks built and locally calculation-tested. A private Teal People Workspace Power BI HR report has been saved and tested with manually entered fictional data. Native Excel and Looker Studio C acceptance remain pending. Not sale-ready.**
 
 ## Start here
 
 - [Buyer walkthrough](guides/START-HERE.md): a sample test and instructions for Claude, ChatGPT and Gemini.
 - [Excel guide](guides/EXCEL.md), including actual workbook renders.
 - [Power BI guide](guides/POWER-BI.md): connect the import, create measures and assemble the report.
+- [Saved Power BI Teal People Workspace guide](guides/POWER-BI-TEAL-NATIVE.md) and [observed native test report](../native-acceptance/evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md).
 - [Looker Studio guide](guides/LOOKER-STUDIO.md): connect the worksheet, create fields and assemble the report.
 - [Data fields and definitions](guides/DATA.md).
 - [AI skill instructions](skill/tyw-hr-dashboard-studio/SKILL.md).
@@ -26,7 +27,7 @@ The workbook source limit is 500 rows per input, across all snapshot dates. The 
 
 The sample has 126 fictional employees and two snapshot dates. For 17 December 2026: 118 active, 6 on leave, 2 onboarding, 4 new hires, 119 compliant, 36 of 50 courses completed, average PTO 18 days, 2 contracts due and weekly attendance 480/504 employee-days. No salary or real personal data is included.
 
-Power BI and Looker Studio files are import/build kits, not finished saved reports. No PBIX/PBIT or functioning one-click Looker template is included. Their final native creation and acceptance were blocked by local app access. The guides explicitly identify those remaining steps.
+The import/build kits remain available. A private [Power BI HR report](guides/POWER-BI-TEAL-NATIVE.md) was created with manual source entry and verified across department selections. External refresh is unverified. Looker Studio C remains unfinished. No PBIX/PBIT or one-click Looker template is included.
 
 ## Reproduce the checks
 

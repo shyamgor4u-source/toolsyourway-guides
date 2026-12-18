@@ -1,7 +1,7 @@
 # Graphic Design and UI/UX for Dashboards
 Two reusable ToolsYourWay skills turn an approved design reference into a branded, usable dashboard. They support the full reference collection: eight user-supplied design directions, thirty original platform concepts and four revision studies—not only the two approved HR themes.
 
-Browse the [complete design library](graphic-designer/references/DESIGN-LIBRARY.md). Only R2-01/R2-02 are approved for the current HR build; other choices remain available for selection, not implicitly approved.
+Browse the [complete design library](graphic-designer/references/DESIGN-LIBRARY.md). R2-01/R2-02 were approved for the original HR build. C Teal People Workspace was subsequently selected for the [native Power BI HR demo](../hr-dashboard-studio/guides/POWER-BI-TEAL-NATIVE.md). Other choices remain available for selection.
 
 | Skill | Purpose | You provide | You receive |
 | --- | --- | --- | --- |

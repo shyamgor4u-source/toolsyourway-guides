@@ -1,0 +1,14 @@
+{
+  "observedAtUTC": "2026-12-18T11:17:51.923669+00:00",
+  "scope": "Independent reconciliation of preserved native Power BI observations against parent source arithmetic. This does not independently repeat UI interactions or establish design approval.",
+  "status": "PASS",
+  "sourceHashMatches": true,
+  "observedFileSHA256": "bbb4d1272d2301e5e1e9e7e8d3e17f8334c17a4fa7f8e159ce1c835276ad7f6e",
+  "uniqueDepartmentCases": 31,
+  "completeNonemptyCoverage": true,
+  "independentlyCheckedCardObservations": 372,
+  "independentlyCheckedDepartmentTableStates": 31,
+  "failures": [],
+  "visualReadability": "Requires final native screenshot review",
+  "sourceRefresh": "Not verified; manually entered source"
+}

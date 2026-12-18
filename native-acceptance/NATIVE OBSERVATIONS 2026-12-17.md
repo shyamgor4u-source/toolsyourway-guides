@@ -1,5 +1,7 @@
 # Native observations · 17 December 2026
 
+For the subsequent HR Teal Power BI build, see the [18 December observed test report](evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md). The results below describe the earlier sessions.
+
 ## Power BI
 
 Saved in the ToolsYourWay business account's My workspace. Each report has Ivory and Navy pages. These are native reports with table visuals and filter cards. The full approved dashboard composition and visual acceptance remain incomplete.

@@ -172,6 +172,23 @@
         "evidence/2026-12-17-native/looker-sales-team-a.jpg"
       ],
       "notes": "Saved native reports observed. Full visual, metric and save/reopen acceptance remains incomplete. No public sharing enabled by this work."
+    },
+    {
+      "provider": "Power BI",
+      "role": "HR",
+      "status": "PARTIAL_NATIVE_VERIFIED",
+      "input": "../hr-dashboard-studio/sample/bi/department_summary.csv",
+      "observedAccount": "ToolsYourWay business account; My workspace",
+      "savedReportIdentity": "443e8aac-dbdc-4729-975d-c270c21caf6f",
+      "savedReportURL": "https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8d-a9bb78911846/reports/443e8aac-dbdc-4729-975d-c270c21caf6f/357b6a1275612ac4a530?experience=power-bi",
+      "modelIdentity": "0816bccf-f1f8-4d3d-a6fb-6cce358605c6",
+      "views": [
+        "Teal People Workspace C"
+      ],
+      "filterTest": "31 nonempty department subsets, chart/table selection, reset and saved reopen verified",
+      "refreshTest": "NOT_VERIFIED: manually entered source",
+      "evidence": "evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md",
+      "notes": "Scoped native report only. Looker C and new design-skill assistant tests remain unfinished."
     }
   ],
   "assistantTrials": [
@@ -314,5 +331,5 @@
     }
   ],
   "latestAccessEvidence": "NATIVE OBSERVATIONS 2026-12-17.md",
-  "requiredNextStep": "Complete explicit native measure, refresh, reopen and visual acceptance checks; independently inspect assistant artifacts and repeat ChatGPT trials with file attachments in separate chats."
+  "requiredNextStep": "Verify remaining native visuals, external source refresh and Looker C; independently inspect assistant artifacts and repeat ChatGPT trials with file attachments in separate chats. New design skills still need native assistant trials."
 }

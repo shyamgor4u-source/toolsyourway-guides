@@ -1,6 +1,6 @@
 # Native acceptance still to be completed
 
-Status: NOT RUN. Do not mark a box from an authoring-engine render or source-code review.
+Status: PARTIAL. The [Power BI Teal HR report](../../native-acceptance/evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md) has observed filter and save/reopen checks. The checklist below retains the broader import, refresh, theme and platform requirements. Do not mark a box from an authoring-engine render or source-code review.
 
 Record tester, date, app/version, source file hash, account/workspace where relevant, expected and observed values, actual output link/path and screenshots.
 

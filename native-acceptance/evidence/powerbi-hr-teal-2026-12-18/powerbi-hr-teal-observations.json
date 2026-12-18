@@ -1,0 +1,3248 @@
+{
+  "reportUrl": "https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8d-a9bb78911846/reports/443e8aac-dbdc-4729-975d-c270c21caf6f/357b6a1275612ac4a530?experience=power-bi",
+  "modelId": "0816bccf-f1f8-4d3d-a6fb-6cce358605c6",
+  "observedAt": "2026-12-18T11:16:30.646Z",
+  "source": "hr-dashboard-studio/sample/bi/department_summary.csv",
+  "sourceSha256": "4bcdd21ba2f690677f24907b53f5c3cd3a71b89888c0bc5e0965f44e1ff1da42",
+  "sourceMode": "Manual native entry of the five fictional source rows; no external source refresh verified",
+  "expectedSourceRows": [
+    {
+      "ReportingDate": "2026-12-17",
+      "Department": "Finance",
+      "Headcount": 23,
+      "Active": 22,
+      "OnLeave": 1,
+      "Onboarding": 0,
+      "NewHires": 0,
+      "CompliantEmployees": 23,
+      "TrainingAssigned": 0,
+      "TrainingCompleted": 0,
+      "PTOBalanceDaysTotal": 414,
+      "ContractsDue": 0,
+      "Present": 88,
+      "Eligible": 92
+    },
+    {
+      "ReportingDate": "2026-12-17",
+      "Department": "HR",
+      "Headcount": 25,
+      "Active": 24,
+      "OnLeave": 1,
+      "Onboarding": 0,
+      "NewHires": 0,
+      "CompliantEmployees": 25,
+      "TrainingAssigned": 0,
+      "TrainingCompleted": 0,
+      "PTOBalanceDaysTotal": 450,
+      "ContractsDue": 0,
+      "Present": 96,
+      "Eligible": 100
+    },
+    {
+      "ReportingDate": "2026-12-17",
+      "Department": "IT",
+      "Headcount": 15,
+      "Active": 14,
+      "OnLeave": 1,
+      "Onboarding": 0,
+      "NewHires": 0,
+      "CompliantEmployees": 15,
+      "TrainingAssigned": 0,
+      "TrainingCompleted": 0,
+      "PTOBalanceDaysTotal": 270,
+      "ContractsDue": 0,
+      "Present": 56,
+      "Eligible": 60
+    },
+    {
+      "ReportingDate": "2026-12-17",
+      "Department": "Operations",
+      "Headcount": 53,
+      "Active": 50,
+      "OnLeave": 3,
+      "Onboarding": 0,
+      "NewHires": 0,
+      "CompliantEmployees": 53,
+      "TrainingAssigned": 50,
+      "TrainingCompleted": 36,
+      "PTOBalanceDaysTotal": 954,
+      "ContractsDue": 2,
+      "Present": 204,
+      "Eligible": 212
+    },
+    {
+      "ReportingDate": "2026-12-17",
+      "Department": "Other",
+      "Headcount": 10,
+      "Active": 8,
+      "OnLeave": 0,
+      "Onboarding": 2,
+      "NewHires": 4,
+      "CompliantEmployees": 3,
+      "TrainingAssigned": 0,
+      "TrainingCompleted": 0,
+      "PTOBalanceDaysTotal": 180,
+      "ContractsDue": 0,
+      "Present": 36,
+      "Eligible": 40
+    }
+  ],
+  "baseline": {
+    "departments": [
+      "Finance",
+      "HR",
+      "IT",
+      "Operations",
+      "Other"
+    ],
+    "checks": [
+      {
+        "metric": "Total employees",
+        "expected": "126",
+        "observed": "row \"Total employees, 126 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Active",
+        "expected": "118",
+        "observed": "row \"Active, 118 card\"",
+        "pass": true
+      },
+      {
+        "metric": "On leave",
+        "expected": "6",
+        "observed": "row \"On leave, 6 card\"",
+        "pass": true
+      },
+      {
+        "metric": "New hires",
+        "expected": "4",
+        "observed": "row \"New hires, 4 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Onboarding",
+        "expected": "2",
+        "observed": "row \"Onboarding, 2 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Compliance",
+        "expected": "94.44%",
+        "observed": "row \"Compliance, 94.44% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Training completion",
+        "expected": "72.00%",
+        "observed": "row \"Training completion, 72.00% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Attendance",
+        "expected": "95.24%",
+        "observed": "row \"Attendance, 95.24% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Average PTO days",
+        "expected": "18.00",
+        "observed": "row \"Average PTO days, 18.00 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Contracts due",
+        "expected": "2",
+        "observed": "row \"Contracts due, 2 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Present",
+        "expected": "480",
+        "observed": "row \"Present, 480 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Eligible",
+        "expected": "504",
+        "observed": "row \"Eligible, 504 card\"",
+        "pass": true
+      }
+    ],
+    "tableRows": [
+      "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+      "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+      "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+      "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+      "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+    ],
+    "pass": true
+  },
+  "departmentCases": [
+    {
+      "departments": [
+        "Finance"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "23",
+          "observed": "row \"Total employees, 23 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "22",
+          "observed": "row \"Active, 22 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "1",
+          "observed": "row \"On leave, 1 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.65%",
+          "observed": "row \"Attendance, 95.65% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "88",
+          "observed": "row \"Present, 88 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "92",
+          "observed": "row \"Eligible, 92 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\""
+      ]
+    },
+    {
+      "departments": [
+        "HR"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "25",
+          "observed": "row \"Total employees, 25 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "24",
+          "observed": "row \"Active, 24 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "1",
+          "observed": "row \"On leave, 1 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "96.00%",
+          "observed": "row \"Attendance, 96.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "96",
+          "observed": "row \"Present, 96 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "100",
+          "observed": "row \"Eligible, 100 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "48",
+          "observed": "row \"Total employees, 48 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "46",
+          "observed": "row \"Active, 46 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "2",
+          "observed": "row \"On leave, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.83%",
+          "observed": "row \"Attendance, 95.83% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "184",
+          "observed": "row \"Present, 184 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "192",
+          "observed": "row \"Eligible, 192 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\""
+      ]
+    },
+    {
+      "departments": [
+        "IT"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "15",
+          "observed": "row \"Total employees, 15 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "14",
+          "observed": "row \"Active, 14 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "1",
+          "observed": "row \"On leave, 1 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "93.33%",
+          "observed": "row \"Attendance, 93.33% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "56",
+          "observed": "row \"Present, 56 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "60",
+          "observed": "row \"Eligible, 60 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "IT"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "38",
+          "observed": "row \"Total employees, 38 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "36",
+          "observed": "row \"Active, 36 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "2",
+          "observed": "row \"On leave, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "94.74%",
+          "observed": "row \"Attendance, 94.74% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "144",
+          "observed": "row \"Present, 144 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "152",
+          "observed": "row \"Eligible, 152 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\""
+      ]
+    },
+    {
+      "departments": [
+        "HR",
+        "IT"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "40",
+          "observed": "row \"Total employees, 40 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "38",
+          "observed": "row \"Active, 38 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "2",
+          "observed": "row \"On leave, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.00%",
+          "observed": "row \"Attendance, 95.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "152",
+          "observed": "row \"Present, 152 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "160",
+          "observed": "row \"Eligible, 160 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR",
+        "IT"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "63",
+          "observed": "row \"Total employees, 63 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "60",
+          "observed": "row \"Active, 60 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "3",
+          "observed": "row \"On leave, 3 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.24%",
+          "observed": "row \"Attendance, 95.24% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "240",
+          "observed": "row \"Present, 240 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "252",
+          "observed": "row \"Eligible, 252 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\""
+      ]
+    },
+    {
+      "departments": [
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "53",
+          "observed": "row \"Total employees, 53 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "50",
+          "observed": "row \"Active, 50 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "3",
+          "observed": "row \"On leave, 3 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "96.23%",
+          "observed": "row \"Attendance, 96.23% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "204",
+          "observed": "row \"Present, 204 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "212",
+          "observed": "row \"Eligible, 212 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "76",
+          "observed": "row \"Total employees, 76 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "72",
+          "observed": "row \"Active, 72 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "4",
+          "observed": "row \"On leave, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "96.05%",
+          "observed": "row \"Attendance, 96.05% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "292",
+          "observed": "row \"Present, 292 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "304",
+          "observed": "row \"Eligible, 304 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "HR",
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "78",
+          "observed": "row \"Total employees, 78 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "74",
+          "observed": "row \"Active, 74 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "4",
+          "observed": "row \"On leave, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "96.15%",
+          "observed": "row \"Attendance, 96.15% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "300",
+          "observed": "row \"Present, 300 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "312",
+          "observed": "row \"Eligible, 312 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR",
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "101",
+          "observed": "row \"Total employees, 101 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "96",
+          "observed": "row \"Active, 96 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "5",
+          "observed": "row \"On leave, 5 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "96.04%",
+          "observed": "row \"Attendance, 96.04% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "388",
+          "observed": "row \"Present, 388 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "404",
+          "observed": "row \"Eligible, 404 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "IT",
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "68",
+          "observed": "row \"Total employees, 68 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "64",
+          "observed": "row \"Active, 64 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "4",
+          "observed": "row \"On leave, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.59%",
+          "observed": "row \"Attendance, 95.59% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "260",
+          "observed": "row \"Present, 260 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "272",
+          "observed": "row \"Eligible, 272 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "IT",
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "91",
+          "observed": "row \"Total employees, 91 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "86",
+          "observed": "row \"Active, 86 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "5",
+          "observed": "row \"On leave, 5 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.60%",
+          "observed": "row \"Attendance, 95.60% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "348",
+          "observed": "row \"Present, 348 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "364",
+          "observed": "row \"Eligible, 364 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "HR",
+        "IT",
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "93",
+          "observed": "row \"Total employees, 93 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "88",
+          "observed": "row \"Active, 88 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "5",
+          "observed": "row \"On leave, 5 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.70%",
+          "observed": "row \"Attendance, 95.70% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "356",
+          "observed": "row \"Present, 356 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "372",
+          "observed": "row \"Eligible, 372 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR",
+        "IT",
+        "Operations"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "116",
+          "observed": "row \"Total employees, 116 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "110",
+          "observed": "row \"Active, 110 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "6",
+          "observed": "row \"On leave, 6 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "0",
+          "observed": "row \"New hires, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "0",
+          "observed": "row \"Onboarding, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "100.00%",
+          "observed": "row \"Compliance, 100.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.69%",
+          "observed": "row \"Attendance, 95.69% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "444",
+          "observed": "row \"Present, 444 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "464",
+          "observed": "row \"Eligible, 464 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+      ]
+    },
+    {
+      "departments": [
+        "Other"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "10",
+          "observed": "row \"Total employees, 10 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "8",
+          "observed": "row \"Active, 8 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "0",
+          "observed": "row \"On leave, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "30.00%",
+          "observed": "row \"Compliance, 30.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "90.00%",
+          "observed": "row \"Attendance, 90.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "36",
+          "observed": "row \"Present, 36 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "40",
+          "observed": "row \"Eligible, 40 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "Other"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "33",
+          "observed": "row \"Total employees, 33 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "30",
+          "observed": "row \"Active, 30 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "1",
+          "observed": "row \"On leave, 1 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "78.79%",
+          "observed": "row \"Compliance, 78.79% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "93.94%",
+          "observed": "row \"Attendance, 93.94% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "124",
+          "observed": "row \"Present, 124 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "132",
+          "observed": "row \"Eligible, 132 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ]
+    },
+    {
+      "departments": [
+        "HR",
+        "Other"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "35",
+          "observed": "row \"Total employees, 35 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "32",
+          "observed": "row \"Active, 32 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "1",
+          "observed": "row \"On leave, 1 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "80.00%",
+          "observed": "row \"Compliance, 80.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "94.29%",
+          "observed": "row \"Attendance, 94.29% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "132",
+          "observed": "row \"Present, 132 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "140",
+          "observed": "row \"Eligible, 140 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "58",
+          "observed": "row \"Total employees, 58 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "54",
+          "observed": "row \"Active, 54 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "2",
+          "observed": "row \"On leave, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "87.93%",
+          "observed": "row \"Compliance, 87.93% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "94.83%",
+          "observed": "row \"Attendance, 94.83% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "220",
+          "observed": "row \"Present, 220 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "232",
+          "observed": "row \"Eligible, 232 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "IT",
+        "Other"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "25",
+          "observed": "row \"Total employees, 25 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "22",
+          "observed": "row \"Active, 22 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "1",
+          "observed": "row \"On leave, 1 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "72.00%",
+          "observed": "row \"Compliance, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "92.00%",
+          "observed": "row \"Attendance, 92.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "92",
+          "observed": "row \"Present, 92 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "100",
+          "observed": "row \"Eligible, 100 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ]
+    },
+    {
+      "departments": [
+        "Finance",
+        "IT",
+        "Other"
+      ],
+      "pass": true,
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "48",
+          "observed": "row \"Total employees, 48 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "44",
+          "observed": "row \"Active, 44 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "2",
+          "observed": "row \"On leave, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "85.42%",
+          "observed": "row \"Compliance, 85.42% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "93.75%",
+          "observed": "row \"Attendance, 93.75% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "180",
+          "observed": "row \"Present, 180 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "192",
+          "observed": "row \"Eligible, 192 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ]
+    },
+    {
+      "departments": [
+        "HR",
+        "IT",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "50",
+          "observed": "row \"Total employees, 50 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "46",
+          "observed": "row \"Active, 46 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "2",
+          "observed": "row \"On leave, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "86.00%",
+          "observed": "row \"Compliance, 86.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "94.00%",
+          "observed": "row \"Attendance, 94.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "188",
+          "observed": "row \"Present, 188 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "200",
+          "observed": "row \"Eligible, 200 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR",
+        "IT",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "73",
+          "observed": "row \"Total employees, 73 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "68",
+          "observed": "row \"Active, 68 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "3",
+          "observed": "row \"On leave, 3 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "90.41%",
+          "observed": "row \"Compliance, 90.41% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "--",
+          "observed": "row \"Training completion, -- card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "94.52%",
+          "observed": "row \"Attendance, 94.52% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "0",
+          "observed": "row \"Contracts due, 0 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "276",
+          "observed": "row \"Present, 276 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "292",
+          "observed": "row \"Eligible, 292 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "63",
+          "observed": "row \"Total employees, 63 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "58",
+          "observed": "row \"Active, 58 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "3",
+          "observed": "row \"On leave, 3 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "88.89%",
+          "observed": "row \"Compliance, 88.89% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.24%",
+          "observed": "row \"Attendance, 95.24% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "240",
+          "observed": "row \"Present, 240 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "252",
+          "observed": "row \"Eligible, 252 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "Finance",
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "86",
+          "observed": "row \"Total employees, 86 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "80",
+          "observed": "row \"Active, 80 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "4",
+          "observed": "row \"On leave, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "91.86%",
+          "observed": "row \"Compliance, 91.86% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.35%",
+          "observed": "row \"Attendance, 95.35% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "328",
+          "observed": "row \"Present, 328 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "344",
+          "observed": "row \"Eligible, 344 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "HR",
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "88",
+          "observed": "row \"Total employees, 88 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "82",
+          "observed": "row \"Active, 82 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "4",
+          "observed": "row \"On leave, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "92.05%",
+          "observed": "row \"Compliance, 92.05% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.45%",
+          "observed": "row \"Attendance, 95.45% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "336",
+          "observed": "row \"Present, 336 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "352",
+          "observed": "row \"Eligible, 352 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR",
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "111",
+          "observed": "row \"Total employees, 111 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "104",
+          "observed": "row \"Active, 104 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "5",
+          "observed": "row \"On leave, 5 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "93.69%",
+          "observed": "row \"Compliance, 93.69% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.50%",
+          "observed": "row \"Attendance, 95.50% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "424",
+          "observed": "row \"Present, 424 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "444",
+          "observed": "row \"Eligible, 444 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "IT",
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "78",
+          "observed": "row \"Total employees, 78 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "72",
+          "observed": "row \"Active, 72 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "4",
+          "observed": "row \"On leave, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "91.03%",
+          "observed": "row \"Compliance, 91.03% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "94.87%",
+          "observed": "row \"Attendance, 94.87% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "296",
+          "observed": "row \"Present, 296 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "312",
+          "observed": "row \"Eligible, 312 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "Finance",
+        "IT",
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "101",
+          "observed": "row \"Total employees, 101 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "94",
+          "observed": "row \"Active, 94 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "5",
+          "observed": "row \"On leave, 5 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "93.07%",
+          "observed": "row \"Compliance, 93.07% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.05%",
+          "observed": "row \"Attendance, 95.05% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "384",
+          "observed": "row \"Present, 384 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "404",
+          "observed": "row \"Eligible, 404 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "HR",
+        "IT",
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "103",
+          "observed": "row \"Total employees, 103 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "96",
+          "observed": "row \"Active, 96 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "5",
+          "observed": "row \"On leave, 5 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "93.20%",
+          "observed": "row \"Compliance, 93.20% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.15%",
+          "observed": "row \"Attendance, 95.15% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "392",
+          "observed": "row \"Present, 392 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "412",
+          "observed": "row \"Eligible, 412 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    },
+    {
+      "departments": [
+        "Finance",
+        "HR",
+        "IT",
+        "Operations",
+        "Other"
+      ],
+      "checks": [
+        {
+          "metric": "Total employees",
+          "expected": "126",
+          "observed": "row \"Total employees, 126 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Active",
+          "expected": "118",
+          "observed": "row \"Active, 118 card\"",
+          "pass": true
+        },
+        {
+          "metric": "On leave",
+          "expected": "6",
+          "observed": "row \"On leave, 6 card\"",
+          "pass": true
+        },
+        {
+          "metric": "New hires",
+          "expected": "4",
+          "observed": "row \"New hires, 4 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Onboarding",
+          "expected": "2",
+          "observed": "row \"Onboarding, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Compliance",
+          "expected": "94.44%",
+          "observed": "row \"Compliance, 94.44% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Training completion",
+          "expected": "72.00%",
+          "observed": "row \"Training completion, 72.00% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Attendance",
+          "expected": "95.24%",
+          "observed": "row \"Attendance, 95.24% card\"",
+          "pass": true
+        },
+        {
+          "metric": "Average PTO days",
+          "expected": "18.00",
+          "observed": "row \"Average PTO days, 18.00 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Contracts due",
+          "expected": "2",
+          "observed": "row \"Contracts due, 2 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Present",
+          "expected": "480",
+          "observed": "row \"Present, 480 card\"",
+          "pass": true
+        },
+        {
+          "metric": "Eligible",
+          "expected": "504",
+          "observed": "row \"Eligible, 504 card\"",
+          "pass": true
+        }
+      ],
+      "tableRows": [
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+      ],
+      "pass": true
+    }
+  ],
+  "initialTransientCapture": {
+    "departments": [
+      "HR",
+      "IT",
+      "Other"
+    ],
+    "pass": false,
+    "checks": [
+      {
+        "metric": "Total employees",
+        "expected": "50",
+        "observed": "row \"Total employees, 50 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Active",
+        "expected": "46",
+        "observed": "row \"Active, 38 card\"",
+        "pass": false
+      },
+      {
+        "metric": "On leave",
+        "expected": "2",
+        "observed": "row \"On leave, 2 card\"",
+        "pass": true
+      },
+      {
+        "metric": "New hires",
+        "expected": "4",
+        "observed": "row \"New hires, 0 card\"",
+        "pass": false
+      },
+      {
+        "metric": "Onboarding",
+        "expected": "2",
+        "observed": "row \"Onboarding, 2 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Compliance",
+        "expected": "86.00%",
+        "observed": "row \"Compliance, 86.00% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Training completion",
+        "expected": "--",
+        "observed": "row \"Training completion, -- card\"",
+        "pass": true
+      },
+      {
+        "metric": "Attendance",
+        "expected": "94.00%",
+        "observed": "row \"Attendance, 94.00% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Average PTO days",
+        "expected": "18.00",
+        "observed": "row \"Average PTO days, 18.00 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Contracts due",
+        "expected": "0",
+        "observed": "row \"Contracts due, 0 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Present",
+        "expected": "188",
+        "observed": "row \"Present, 152 card\"",
+        "pass": false
+      },
+      {
+        "metric": "Eligible",
+        "expected": "200",
+        "observed": "row \"Eligible, 200 card\"",
+        "pass": true
+      }
+    ],
+    "tableRows": [
+      "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+      "row \"Select Row IT 15 14 1 100.00% 93.33%\""
+    ]
+  },
+  "initialTableRetestNote": "The initial capture for Other had stale table rows; retested and passed after settling. Initial HR+IT+Other capture had stale cards, retained above and retested.",
+  "chartSelection": {
+    "departments": [
+      "Operations"
+    ],
+    "checks": [
+      {
+        "metric": "Total employees",
+        "expected": "53",
+        "observed": "row \"Total employees, 53 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Active",
+        "expected": "50",
+        "observed": "row \"Active, 50 card\"",
+        "pass": true
+      },
+      {
+        "metric": "On leave",
+        "expected": "3",
+        "observed": "row \"On leave, 3 card\"",
+        "pass": true
+      },
+      {
+        "metric": "New hires",
+        "expected": "0",
+        "observed": "row \"New hires, 0 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Onboarding",
+        "expected": "0",
+        "observed": "row \"Onboarding, 0 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Compliance",
+        "expected": "100.00%",
+        "observed": "row \"Compliance, 100.00% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Training completion",
+        "expected": "72.00%",
+        "observed": "row \"Training completion, 72.00% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Attendance",
+        "expected": "96.23%",
+        "observed": "row \"Attendance, 96.23% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Average PTO days",
+        "expected": "18.00",
+        "observed": "row \"Average PTO days, 18.00 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Contracts due",
+        "expected": "2",
+        "observed": "row \"Contracts due, 2 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Present",
+        "expected": "204",
+        "observed": "row \"Present, 204 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Eligible",
+        "expected": "212",
+        "observed": "row \"Eligible, 212 card\"",
+        "pass": true
+      }
+    ],
+    "tableRows": [
+      "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\""
+    ],
+    "pass": true
+  },
+  "chartReset": {
+    "departments": [
+      "Finance",
+      "HR",
+      "IT",
+      "Operations",
+      "Other"
+    ],
+    "checks": [
+      {
+        "metric": "Total employees",
+        "expected": "126",
+        "observed": "row \"Total employees, 126 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Active",
+        "expected": "118",
+        "observed": "row \"Active, 118 card\"",
+        "pass": true
+      },
+      {
+        "metric": "On leave",
+        "expected": "6",
+        "observed": "row \"On leave, 6 card\"",
+        "pass": true
+      },
+      {
+        "metric": "New hires",
+        "expected": "4",
+        "observed": "row \"New hires, 4 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Onboarding",
+        "expected": "2",
+        "observed": "row \"Onboarding, 2 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Compliance",
+        "expected": "94.44%",
+        "observed": "row \"Compliance, 94.44% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Training completion",
+        "expected": "72.00%",
+        "observed": "row \"Training completion, 72.00% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Attendance",
+        "expected": "95.24%",
+        "observed": "row \"Attendance, 95.24% card\"",
+        "pass": true
+      },
+      {
+        "metric": "Average PTO days",
+        "expected": "18.00",
+        "observed": "row \"Average PTO days, 18.00 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Contracts due",
+        "expected": "2",
+        "observed": "row \"Contracts due, 2 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Present",
+        "expected": "480",
+        "observed": "row \"Present, 480 card\"",
+        "pass": true
+      },
+      {
+        "metric": "Eligible",
+        "expected": "504",
+        "observed": "row \"Eligible, 504 card\"",
+        "pass": true
+      }
+    ],
+    "tableRows": [
+      "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+      "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+      "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+      "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+      "row \"Select Row Other 10 8 0 30.00% 90.00%\""
+    ],
+    "pass": true
+  },
+  "earlierRawObservations": [
+    {
+      "selection": "Finance",
+      "rows": [
+        "row \"Total employees, 23 card\"",
+        "row \"Compliance, 100.00% card\"",
+        "row \"Training completion, -- card\"",
+        "row \"Active, 22 card\"",
+        "row \"On leave, 1 card\"",
+        "row \"New hires, 0 card\"",
+        "row \"Onboarding, 0 card\"",
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Attendance, 95.65% card\"",
+        "row \"Average PTO days, 18.00 card\"",
+        "row \"Contracts due, 0 card\"",
+        "row \"Present, 88 card\"",
+        "row \"Eligible, 92 card\""
+      ]
+    },
+    {
+      "selection": "HR",
+      "rows": [
+        "row \"Total employees, 25 card\"",
+        "row \"Compliance, 100.00% card\"",
+        "row \"Training completion, -- card\"",
+        "row \"Active, 24 card\"",
+        "row \"On leave, 1 card\"",
+        "row \"New hires, 0 card\"",
+        "row \"Onboarding, 0 card\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Attendance, 96.00% card\"",
+        "row \"Average PTO days, 18.00 card\"",
+        "row \"Contracts due, 0 card\"",
+        "row \"Present, 96 card\"",
+        "row \"Eligible, 100 card\""
+      ]
+    },
+    {
+      "selection": "IT",
+      "rows": [
+        "row \"Total employees, 15 card\"",
+        "row \"Compliance, 100.00% card\"",
+        "row \"Training completion, -- card\"",
+        "row \"Active, 14 card\"",
+        "row \"On leave, 1 card\"",
+        "row \"New hires, 0 card\"",
+        "row \"Onboarding, 0 card\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Attendance, 93.33% card\"",
+        "row \"Average PTO days, 18.00 card\"",
+        "row \"Contracts due, 0 card\"",
+        "row \"Present, 56 card\"",
+        "row \"Eligible, 60 card\""
+      ]
+    },
+    {
+      "selection": "Operations",
+      "rows": [
+        "row \"Total employees, 53 card\"",
+        "row \"Compliance, 100.00% card\"",
+        "row \"Training completion, 72.00% card\"",
+        "row \"Active, 50 card\"",
+        "row \"On leave, 3 card\"",
+        "row \"New hires, 0 card\"",
+        "row \"Onboarding, 0 card\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Attendance, 96.23% card\"",
+        "row \"Average PTO days, 18.00 card\"",
+        "row \"Contracts due, 2 card\"",
+        "row \"Present, 204 card\"",
+        "row \"Eligible, 212 card\""
+      ]
+    },
+    {
+      "selection": "Other",
+      "rows": [
+        "row \"Total employees, 10 card\"",
+        "row \"Compliance, 30.00% card\"",
+        "row \"Training completion, -- card\"",
+        "row \"Active, 8 card\"",
+        "row \"On leave, 0 card\"",
+        "row \"New hires, 4 card\"",
+        "row \"Onboarding, 2 card\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\"",
+        "row \"Attendance, 90.00% card\"",
+        "row \"Average PTO days, 18.00 card\"",
+        "row \"Contracts due, 0 card\"",
+        "row \"Present, 36 card\"",
+        "row \"Eligible, 40 card\""
+      ]
+    },
+    {
+      "selection": "Other + Operations (Ctrl)",
+      "rows": [
+        "row \"Total employees, 63 card\"",
+        "row \"Compliance, 88.89% card\"",
+        "row \"Training completion, 72.00% card\"",
+        "row \"Active, 58 card\"",
+        "row \"On leave, 3 card\"",
+        "row \"New hires, 4 card\"",
+        "row \"Onboarding, 2 card\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\"",
+        "row \"Attendance, 95.24% card\"",
+        "row \"Average PTO days, 18.00 card\"",
+        "row \"Contracts due, 2 card\"",
+        "row \"Present, 240 card\"",
+        "row \"Eligible, 252 card\""
+      ]
+    },
+    {
+      "selection": "Clear selections / All",
+      "rows": [
+        "row \"Total employees, 126 card\"",
+        "row \"Compliance, 94.44% card\"",
+        "row \"Training completion, 72.00% card\"",
+        "row \"Active, 118 card\"",
+        "row \"On leave, 6 card\"",
+        "row \"New hires, 4 card\"",
+        "row \"Onboarding, 2 card\"",
+        "row \"Select Row Finance 23 22 1 100.00% 95.65%\"",
+        "row \"Select Row HR 25 24 1 100.00% 96.00%\"",
+        "row \"Select Row IT 15 14 1 100.00% 93.33%\"",
+        "row \"Select Row Operations 53 50 3 100.00% 72.00% 96.23%\"",
+        "row \"Select Row Other 10 8 0 30.00% 90.00%\"",
+        "row \"Attendance, 95.24% card\"",
+        "row \"Average PTO days, 18.00 card\"",
+        "row \"Contracts due, 2 card\"",
+        "row \"Present, 480 card\"",
+        "row \"Eligible, 504 card\""
+      ]
+    }
+  ]
+}

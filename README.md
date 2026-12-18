@@ -6,11 +6,11 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 [Graphic Designer and UI/UX Designer](dashboard-design-skills/README.md): reusable design skills for branded dashboards, with approved ivory/navy specifications, a beginner guide and an explicit visual/interaction acceptance checklist. New instruction candidates; native assistant and design acceptance remain pending.
 
-[Native report and assistant acceptance](native-acceptance/README.md): current access-check evidence, prepared inputs and the six-report/nine-assistant-session matrix. Native work is blocked before any provider session; these are not passing native results.
+[Native report and assistant acceptance](native-acceptance/README.md): current access-check evidence, prepared inputs and the six-report/nine-assistant-session matrix. Native sessions have partial observed results. The [Power BI HR Teal report](native-acceptance/evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md) includes scoped filter and save/reopen evidence. Remaining assistant and platform checks are open.
 
-[Finance, marketing and sales dashboards](business-dashboard-studio/README.md): six actual Excel workbooks in ivory/navy, alternative-source dashboard builds, guides and test reports. Includes BI import/build kits; saved native BI reports and native assistant/buyer acceptance remain pending.
+[Finance, marketing and sales dashboards](business-dashboard-studio/README.md): six actual Excel workbooks in ivory/navy, alternative-source dashboard builds, guides and test reports. Includes BI import/build kits and partial native report observations. Full visual, refresh and assistant acceptance remain pending.
 
-[HR Dashboard Studio candidate](hr-dashboard-studio/README.md): approved ivory/navy directions, two formula-driven Excel workbooks, fictional data, local tests and BI import/build guides. Native Excel acceptance and saved Power BI/Looker Studio reports remain pending. Includes workbook-mapping tests for HR, finance, marketing and sales; those tests do not establish working native dashboards in all four roles.
+[HR Dashboard Studio candidate](hr-dashboard-studio/README.md): approved ivory/navy directions, two formula-driven Excel workbooks, fictional data, local tests and BI import/build guides. A private [Power BI HR Teal report](hr-dashboard-studio/guides/POWER-BI-TEAL-NATIVE.md) has been saved and filter-tested. Native Excel and Looker Studio C acceptance remain pending. Includes workbook-mapping tests for HR, finance, marketing and sales; those tests do not establish working native dashboards in all four roles.
 
 [Excel Dashboard Studio - design gallery](dashboard-studio/README.md): 30 original concepts, 30 published references, a brand-preview gallery and a guided brief for Excel, Power BI, Looker Studio and PowerPoint. R2-01/R2-02 HR visual directions approved; other design approvals remain open.
 

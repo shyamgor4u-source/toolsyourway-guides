@@ -1,6 +1,6 @@
 # Build the Power BI HR report
 
-This is a guided native report build, not a preinstalled PBIX/PBIT. No Power BI report has been created or tested inside Power BI for this release. The common sample data, Excel import and arithmetic are tested locally. Use a copy/private destination and do not publish until the report has passed the acceptance steps.
+This is a guided native report build, not a preinstalled PBIX/PBIT. A private [Teal People Workspace report](POWER-BI-TEAL-NATIVE.md) was created and tested in Power BI Service using manual source entry. External refresh remains unverified. The common sample data, Excel import and arithmetic are tested locally. Use a copy/private destination and do not publish until the report has passed the acceptance steps.
 
 ## 1. Connect the sample Excel source
 

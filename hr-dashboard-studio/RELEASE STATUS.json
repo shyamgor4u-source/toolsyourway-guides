@@ -4,7 +4,8 @@
   "date": "2026-12-17",
   "approvedDesigns": [
     "R2-01",
-    "R2-02"
+    "R2-02",
+    "C Teal People Workspace (Power BI HR demo)"
   ],
   "designApproval": "Explicit user approval in chat",
   "saleReady": false,
@@ -17,8 +18,10 @@
   "powerBI": {
     "aggregatedExcelImport": true,
     "measuresAndThemes": true,
-    "savedNativeReport": false,
-    "nativeAcceptance": "not run"
+    "savedNativeReport": true,
+    "nativeAcceptance": "Partial: Teal C report saved, reopened and department filters verified; manual source, external refresh unverified",
+    "reportURL": "https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8d-a9bb78911846/reports/443e8aac-dbdc-4729-975d-c270c21caf6f/357b6a1275612ac4a530?experience=power-bi",
+    "evidence": "../native-acceptance/evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md"
   },
   "lookerStudio": {
     "aggregatedImportAndFieldRecipes": true,
@@ -38,7 +41,7 @@
   },
   "remaining": [
     "Open and recalculate both workbooks in native Excel",
-    "Create, save, reopen and test Power BI report",
+    "Verify linked Power BI source refresh and remaining native design acceptance",
     "Create, save, reopen and test Looker Studio report",
     "Run buyer setup and acceptance in target assistants",
     "Verify native printing and logo insertion"
