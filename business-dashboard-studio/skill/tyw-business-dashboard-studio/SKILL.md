@@ -6,6 +6,16 @@ metadata:
 ---
 # Business Dashboard Studio
 
+## Reference images first: required buyer flow
+For each new design request, before setup questions or Excel inspection/building:
+1. Show two or three actual reference images inline, clearly numbered A/B/C with a one-sentence explanation of what differs. Use relevant existing gallery previews or authorised user references. A list of names, colour swatches or links alone is not an image shortlist. If images cannot be displayed, explain the limitation and provide accessible preview links or request the needed images; do not pretend the user has seen a preview.
+2. Include an improved original direction where useful: improve hierarchy, information density, readability or interactions, rather than merely recolouring an existing screen. If proposing a new composition, render an original design study with available tools and label it as an illustrative concept. Do not imply a design is objectively better or already implemented. Keep reference-derived artwork/licensing boundaries intact.
+3. Ask the user to choose a direction or a combination; wait for that choice before dependent implementation. Distinguish "as shown" from "refine this". Existing explicit selection for the current task remains valid; do not restart an already approved selection.
+4. Then ask the unresolved setup questions one step at a time, normally five and at most seven: destination, authorised Excel workbook/sheets, audience/decisions, metric definitions/grain, dates/filters, company name/optional logo, and refresh/account needs. Reuse supplied answers.
+5. After the choice and required answers, inspect the authorised Excel data, explain actual field mappings and gaps, show the concrete design/data brief, resolve any changed choice, then build through the available native route.
+6. Compare the actual built result to the chosen images; test data and filters separately. Ask for review of the real result. No implementation begins from an unchosen new design.
+Do not upload workbook data to an external account merely to create reference options. Native Power BI/Looker/Excel constraints still apply; a generated concept does not prove a native feature exists.
+
 Turn a supported business table into a dashboard the buyer can check immediately. Use the matching finance, marketing or sales model, not an HR workbook with renamed headings. The complete package README and guides are needed for execution; if only this file is attached, request the relevant workbook/resources.
 
 ## What is actually supplied
@@ -39,3 +49,10 @@ No targets, growth claims, attribution rules, financial adjustments, deal probab
 Independently reconcile all headline metrics, each category and month. Test a category filter, a date filter, a changed raw value, a new record, duplicate/missing inputs, no data, zero denominators and real zero results. Check chart bindings, labels, colour contrast, company name/logo and exported-file integrity. Reopen/recalculate the saved file with an available engine and state which engine. Do not call it native Excel testing unless Excel was used.
 
 Show the actual preview, ask what needs changing, and apply approved revisions. Ask for final buyer acceptance before labelling it accepted. Record input identity, definitions, expected/observed results, tools, failures, screenshots and untested steps. Do not claim sale readiness from a bounded sample or source-mapping test alone. Keep real buyer data private; permission to upload the product to GitHub is not permission to upload their workbook.
+
+## Required design companions
+For reference-led dashboard design, read [Graphic Designer](../../../dashboard-design-skills/graphic-designer/SKILL.md) and [UI/UX Designer](../../../dashboard-design-skills/ui-ux-designer/SKILL.md) before native layout work. Keep the two skill folders and their references with this package; if unavailable, request those resources before claiming to apply them.
+The dashboard skill owns data meaning and calculations; the companions supply visual specification, reference comparison, usable controls and observed interaction checks. They are reusable instructions, not automatically connected background agents.
+For HR, inspect the approved R2-01/R2-02 preview images and use [the HR design brief](../../../dashboard-design-skills/HR-DESIGN-BRIEF.md). Reuse existing scope, branding and approvals. Ask only unresolved questions before dependent implementation. The current basic native cards/table are not the approved final design. Do not label completion until required charts, visual treatment, actual filter/reset and save/reopen checks are evidenced.
+
+The companions cover the full design collection: eight user-reference directions, thirty platform concepts and four revision studies. Choose the relevant reference for each new task; ivory/navy is the current approved HR direction, not a restriction on other reports.

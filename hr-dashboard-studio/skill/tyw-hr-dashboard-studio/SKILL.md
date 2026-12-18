@@ -6,6 +6,16 @@ metadata:
 ---
 # HR Dashboard Studio
 
+## Reference images first: required buyer flow
+For each new design request, before setup questions or Excel inspection/building:
+1. Show two or three actual reference images inline, clearly numbered A/B/C with a one-sentence explanation of what differs. Use relevant existing gallery previews or authorised user references. A list of names, colour swatches or links alone is not an image shortlist. If images cannot be displayed, explain the limitation and provide accessible preview links or request the needed images; do not pretend the user has seen a preview.
+2. Include an improved original direction where useful: improve hierarchy, information density, readability or interactions, rather than merely recolouring an existing screen. If proposing a new composition, render an original design study with available tools and label it as an illustrative concept. Do not imply a design is objectively better or already implemented. Keep reference-derived artwork/licensing boundaries intact.
+3. Ask the user to choose a direction or a combination; wait for that choice before dependent implementation. Distinguish "as shown" from "refine this". Existing explicit selection for the current task remains valid; do not restart an already approved selection.
+4. Then ask the unresolved setup questions one step at a time, normally five and at most seven: destination, authorised Excel workbook/sheets, audience/decisions, metric definitions/grain, dates/filters, company name/optional logo, and refresh/account needs. Reuse supplied answers.
+5. After the choice and required answers, inspect the authorised Excel data, explain actual field mappings and gaps, show the concrete design/data brief, resolve any changed choice, then build through the available native route.
+6. Compare the actual built result to the chosen images; test data and filters separately. Ask for review of the real result. No implementation begins from an unchosen new design.
+Do not upload workbook data to an external account merely to create reference options. Native Power BI/Looker/Excel constraints still apply; a generated concept does not prove a native feature exists.
+
 Turn an HR snapshot into a company-branded dashboard whose numbers the buyer can check. Approved visual directions: R2-01 ivory and R2-02 navy. Native layouts adapt to each application's capabilities; do not promise web-style navigation or animations in Excel.
 
 ## Start with the actual available route
@@ -44,3 +54,10 @@ Show the actual preview and ask what needs changing. Apply changes within the ap
 
 ## Sharing and connections
 Never ask for passwords, tokens or one-time codes in this skill. Use the application's own sign-in flow. A user must explicitly approve the named account/destination before workbook upload; publishing or widening access is a separate action. A GitHub request for this product authorizes code/sample/package upload, not a buyer's real HR data.
+
+## Required design companions
+For reference-led dashboard design, read [Graphic Designer](../../../dashboard-design-skills/graphic-designer/SKILL.md) and [UI/UX Designer](../../../dashboard-design-skills/ui-ux-designer/SKILL.md) before native layout work. Keep the two skill folders and their references with this package; if unavailable, request those resources before claiming to apply them.
+The dashboard skill owns data meaning and calculations; the companions supply visual specification, reference comparison, usable controls and observed interaction checks. They are reusable instructions, not automatically connected background agents.
+For HR, inspect the approved R2-01/R2-02 preview images and use [the HR design brief](../../../dashboard-design-skills/HR-DESIGN-BRIEF.md). Reuse existing scope, branding and approvals. Ask only unresolved questions before dependent implementation. The current basic native cards/table are not the approved final design. Do not label completion until required charts, visual treatment, actual filter/reset and save/reopen checks are evidenced.
+
+The companions cover the full design collection: eight user-reference directions, thirty platform concepts and four revision studies. Choose the relevant reference for each new task; ivory/navy is the current approved HR direction, not a restriction on other reports.

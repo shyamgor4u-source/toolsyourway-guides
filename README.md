@@ -4,6 +4,8 @@ Private development documentation: beginner guides, setup notes, practice walkth
 
 ## Use and connect the skills
 
+[Graphic Designer and UI/UX Designer](dashboard-design-skills/README.md): reusable design skills for branded dashboards, with approved ivory/navy specifications, a beginner guide and an explicit visual/interaction acceptance checklist. New instruction candidates; native assistant and design acceptance remain pending.
+
 [Native report and assistant acceptance](native-acceptance/README.md): current access-check evidence, prepared inputs and the six-report/nine-assistant-session matrix. Native work is blocked before any provider session; these are not passing native results.
 
 [Finance, marketing and sales dashboards](business-dashboard-studio/README.md): six actual Excel workbooks in ivory/navy, alternative-source dashboard builds, guides and test reports. Includes BI import/build kits; saved native BI reports and native assistant/buyer acceptance remain pending.

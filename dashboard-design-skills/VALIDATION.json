@@ -1,0 +1,99 @@
+{
+  "observedAtUTC": "2026-12-18T09:50:25.748466+00:00",
+  "status": "PASS",
+  "scope": "Local package/reference/contrast checks only. No native assistant trial, native redesign, filter acceptance or buyer approval established.",
+  "bundledQuickValidator": "BLOCKED: attempted in two local Python runtimes; PyYAML missing. Bounded frontmatter checks used instead, not full YAML validation.",
+  "checks": [
+    {
+      "check": "graphic-designer bounded frontmatter structure",
+      "status": "PASS"
+    },
+    {
+      "check": "ui-ux-designer bounded frontmatter structure",
+      "status": "PASS"
+    },
+    {
+      "check": "new package local links",
+      "status": "PASS",
+      "checked": 47,
+      "broken": []
+    },
+    {
+      "check": "30 existing concept IDs and previews",
+      "status": "PASS",
+      "count": 30
+    },
+    {
+      "check": "eight supplied styles and four revision previews",
+      "status": "PASS"
+    },
+    {
+      "check": "specified normal text contrast pairs",
+      "status": "PASS",
+      "pairs": [
+        {
+          "pair": "ivory main",
+          "ratio": 12.43,
+          "threshold": 4.5,
+          "status": "PASS"
+        },
+        {
+          "pair": "ivory secondary",
+          "ratio": 5.94,
+          "threshold": 4.5,
+          "status": "PASS"
+        },
+        {
+          "pair": "navy main",
+          "ratio": 12.77,
+          "threshold": 4.5,
+          "status": "PASS"
+        },
+        {
+          "pair": "navy secondary",
+          "ratio": 6.28,
+          "threshold": 4.5,
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "check": "four dashboard entrypoints link both companions",
+      "status": "PASS"
+    },
+    {
+      "check": "six skill entrypoints specify image-first choice then setup/data/build and original refinements",
+      "status": "PASS",
+      "files": [
+        {
+          "file": "dashboard-design-skills\\graphic-designer\\SKILL.md",
+          "status": "PASS"
+        },
+        {
+          "file": "dashboard-design-skills\\ui-ux-designer\\SKILL.md",
+          "status": "PASS"
+        },
+        {
+          "file": "hr-dashboard-studio\\skill\\tyw-hr-dashboard-studio\\SKILL.md",
+          "status": "PASS"
+        },
+        {
+          "file": "hr-dashboard-studio\\skill\\tyw-excel-dashboard-studio\\SKILL.md",
+          "status": "PASS"
+        },
+        {
+          "file": "business-dashboard-studio\\skill\\tyw-business-dashboard-studio\\SKILL.md",
+          "status": "PASS"
+        },
+        {
+          "file": "dashboard-studio\\skill\\tyw-excel-dashboard-studio\\SKILL.md",
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "nativeClaude": "NOT TESTED",
+  "nativeChatGPT": "NOT TESTED",
+  "nativeGemini": "NOT TESTED",
+  "nativeDesignAndFilters": "NOT TESTED for these new skills"
+}
