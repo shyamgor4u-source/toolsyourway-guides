@@ -9,6 +9,8 @@ Observed 18 December 2026 in Power BI Service, ToolsYourWay business account, My
 - Selected reference C, Teal People Workspace. [Concept image](CONCEPT-TEAL-PEOPLE-WORKSPACE.png) is a design reference. [Native saved view](powerbi-hr-teal-final.jpg) shows the actual implementation.
 - Visual review confirmed the forest-teal hero, mint panels, compact header, department chart, five-row detail and attendance summary. Native visuals use rectangular geometry and omit the concept's decorative icons. The date is fixed to the source snapshot. Labels were enlarged and table placement adjusted before the final save.
 
+The user requested a different background after this version was tested. Visual revision is pending reference selection. The screenshots and numeric checks below describe the preserved 18 December version.
+
 ## Observed checks
 
 | Check | Result | Evidence |

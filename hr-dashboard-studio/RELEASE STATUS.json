@@ -13,7 +13,7 @@
     "workbooksBuilt": 2,
     "engine": "@oai/artifact-tool",
     "localCalculationTests": "passed",
-    "nativeAcceptance": "blocked - local app control error 267; no connected document session"
+    "nativeAcceptance": "Historical local helper error 267 on 17 December; native Excel acceptance has not been retested"
   },
   "powerBI": {
     "aggregatedExcelImport": true,
@@ -21,12 +21,17 @@
     "savedNativeReport": true,
     "nativeAcceptance": "Partial: Teal C report saved, reopened and department filters verified; manual source, external refresh unverified",
     "reportURL": "https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8d-a9bb78911846/reports/443e8aac-dbdc-4729-975d-c270c21caf6f/357b6a1275612ac4a530?experience=power-bi",
-    "evidence": "../native-acceptance/evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md"
+    "evidence": "../native-acceptance/evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md",
+    "nativeWorkbookImportVerified": false,
+    "sourceMode": "Five fictional CSV rows entered manually in the native model; external refresh unverified",
+    "visualRevision": "Pending user selection of a new background design. Existing numeric checks apply to the tested 18 December version."
   },
   "lookerStudio": {
     "aggregatedImportAndFieldRecipes": true,
-    "savedNativeReport": false,
-    "nativeAcceptance": "not run"
+    "savedNativeReport": true,
+    "nativeAcceptance": "Ivory HR draft saved with initial visuals; Teal C and full acceptance remain unfinished",
+    "savedNativeDraft": true,
+    "CComplete": false
   },
   "assistantCompatibility": {
     "portableInstructionFile": true,
@@ -42,8 +47,9 @@
   "remaining": [
     "Open and recalculate both workbooks in native Excel",
     "Verify linked Power BI source refresh and remaining native design acceptance",
-    "Create, save, reopen and test Looker Studio report",
+    "Complete and test the Looker Studio C report; review the existing ivory draft",
     "Run buyer setup and acceptance in target assistants",
-    "Verify native printing and logo insertion"
+    "Verify native printing and logo insertion",
+    "Review the revised Power BI background after the user selects a new reference"
   ]
 }

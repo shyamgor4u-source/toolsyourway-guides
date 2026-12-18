@@ -4,6 +4,8 @@ The [saved private report](https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8
 
 ![Saved Power BI report](../../native-acceptance/evidence/powerbi-hr-teal-2026-12-18/powerbi-hr-teal-final.jpg)
 
+The screenshot and tests document the 18 December version. The user requested a background redesign afterward. Visual revision is pending a new reference selection. The numeric results apply to the tested version.
+
 ## Use the report
 
 1. Open the report with an account that already has access to My workspace.
@@ -15,10 +17,19 @@ The [saved private report](https://app.powerbi.com/groups/755a2225-2c0b-4730-9b8
 
 The native semantic model was entered from the five rows in `sample/bi/department_summary.csv`. The model is named ToolsYourWay Demo HR Teal Model. It has no live link to the workbook. The original [Power BI guide](POWER-BI.md) explains the Excel import route for a maintainable source.
 
-1. Import the DepartmentSummary table from `outputs/hr-release-010/BI-Import.xlsx` once, or use the five CSV rows for a manually maintained model. Set ReportingDate to Date, Department to Text and count/total fields to whole numbers.
-2. Create the measures in `power-bi/measures.dax`. Ratios use summed numerators and denominators. Format rates as percentages with two decimal places. A zero denominator returns blank.
+1. Import the DepartmentSummary table from `outputs/hr-release-010/BI-Import.xlsx` once, or use the five CSV rows for a manually maintained model. Set ReportingDate to Date and Department to Text. Use whole numbers for counts and Decimal for PTOBalanceDaysTotal to preserve fractional leave.
+2. For native C, use SUM aggregation on the count columns and set the visual labels to Total employees, Active, On leave, New hires, Onboarding, Contracts due, Present and Eligible. Create the four measures below. Format rates as percentages with two decimal places and PTO as a decimal number. DIVIDE returns blank for a zero denominator.
+
+   ~~~dax
+   Compliance = DIVIDE(SUM(DepartmentSummary[CompliantEmployees]), SUM(DepartmentSummary[Headcount]))
+   Training completion = DIVIDE(SUM(DepartmentSummary[TrainingCompleted]), SUM(DepartmentSummary[TrainingAssigned]))
+   Average PTO days = DIVIDE(SUM(DepartmentSummary[PTOBalanceDaysTotal]), SUM(DepartmentSummary[Headcount]))
+   Attendance = DIVIDE(SUM(DepartmentSummary[Present]), SUM(DepartmentSummary[Eligible]))
+   ~~~
+
+   The older power-bi/measures.dax contains additional reusable definitions. Native C testing covered the four ratios and the column aggregations used in its visuals.
 3. Use a warm white page, forest-teal hero, mint panels and teal bars. Place the brand and date above the hero and Department dropdown. Put headcount, active, leave and new hires in the hero. Place the department chart and compliance/training cards beside it. Add PTO, contracts, onboarding, the five-row detail table and attendance with its numerator and denominator below.
-4. Bind every visual to the same table. Include Department, Headcount, Active, OnLeave, Compliance rate, Training completion and Attendance rate in the detail table. Set the slicer and chart interactions to filter the other visuals.
+4. Bind every visual to the same table. Include Department, Headcount, Active, OnLeave, Compliance, Training completion and Attendance in the detail table. Set the slicer and chart interactions to filter the other visuals.
 5. Save privately, reopen, and check the All and HR values against the [observed test report](../../native-acceptance/evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md).
 
 ## Refresh

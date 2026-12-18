@@ -2,7 +2,7 @@
 
 Turn an HR snapshot into a company-branded dashboard with numbers you can check.
 
-**Version 0.1.0 candidate. Ivory R2-01 and navy R2-02 approved. Excel workbooks built and locally calculation-tested. A private Teal People Workspace Power BI HR report has been saved and tested with manually entered fictional data. Native Excel and Looker Studio C acceptance remain pending. Not sale-ready.**
+**Version 0.1.0 candidate. Ivory R2-01 and navy R2-02 approved. Excel workbooks built and locally calculation-tested. A private Teal People Workspace Power BI HR report has been saved and tested with manually entered fictional data. The Power BI background revision, native Excel acceptance and Looker Studio C remain pending. Not sale-ready.**
 
 ## Start here
 

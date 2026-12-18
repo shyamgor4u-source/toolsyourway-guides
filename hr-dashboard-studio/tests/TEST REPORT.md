@@ -56,7 +56,7 @@ Final XLSX files retain real charts, formula references, calculation settings an
 
 ## Runtime limitations and reproducibility
 
-`cua.getState()` and the separate `@oai/sky` initialization both failed with `failed to start helper: The directory name is invalid. (os error 267)`. Document-session discovery returned no connected Excel sessions. Consequently no native Excel, Power BI or Looker report could be opened or saved through these tools.
+`cua.getState()` and the separate `@oai/sky` initialization both failed with `failed to start helper: The directory name is invalid. (os error 267)`. Document-session discovery returned no connected Excel sessions. At that time these helpers could not open native sessions. Subsequent browser access enabled a saved Power BI HR Teal report and an unfinished Looker Studio ivory draft. Native Excel acceptance has not been retested.
 
 The bundled saved-workbook formatter initially failed because Windows Python lacks POSIX `os.fchmod`. The reproducible wrapper omits only that unsupported mode-copy call in its child process; it does not edit the installed tool or change system security settings. Generated files retain inherited workspace permissions. Native row/column and print checks remain listed separately.
 

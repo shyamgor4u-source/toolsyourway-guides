@@ -188,7 +188,8 @@
       "filterTest": "31 nonempty department subsets, chart/table selection, reset and saved reopen verified",
       "refreshTest": "NOT_VERIFIED: manually entered source",
       "evidence": "evidence/powerbi-hr-teal-2026-12-18/TEST-REPORT.md",
-      "notes": "Scoped native report only. Looker C and new design-skill assistant tests remain unfinished."
+      "notes": "Scoped native report only. Looker C and new design-skill assistant tests remain unfinished.",
+      "visualRevision": "PENDING: user requested a background redesign. Numeric checks apply to the preserved tested version."
     }
   ],
   "assistantTrials": [

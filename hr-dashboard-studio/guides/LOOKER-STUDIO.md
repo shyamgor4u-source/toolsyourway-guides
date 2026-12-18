@@ -1,6 +1,6 @@
 # Build the Looker Studio HR report
 
-This package provides an import source and guided native build, not a saved Looker Studio report. No native Looker Studio account session or formula execution was available for acceptance testing. The import data and aggregate calculations were checked locally.
+This package provides an import source and guided native build. An ivory HR draft was subsequently saved in Looker Studio with initial visuals. The Teal C design and full native acceptance remain unfinished. Earlier local checks covered the import data and aggregate calculations.
 
 ## 1. Connect one worksheet
 
