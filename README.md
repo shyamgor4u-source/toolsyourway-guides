@@ -1,3 +1,5 @@
+[First dashboard installation and user guide](FIRST-DASHBOARD-GUIDE.md) includes the portable general-purpose skill, assistant installation steps and worked examples.
+
 # ToolsYourWay — Guides & Everyday Skills
 
 Private development documentation: beginner guides, setup notes, practice walkthroughs and current limitations. **48 original candidates plus ten Everyday Skills; zero marked ready for sale.** This is a documentation repository, not a collection of 48 fully tested live integrations.
